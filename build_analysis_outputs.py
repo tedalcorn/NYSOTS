@@ -871,7 +871,13 @@ def choose_best_match(current_row, prior_rows):
         score = len(title_tokens & candidate_tokens) / len(title_tokens | candidate_tokens)
         if candidate["overlap_theme"] == theme:
             score += 0.35
-        if current_row["lead_agency_standardized"] and current_row["lead_agency_standardized"] == candidate["lead_agency_standardized"]:
+        # A shared lead agency counts only when both proposals name it. An inferred lead comes from the chapter or
+        # subject, which the theme already captures, so it is not separate evidence that two items are the same.
+        both_stated = (
+            current_row.get("lead_agency_basis") in {"named", "assigned"}
+            and candidate.get("lead_agency_basis") in {"named", "assigned"}
+        )
+        if both_stated and current_row["lead_agency_standardized"] and current_row["lead_agency_standardized"] == candidate["lead_agency_standardized"]:
             score += 0.15
         if score > best_score:
             best = candidate
@@ -880,6 +886,9 @@ def choose_best_match(current_row, prior_rows):
     shared = tokenize(best["proposal_title"]) & title_tokens if best else set()
     exact_or_related = best and best["overlap_theme"] in related_themes.get(theme, {theme})
     if best_score < 0.45 and not (exact_or_related and shared and best_score >= 0.35):
+        return None, "", ""
+    if not shared:
+        # same theme and agency but no title word in common is not a continuation
         return None, "", ""
 
     relation = "continuation"

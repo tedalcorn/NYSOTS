@@ -36,8 +36,8 @@
         "landing_url": "https://www.governor.ny.gov/keywords/2026-state-state"
       }
     ],
-    "generated_at_iso": "2026-12-02T12:28:16-05:00",
-    "generated_at_label": "12/2/26 12:28pm"
+    "generated_at_iso": "2026-12-02T12:54:53-05:00",
+    "generated_at_label": "12/2/26 12:54pm"
   },
   "commitments": [
     {
@@ -13322,9 +13322,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022182",
-      "matched_prior_title": "Increase Access to Childcare for 100,000 Families and Invest $75 Million in Wages for Childcare Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "budget appropriation or program line",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -13906,9 +13906,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022181",
-      "matched_prior_title": "Provide Schools with Billions of Dollars by Fully Funding Foundation Aid",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -14195,8 +14195,8 @@
         "College and Workforce Pathways"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022186",
-      "matched_prior_title": "Expand Access to College-Level Courses",
+      "matched_prior_commitment_id": "2022188",
+      "matched_prior_title": "Provide Tuition-Free Workforce Credential Programs at Community Colleges for High-Demand Fields",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -14251,9 +14251,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022182",
-      "matched_prior_title": "Increase Access to Childcare for 100,000 Families and Invest $75 Million in Wages for Childcare Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -14426,8 +14426,8 @@
         "College and Workforce Pathways"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022186",
-      "matched_prior_title": "Expand Access to College-Level Courses",
+      "matched_prior_commitment_id": "2022008",
+      "matched_prior_title": "Expand Workforce Development Partnerships to Build a Human Services Talent Pipeline",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -15052,9 +15052,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022001",
-      "matched_prior_title": "Make a $10 Billion Investment in Healthcare and Support Wages for Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -15345,9 +15345,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022181",
-      "matched_prior_title": "Provide Schools with Billions of Dollars by Fully Funding Foundation Aid",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -15403,9 +15403,9 @@
       "theme_labels": [
         "Economic Development"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022048",
-      "matched_prior_title": "Provide $100 Million of Relief for 195,000 Small Businesses",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -15635,9 +15635,9 @@
       "theme_labels": [
         "Technology and Innovation"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022119",
-      "matched_prior_title": "Launch a Billion-Dollar Plan to Assist Small Businesses",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -15693,9 +15693,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022004",
-      "matched_prior_title": "Award Prior Learning Credit across SUNY and CUNY",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -15769,9 +15769,9 @@
       "theme_labels": [
         "Technology and Innovation"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022123",
-      "matched_prior_title": "Bring a New National Semiconductor Technology Center and Additional Chip Fabrication Plants to New York State",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -15827,9 +15827,9 @@
       "theme_labels": [
         "Government Operations"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2022055",
-      "matched_prior_title": "Recruit the Next Generation of Public Servants",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -16454,9 +16454,9 @@
       "theme_labels": [
         "Tenant Protection"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2022133",
-      "matched_prior_title": "Pilot a Program to Create Affordable Homeownership Projects That Prioritize Resident Control and Permanent Affordability",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -16741,9 +16741,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022037",
-      "matched_prior_title": "Expand the Level and Scope of the State\u2019s Direct Support to Local Law Enforcement",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -16853,9 +16853,9 @@
       "theme_labels": [
         "Mental Health"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2022018",
-      "matched_prior_title": "Improve Access to Child Health Plus Insurance and to Mental and Behavioral Health Services for Children in Low-Income Households",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -16910,9 +16910,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2022113",
-      "matched_prior_title": "Advance the Transformative \u201cInterborough Express\u201d to Enhance Regional Mobility and Serve Nearly 1 Million New Yorkers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -17495,8 +17495,8 @@
         "Mental Health"
       ],
       "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2022018",
-      "matched_prior_title": "Improve Access to Child Health Plus Insurance and to Mental and Behavioral Health Services for Children in Low-Income Households",
+      "matched_prior_commitment_id": "2022130",
+      "matched_prior_title": "Create and Preserve 10,000 Supportive Housing Units",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -17724,9 +17724,9 @@
       "theme_labels": [
         "Technology and Innovation"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022119",
-      "matched_prior_title": "Launch a Billion-Dollar Plan to Assist Small Businesses",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -17784,8 +17784,8 @@
         "Climate and Environment"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022166",
-      "matched_prior_title": "Increase Funding for the Clean Water, Clean Air and Green Jobs Environmental Bond Act to $4 Billion",
+      "matched_prior_commitment_id": "2022128",
+      "matched_prior_title": "Bring Affordable Broadband to New Yorkers and Transform the State\u2019s Digital Infrastructure with over $1 Billion in New Investments",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -18011,9 +18011,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022001",
-      "matched_prior_title": "Make a $10 Billion Investment in Healthcare and Support Wages for Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -18307,9 +18307,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022181",
-      "matched_prior_title": "Provide Schools with Billions of Dollars by Fully Funding Foundation Aid",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -18654,9 +18654,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022113",
-      "matched_prior_title": "Advance the Transformative \u201cInterborough Express\u201d to Enhance Regional Mobility and Serve Nearly 1 Million New Yorkers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -18713,8 +18713,8 @@
         "Technology and Innovation"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022119",
-      "matched_prior_title": "Launch a Billion-Dollar Plan to Assist Small Businesses",
+      "matched_prior_commitment_id": "2022056",
+      "matched_prior_title": "Expand the State\u2019s Technology Talent Pipeline",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -19134,9 +19134,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022182",
-      "matched_prior_title": "Increase Access to Childcare for 100,000 Families and Invest $75 Million in Wages for Childcare Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -19195,8 +19195,8 @@
         "Health Care"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022083",
-      "matched_prior_title": "Create the Pharmacy Benefits Bureau to Lower the Cost of Prescription Drugs",
+      "matched_prior_commitment_id": "2022002",
+      "matched_prior_title": "Increase the Training Capacity of Medical Institutions",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -19655,8 +19655,8 @@
         "Food Access and Agriculture"
       ],
       "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2022071",
-      "matched_prior_title": "Build Local Food Systems to Ensure a Resilient Supply Chain",
+      "matched_prior_commitment_id": "2022075",
+      "matched_prior_title": "Expand SNAP Access to New York State Farms",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -19828,9 +19828,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022182",
-      "matched_prior_title": "Increase Access to Childcare for 100,000 Families and Invest $75 Million in Wages for Childcare Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -19885,9 +19885,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022182",
-      "matched_prior_title": "Increase Access to Childcare for 100,000 Families and Invest $75 Million in Wages for Childcare Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -20471,9 +20471,9 @@
       "theme_labels": [
         "Disability Inclusion"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022009",
-      "matched_prior_title": "Grow the Home and Community-Based Health Care Workforce Through Benefits and Skills Development",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -20935,9 +20935,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2022113",
-      "matched_prior_title": "Advance the Transformative \u201cInterborough Express\u201d to Enhance Regional Mobility and Serve Nearly 1 Million New Yorkers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -21110,9 +21110,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022113",
-      "matched_prior_title": "Advance the Transformative \u201cInterborough Express\u201d to Enhance Regional Mobility and Serve Nearly 1 Million New Yorkers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -21341,9 +21341,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022182",
-      "matched_prior_title": "Increase Access to Childcare for 100,000 Families and Invest $75 Million in Wages for Childcare Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -21398,9 +21398,9 @@
       "theme_labels": [
         "Cyber and Emergency Response"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022011",
-      "matched_prior_title": "Improve Training and Coordination Between EMS Professionals Statewide",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -21571,9 +21571,9 @@
       "theme_labels": [
         "Immigrant Support"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2022212",
-      "matched_prior_title": "Increase Funding for the Liberty Defense Project",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -21745,9 +21745,9 @@
       "theme_labels": [
         "Criminal Justice Reform"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2022059",
-      "matched_prior_title": "Refocus Parole Officers on Career Planning and Job Placement",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "cleaned_toc_pass",
       "notes": "First-pass coding from 2023 SOTS table of contents.",
@@ -22101,9 +22101,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -23218,9 +23218,9 @@
       "theme_labels": [
         "Food Access and Agriculture"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023089",
-      "matched_prior_title": "Expand Urban Agriculture Infrastructure and Community Gardens",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -23332,9 +23332,9 @@
       "theme_labels": [
         "Medicaid and Insurance"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023045",
-      "matched_prior_title": "Expand the Medicaid Buy-In Program for New Yorkers with Disabilities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -23392,9 +23392,9 @@
       "theme_labels": [
         "Digital Government"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023134",
-      "matched_prior_title": "Save Time for Residents and State Workers with E-Signature Technology",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -23450,9 +23450,9 @@
       "theme_labels": [
         "Medicaid and Insurance"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2023045",
-      "matched_prior_title": "Expand the Medicaid Buy-In Program for New Yorkers with Disabilities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -23915,9 +23915,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023049",
-      "matched_prior_title": "Revitalize Emergency Medical Services and Medical Transportation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -24273,9 +24273,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023072",
-      "matched_prior_title": "Directly Admit All New York Students to Their Local Community Colleges",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -24330,9 +24330,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023035",
-      "matched_prior_title": "Combat the Flow of Fentanyl Into Our Communities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -24387,9 +24387,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -24444,9 +24444,9 @@
       "theme_labels": [
         "Medicaid and Insurance"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023045",
-      "matched_prior_title": "Expand the Medicaid Buy-In Program for New Yorkers with Disabilities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -24504,9 +24504,9 @@
       "theme_labels": [
         "Mental Health"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023019",
-      "matched_prior_title": "Increase Operational Capacity for Inpatient Psychiatric Treatment by 1,000 Beds",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -24906,9 +24906,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023035",
-      "matched_prior_title": "Combat the Flow of Fentanyl Into Our Communities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -25315,9 +25315,9 @@
       "theme_labels": [
         "Criminal Justice Reform"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023024",
-      "matched_prior_title": "Triple Investment in Reentry Services to Improve Public Safety",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -25783,9 +25783,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -25840,9 +25840,9 @@
       "theme_labels": [
         "Mental Health"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023018",
-      "matched_prior_title": "Expand Mental Health Services for School-Aged Children",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -25959,9 +25959,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023077",
-      "matched_prior_title": "Modernize and Streamline the State\u2019s Training and Employment Infrastructure",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -26126,9 +26126,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023027",
-      "matched_prior_title": "Launch an Unprecedented Four New State Police Academy Classes",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -26412,9 +26412,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023027",
-      "matched_prior_title": "Launch an Unprecedented Four New State Police Academy Classes",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -26816,8 +26816,8 @@
         "Mental Health"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023022",
-      "matched_prior_title": "Create 3,500 New Housing Units for Individuals with Mental Illness",
+      "matched_prior_commitment_id": "2023044",
+      "matched_prior_title": "Expand Medicaid Coverage of Preventative Health Services",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -27276,9 +27276,9 @@
       "theme_labels": [
         "Food Access and Agriculture"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023089",
-      "matched_prior_title": "Expand Urban Agriculture Infrastructure and Community Gardens",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -27570,9 +27570,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2023119",
-      "matched_prior_title": "Secure the MTA\u2019s Future",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -27863,9 +27863,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023072",
-      "matched_prior_title": "Directly Admit All New York Students to Their Local Community Colleges",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -28273,9 +28273,9 @@
       "theme_labels": [
         "Food Access and Agriculture"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2023089",
-      "matched_prior_title": "Expand Urban Agriculture Infrastructure and Community Gardens",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -28448,9 +28448,9 @@
       "theme_labels": [
         "Climate and Environment"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023063",
-      "matched_prior_title": "Invest in Critical Water Quality Infrastructure",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -28506,9 +28506,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -28564,9 +28564,9 @@
       "theme_labels": [
         "Economic Development"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023082",
-      "matched_prior_title": "Establish Minority and Women\u2019s Business Enterprises Certification Reciprocity",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -28679,8 +28679,8 @@
         "Disability Inclusion"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023101",
-      "matched_prior_title": "Designate New York as a Model Employer for People with Disabilities",
+      "matched_prior_commitment_id": "2023100",
+      "matched_prior_title": "Connect People with Disabilities to Inclusive Internships",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -28915,8 +28915,8 @@
         "Food Access and Agriculture"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023090",
-      "matched_prior_title": "Provide Grant Funding to Expand Food Access",
+      "matched_prior_commitment_id": "2023091",
+      "matched_prior_title": "Increase Food Manufacturing",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -29142,9 +29142,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -29559,9 +29559,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023072",
-      "matched_prior_title": "Directly Admit All New York Students to Their Local Community Colleges",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -29901,9 +29901,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023119",
-      "matched_prior_title": "Secure the MTA\u2019s Future",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -30017,8 +30017,8 @@
         "Health Care"
       ],
       "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "matched_prior_commitment_id": "2023047",
+      "matched_prior_title": "Protect New Yorkers from Medical Debt and Other Burdensome Medical Costs",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -30894,9 +30894,9 @@
       "theme_labels": [
         "Climate and Environment"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023063",
-      "matched_prior_title": "Invest in Critical Water Quality Infrastructure",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31011,9 +31011,9 @@
       "theme_labels": [
         "Housing"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023012",
-      "matched_prior_title": "Support Homeowners in High-Need Communities of Color",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31126,8 +31126,8 @@
         "Child Care Access"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023111",
-      "matched_prior_title": "Streamline and Centralize the Application for Child Care Assistance",
+      "matched_prior_commitment_id": "2023015",
+      "matched_prior_title": "Include Child Care in New Residential Construction",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31350,9 +31350,9 @@
       "theme_labels": [
         "Housing"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023012",
-      "matched_prior_title": "Support Homeowners in High-Need Communities of Color",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31407,9 +31407,9 @@
       "theme_labels": [
         "Medicaid and Insurance"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023045",
-      "matched_prior_title": "Expand the Medicaid Buy-In Program for New Yorkers with Disabilities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31637,9 +31637,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31694,9 +31694,9 @@
       "theme_labels": [
         "Government Operations"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023106",
-      "matched_prior_title": "Protect New Yorkers from Predatory Banking Fees",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31752,8 +31752,8 @@
         "Child Care Access"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023111",
-      "matched_prior_title": "Streamline and Centralize the Application for Child Care Assistance",
+      "matched_prior_commitment_id": "2023015",
+      "matched_prior_title": "Include Child Care in New Residential Construction",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -31865,9 +31865,9 @@
       "theme_labels": [
         "Government Operations"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023139",
-      "matched_prior_title": "Expand Access to Paid Parental Leave",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -32040,9 +32040,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -32428,9 +32428,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2023051",
-      "matched_prior_title": "Lead the Way for a Tobacco-Free Generation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -32486,8 +32486,8 @@
         "Government Operations"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023148",
-      "matched_prior_title": "Rewrite the Alcohol and Beverage Control Law on a Policy-Neutral Basis",
+      "matched_prior_commitment_id": "2023142",
+      "matched_prior_title": "Streamline LLC, LLP, and LP Formation",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -32656,9 +32656,9 @@
       "theme_labels": [
         "Equity and Inclusion"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023107",
-      "matched_prior_title": "Increase Access to Education for Public Assistance Recipients",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -32828,9 +32828,9 @@
       "theme_labels": [
         "Disability Inclusion"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023100",
-      "matched_prior_title": "Connect People with Disabilities to Inclusive Internships",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -32885,9 +32885,9 @@
       "theme_labels": [
         "Disability Inclusion"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023099",
-      "matched_prior_title": "Reinvigorate the Interagency Coordinating Council for Services to Persons Who Are Deaf, Deafblind, or Hard of Hearing",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -33169,9 +33169,9 @@
       "theme_labels": [
         "Medicaid and Insurance"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023045",
-      "matched_prior_title": "Expand the Medicaid Buy-In Program for New Yorkers with Disabilities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -33338,9 +33338,9 @@
       "theme_labels": [
         "Housing"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023012",
-      "matched_prior_title": "Support Homeowners in High-Need Communities of Color",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -33568,8 +33568,8 @@
         "Medicaid and Insurance"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2023045",
-      "matched_prior_title": "Expand the Medicaid Buy-In Program for New Yorkers with Disabilities",
+      "matched_prior_commitment_id": "2023113",
+      "matched_prior_title": "Expedite Enrollment for Families Receiving Other Benefits",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2024 SOTS table of contents.",
@@ -33679,9 +33679,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024070",
-      "matched_prior_title": "Strengthen 988 Counseling for Pregnant New Yorkers and New Parents",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -33907,9 +33907,9 @@
       "theme_labels": [
         "Aging and Long-Term Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024144",
-      "matched_prior_title": "Expand Coverage for Health-Related Social Needs",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -34021,9 +34021,9 @@
       "theme_labels": [
         "Food Access and Agriculture"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024188",
-      "matched_prior_title": "Create the Agricultural Workforce One-Stop Shop",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -34418,9 +34418,9 @@
       "theme_labels": [
         "Government Operations"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024047",
-      "matched_prior_title": "Regulate \u201cBuy Now, Pay Later\u201d Loans",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -34476,9 +34476,9 @@
       "theme_labels": [
         "Cyber and Emergency Response"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024052",
-      "matched_prior_title": "Lead by Example with Responsible AI Governance",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -34764,8 +34764,8 @@
         "College and Workforce Pathways"
       ],
       "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2024128",
-      "matched_prior_title": "Expand State Apprenticeships to Youth and Public Service Workers",
+      "matched_prior_commitment_id": "2024189",
+      "matched_prior_title": "Promote a One Health Approach as Part of New York's Agrifood System",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -35389,9 +35389,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024159",
-      "matched_prior_title": "Provide Grants to Sustain Child Care Programs",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -35449,9 +35449,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024051",
-      "matched_prior_title": "Establish Empire AI Consortium to Drive Research and Innovation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -36351,9 +36351,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024025",
-      "matched_prior_title": "Expand the List of Crimes Eligible for Prosecution as a Hate Crime",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -36569,9 +36569,9 @@
       "theme_labels": [
         "Government Operations"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024123",
-      "matched_prior_title": "Expand Localities' Access to DASNY Construction Services",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -36792,9 +36792,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024197",
-      "matched_prior_title": "Make it Possible to Extend the Second Avenue Subway West",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -36911,9 +36911,9 @@
       "theme_labels": [
         "Mental Health"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024011",
-      "matched_prior_title": "Establish a School-Based Mental Health Clinic in Any School That Wants One",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -37025,9 +37025,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024030",
-      "matched_prior_title": "Fund Local Law Enforcement and Expand Evidence Collection to Combat Retail Theft",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -37818,9 +37818,9 @@
       "theme_labels": [
         "Cyber and Emergency Response"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2024193",
-      "matched_prior_title": "Grow the New York State Joint Security Operations Center",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -37935,9 +37935,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2024046",
-      "matched_prior_title": "Prohibit Unfair Business Practices",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -38387,9 +38387,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2024030",
-      "matched_prior_title": "Fund Local Law Enforcement and Expand Evidence Collection to Combat Retail Theft",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -38732,9 +38732,9 @@
       "theme_labels": [
         "Economic Development"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024120",
-      "matched_prior_title": "Invest in Shovel-Ready Sites to Attract Businesses",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -38843,9 +38843,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024128",
-      "matched_prior_title": "Expand State Apprenticeships to Youth and Public Service Workers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -39651,8 +39651,8 @@
         "Health Care"
       ],
       "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2024070",
-      "matched_prior_title": "Strengthen 988 Counseling for Pregnant New Yorkers and New Parents",
+      "matched_prior_commitment_id": "2024153",
+      "matched_prior_title": "Modernize Vital Records to Meet the Needs of New Yorkers",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -39881,9 +39881,9 @@
       "theme_labels": [
         "Medicaid and Insurance"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2024145",
-      "matched_prior_title": "Expand Access to Quality Dental Care",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -40160,9 +40160,9 @@
       "theme_labels": [
         "Economic Development"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2024120",
-      "matched_prior_title": "Invest in Shovel-Ready Sites to Attract Businesses",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -40270,9 +40270,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "expansion",
-      "matched_prior_commitment_id": "2024048",
-      "matched_prior_title": "Ensure New Yorkers Don't Get Buried by Medical Debt",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -40499,9 +40499,9 @@
       "theme_labels": [
         "Climate and Environment"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024095",
-      "matched_prior_title": "Update Coastal Erosion Hazard Area Maps",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -40675,9 +40675,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024051",
-      "matched_prior_title": "Establish Empire AI Consortium to Drive Research and Innovation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -40790,8 +40790,8 @@
         "Public Safety"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024044",
-      "matched_prior_title": "Reduce Fatal Fires",
+      "matched_prior_commitment_id": "2024039",
+      "matched_prior_title": "Establish SAFE Fund to Support Survivors in Immediate Crisis",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -40907,9 +40907,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024051",
-      "matched_prior_title": "Establish Empire AI Consortium to Drive Research and Innovation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41022,9 +41022,9 @@
       "theme_labels": [
         "Housing"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024053",
-      "matched_prior_title": "Make Pro-Housing Designation a Requirement of Key State Funding Programs",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41189,9 +41189,9 @@
       "theme_labels": [
         "Food Access and Agriculture"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024188",
-      "matched_prior_title": "Create the Agricultural Workforce One-Stop Shop",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41422,9 +41422,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024072",
-      "matched_prior_title": "Ensure Instructional Best Practices in Districts Around the State",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41480,9 +41480,9 @@
       "theme_labels": [
         "Climate and Environment"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024095",
-      "matched_prior_title": "Update Coastal Erosion Hazard Area Maps",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41537,9 +41537,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024197",
-      "matched_prior_title": "Make it Possible to Extend the Second Avenue Subway West",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41710,9 +41710,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2024197",
-      "matched_prior_title": "Make it Possible to Extend the Second Avenue Subway West",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41767,9 +41767,9 @@
       "theme_labels": [
         "Disability Inclusion"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2024166",
-      "matched_prior_title": "Issue Olmstead Plan for All People with Disabilities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41824,9 +41824,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024072",
-      "matched_prior_title": "Ensure Instructional Best Practices in Districts Around the State",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -41998,8 +41998,8 @@
         "Economic Development"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024120",
-      "matched_prior_title": "Invest in Shovel-Ready Sites to Attract Businesses",
+      "matched_prior_commitment_id": "2024127",
+      "matched_prior_title": "Promote Economic Growth Through Investment in the Arts",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -42226,9 +42226,9 @@
       "theme_labels": [
         "Government Operations"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024184",
-      "matched_prior_title": "Establish a New York State Design System",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -42399,8 +42399,8 @@
         "Health Care"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024071",
-      "matched_prior_title": "Train Providers to Recognize and Treat Mental Health Conditions",
+      "matched_prior_commitment_id": "2024069",
+      "matched_prior_title": "Expand Mental Health Screenings",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -42684,8 +42684,8 @@
         "Government Operations"
       ],
       "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2024185",
-      "matched_prior_title": "Hire More State Workers and Alleviate the Public Sector Staffing Crisis",
+      "matched_prior_commitment_id": "2024184",
+      "matched_prior_title": "Establish a New York State Design System",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -42970,9 +42970,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024025",
-      "matched_prior_title": "Expand the List of Crimes Eligible for Prosecution as a Hate Crime",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -43087,8 +43087,8 @@
         "Government Operations"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024184",
-      "matched_prior_title": "Establish a New York State Design System",
+      "matched_prior_commitment_id": "2024186",
+      "matched_prior_title": "Remove Educational Barriers to Employment in State Government",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -43611,9 +43611,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024070",
-      "matched_prior_title": "Strengthen 988 Counseling for Pregnant New Yorkers and New Parents",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -43728,9 +43728,9 @@
       "theme_labels": [
         "Transit and MTA"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024197",
-      "matched_prior_title": "Make it Possible to Extend the Second Avenue Subway West",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -43785,9 +43785,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024028",
-      "matched_prior_title": "Establish Federal, State, and Local Law Enforcement Joint Operation",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -44185,9 +44185,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024025",
-      "matched_prior_title": "Expand the List of Crimes Eligible for Prosecution as a Hate Crime",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -44299,9 +44299,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024070",
-      "matched_prior_title": "Strengthen 988 Counseling for Pregnant New Yorkers and New Parents",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -44359,9 +44359,9 @@
       "theme_labels": [
         "Mental Health"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024011",
-      "matched_prior_title": "Establish a School-Based Mental Health Clinic in Any School That Wants One",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -44416,9 +44416,9 @@
       "theme_labels": [
         "Housing"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024053",
-      "matched_prior_title": "Make Pro-Housing Designation a Requirement of Key State Funding Programs",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -44531,9 +44531,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024039",
-      "matched_prior_title": "Establish SAFE Fund to Support Survivors in Immediate Crisis",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -44589,8 +44589,8 @@
         "Economic Development"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024120",
-      "matched_prior_title": "Invest in Shovel-Ready Sites to Attract Businesses",
+      "matched_prior_commitment_id": "2024124",
+      "matched_prior_title": "Help Small Businesses Navigate Environmental Regulations",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -44876,8 +44876,8 @@
         "Economic Development"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2024120",
-      "matched_prior_title": "Invest in Shovel-Ready Sites to Attract Businesses",
+      "matched_prior_commitment_id": "2024122",
+      "matched_prior_title": "Transform Blighted Communities",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -45046,9 +45046,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2024048",
-      "matched_prior_title": "Ensure New Yorkers Don't Get Buried by Medical Debt",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2025 SOTS table of contents.",
@@ -45460,9 +45460,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025018",
-      "matched_prior_title": "Launch College in High School Opportunity Fund",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -45517,9 +45517,9 @@
       "theme_labels": [
         "Technology and Innovation"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025055",
-      "matched_prior_title": "Turbocharge Hiring by Startups",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -45750,9 +45750,9 @@
       "theme_labels": [
         "Not yet identified"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025169",
-      "matched_prior_title": "Continue and Expand Support for Street Outreach Activities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -45927,9 +45927,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -46273,9 +46273,9 @@
       "theme_labels": [
         "Not yet identified"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025194",
-      "matched_prior_title": "Expand and Strengthen the Resilient and Ready Programs",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -46397,9 +46397,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -46575,9 +46575,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025016",
-      "matched_prior_title": "Boost Literacy with Free Books from Dolly Parton's Imagination Library",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -46693,9 +46693,9 @@
       "theme_labels": [
         "Not yet identified"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025169",
-      "matched_prior_title": "Continue and Expand Support for Street Outreach Activities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -46858,9 +46858,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025031",
-      "matched_prior_title": "Strengthen the State's Response Against Transnational Criminal Networks",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -47083,9 +47083,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025028",
-      "matched_prior_title": "Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -47199,9 +47199,9 @@
       "theme_labels": [
         "Aging and Long-Term Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025108",
-      "matched_prior_title": "Expand Affordable Farmworker Housing",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -47256,9 +47256,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025152",
-      "matched_prior_title": "Extend the Safety Net Transformation Program",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -47313,9 +47313,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025002",
-      "matched_prior_title": "Give Back $3 Billion in Inflation Rebates to New Yorkers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -47715,9 +47715,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025034",
-      "matched_prior_title": "Support Safe and Vibrant Communities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -48002,9 +48002,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025028",
-      "matched_prior_title": "Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -48116,9 +48116,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025028",
-      "matched_prior_title": "Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -48233,8 +48233,8 @@
         "Traffic Safety"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025049",
-      "matched_prior_title": "Allow New York City to Lower Speed Limits in Bike Lanes",
+      "matched_prior_commitment_id": "2025047",
+      "matched_prior_title": "Improve Safety at New York City's Elementary School Intersections",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -48579,9 +48579,9 @@
       "theme_labels": [
         "Equity and Inclusion"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025130",
-      "matched_prior_title": "Expand Statewide Targeted Reductions in Intimate Partner Violence",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -48754,9 +48754,9 @@
       "theme_labels": [
         "Technology and Innovation"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025055",
-      "matched_prior_title": "Turbocharge Hiring by Startups",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -49099,9 +49099,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025074",
-      "matched_prior_title": "Expand Enforcement Power Following an Unpaid Wage Theft Judgment",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -49623,9 +49623,9 @@
       "theme_labels": [
         "Economic Development"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025050",
-      "matched_prior_title": "Promote Opportunity with Electric Readiness for Underdeveloped Properties Fund",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "budget appropriation, program awards, or fiscal documents",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -49681,8 +49681,8 @@
         "Housing"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025097",
-      "matched_prior_title": "Support First-Time Homebuyers' Down Payment Assistance",
+      "matched_prior_commitment_id": "2025106",
+      "matched_prior_title": "Unlock Historic Tax Credits by Decoupling and Expanding Eligibility",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -49974,9 +49974,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025034",
-      "matched_prior_title": "Support Safe and Vibrant Communities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -50089,9 +50089,9 @@
       "theme_labels": [
         "Child Care Access"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025016",
-      "matched_prior_title": "Boost Literacy with Free Books from Dolly Parton's Imagination Library",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -50146,9 +50146,9 @@
       "theme_labels": [
         "Climate and Environment"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025022",
-      "matched_prior_title": "Invest in New York State's Recreation Infrastructure",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -50318,9 +50318,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -50605,9 +50605,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025074",
-      "matched_prior_title": "Expand Enforcement Power Following an Unpaid Wage Theft Judgment",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -50663,9 +50663,9 @@
       "theme_labels": [
         "Transportation"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025118",
-      "matched_prior_title": "Invest in New York Roads and Statewide Transit",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -50779,9 +50779,9 @@
       "theme_labels": [
         "Aging and Long-Term Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025164",
-      "matched_prior_title": "Advance Integrated Care for Better Health Outcomes",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -50895,9 +50895,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025028",
-      "matched_prior_title": "Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -51419,9 +51419,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025040",
-      "matched_prior_title": "Expand Educational Pathways to Public Service Careers",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -51648,9 +51648,9 @@
       "theme_labels": [
         "Climate and Environment"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025022",
-      "matched_prior_title": "Invest in New York State's Recreation Infrastructure",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -51825,9 +51825,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "follow_on",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "executive order, agency launch, or official announcement",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -52062,9 +52062,9 @@
       "theme_labels": [
         "Medicaid and Insurance"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025010",
-      "matched_prior_title": "Expand Lactation Support Services",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -52119,9 +52119,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025074",
-      "matched_prior_title": "Expand Enforcement Power Following an Unpaid Wage Theft Judgment",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -52176,9 +52176,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025074",
-      "matched_prior_title": "Expand Enforcement Power Following an Unpaid Wage Theft Judgment",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -52526,9 +52526,9 @@
       "theme_labels": [
         "Not yet identified"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025194",
-      "matched_prior_title": "Expand and Strengthen the Resilient and Ready Programs",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -52585,9 +52585,9 @@
       "theme_labels": [
         "Economic Development"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025050",
-      "matched_prior_title": "Promote Opportunity with Electric Readiness for Underdeveloped Properties Fund",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -52819,8 +52819,8 @@
         "Economic Development"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025050",
-      "matched_prior_title": "Promote Opportunity with Electric Readiness for Underdeveloped Properties Fund",
+      "matched_prior_commitment_id": "2025075",
+      "matched_prior_title": "Align Child Labor Law Penalties with Severity of Violation",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -52879,9 +52879,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -53110,9 +53110,9 @@
       "theme_labels": [
         "Transportation"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025118",
-      "matched_prior_title": "Invest in New York Roads and Statewide Transit",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -53167,9 +53167,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025074",
-      "matched_prior_title": "Expand Enforcement Power Following an Unpaid Wage Theft Judgment",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -53225,9 +53225,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -53285,9 +53285,9 @@
       "theme_labels": [
         "Education"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025028",
-      "matched_prior_title": "Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -53515,9 +53515,9 @@
       "theme_labels": [
         "Food Access and Agriculture"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025061",
-      "matched_prior_title": "Enhance Local Food Supply Chains",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -53978,9 +53978,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025152",
-      "matched_prior_title": "Extend the Safety Net Transformation Program",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -54095,8 +54095,8 @@
         "Medicaid and Insurance"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025153",
-      "matched_prior_title": "Expand Access to Infertility Treatments",
+      "matched_prior_commitment_id": "2025154",
+      "matched_prior_title": "Increase Access to Lifesaving Obesity Drugs",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -54267,9 +54267,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -54324,9 +54324,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025157",
-      "matched_prior_title": "Strengthen Reporting Requirements for Healthcare Investors",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -54501,9 +54501,9 @@
       "theme_labels": [
         "Equity and Inclusion"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025130",
-      "matched_prior_title": "Expand Statewide Targeted Reductions in Intimate Partner Violence",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -54616,9 +54616,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025157",
-      "matched_prior_title": "Strengthen Reporting Requirements for Healthcare Investors",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -55424,9 +55424,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025033",
-      "matched_prior_title": "Streamline and Clarify Discovery Requirements",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -55484,8 +55484,8 @@
         "Government Operations"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025085",
-      "matched_prior_title": "Improve Tracking and Transparency for State Assets and Capital Projects",
+      "matched_prior_commitment_id": "2025094",
+      "matched_prior_title": "Expand and Extend Public Broadband and Cell Service",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -55601,9 +55601,9 @@
       "theme_labels": [
         "Health Care"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025152",
-      "matched_prior_title": "Extend the Safety Net Transformation Program",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -55715,9 +55715,9 @@
       "theme_labels": [
         "Traffic Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025046",
-      "matched_prior_title": "Strengthen Drugged Driving Laws",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -55773,8 +55773,8 @@
         "Health Care"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025157",
-      "matched_prior_title": "Strengthen Reporting Requirements for Healthcare Investors",
+      "matched_prior_commitment_id": "2025137",
+      "matched_prior_title": "Streamline County Oversight and Enhance Funding",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -56124,8 +56124,8 @@
         "Food Access and Agriculture"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025061",
-      "matched_prior_title": "Enhance Local Food Supply Chains",
+      "matched_prior_commitment_id": "2025008",
+      "matched_prior_title": "Increase Dual Enrollment in Supplemental Nutrition Assistance Program and Special Supplemental Nutrition Program for Women, Infants, and Children",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -56464,9 +56464,9 @@
       "theme_labels": [
         "Not yet identified"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025194",
-      "matched_prior_title": "Expand and Strengthen the Resilient and Ready Programs",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -56697,9 +56697,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025031",
-      "matched_prior_title": "Strengthen the State's Response Against Transnational Criminal Networks",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -56817,9 +56817,9 @@
       "theme_labels": [
         "College and Workforce Pathways"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025020",
-      "matched_prior_title": "Invest in Student Success at the State University of New York",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -56984,9 +56984,9 @@
       "theme_labels": [
         "Public Safety"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025034",
-      "matched_prior_title": "Support Safe and Vibrant Communities",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -57043,8 +57043,8 @@
         "Housing"
       ],
       "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025101",
-      "matched_prior_title": "Create a Pro-Housing Supply Infrastructure Fund",
+      "matched_prior_commitment_id": "2025106",
+      "matched_prior_title": "Unlock Historic Tax Credits by Decoupling and Expanding Eligibility",
       "status_evidence_needed": "implementation metrics, agency reports, or budget plus rollout evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -57100,9 +57100,9 @@
       "theme_labels": [
         "Labor and Affordability"
       ],
-      "continuity_to_prior_year": "continuation",
-      "matched_prior_commitment_id": "2025074",
-      "matched_prior_title": "Expand Enforcement Power Following an Unpaid Wage Theft Judgment",
+      "continuity_to_prior_year": "new",
+      "matched_prior_commitment_id": "",
+      "matched_prior_title": "",
       "status_evidence_needed": "agency report or official implementation evidence",
       "source_quality": "first_pass_toc",
       "notes": "First-pass coding from 2026 SOTS table of contents.",
@@ -63555,10 +63555,10 @@
     },
     "continuity_counts": {
       "base_year": 226,
-      "new": 353,
-      "continuation": 319,
-      "expansion": 62,
-      "follow_on": 27
+      "new": 520,
+      "continuation": 179,
+      "expansion": 45,
+      "follow_on": 17
     },
     "progress_counts": {
       "not_assessed": 987

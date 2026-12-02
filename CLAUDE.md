@@ -26,3 +26,48 @@ Fixes 2026-10-17 (commit fa7734f, pushed and verified live):
   "$1. billion" in 44 places); the "$1. Billion" title override was removed.
 - Pipeline order: build_analysis_outputs.py -> extract_commitment_text.py -> rerun_text_inference.py -> build_site_data.py
   -> cp site/data/site-data.json docs/data/
+
+Completeness fixes and agency provenance, 2026-12-02 (commit c6fee31 plus a follow-up the same day; pushed, live):
+- Trigger: comparing the tracker with a manually built list showed whole groups of proposals missing. All were in the
+  books' contents pages. Causes, all in the generators:
+  - `generate_2022_tracker.py` read contents pages 11-19; the contents end on 20 (five ethics/voting proposals lost).
+    A Part with no bulleted proposals (Part IV-G, the ConnectALL broadband plan) produced nothing; it is now one item.
+  - `generate_2023_tracker.py` read pages 12-20; the contents end on 21 (all eleven Section XIV proposals lost).
+    Also: `part` was never reset at a new SECTION, so ~80 rows carried "Part IV-C" as their subsection; and Section XI
+    (child care) was labeled "Government / democracy" (now "Child care").
+  - `generate_later_year_trackers.py`: the running page header glued to the last contents line of each page prefixed
+    the next title, which cleaning then dropped as a "source header" (two 2024 proposals); the foreword was prepended
+    to the first proposal's title (2025's middle-class tax cut).
+- Group headings: `toc_structure.py` reads the contents pages independently, with nesting. In 2024-2026 an entry with
+  entries nested under it is a group heading, not a proposal; `clean_later_year_rows` drops those in addition to the
+  hand list (34 rows that had been counted as commitments, ten of them with no text at all).
+- Corpus 1,001 -> 987 (2022 226, 2023 148, 2024 203, 2025 202, 2026 208): 20 added, 34 headings removed.
+  IDs are positional, so 620 commitments were renumbered. `id-changes-2026-12-02.csv` maps old to new.
+  `sots/record-health-mh/data` was remapped with it the same day.
+- **Quality step (run it every time, last in the pipeline):** `run_quality_checks.py` now exits non-zero and lists
+  problems if (a) any contents entry is neither in the inventory nor dropped for a stated reason, (b) a
+  Section/Part/Chapter has nothing listed under it and no inventory item, (c) a heading in the body of a book matches
+  no contents entry or inventory item, or (d) an inventory item has no body text. Details in
+  `contents-reconciliation.csv`. `toc_structure.py` finds the contents pages itself and shares no page ranges with the
+  generators, so a wrong range in a generator cannot hide from it. Run against the pre-fix data it reports 31 problems.
+- Lead agency now carries its basis (`lead_agency_basis`, `lead_agency_basis_detail` in the inventories and site data):
+  - `named`: the proposal's title or text names the agency (439 items). Lead = named in the title, else named most
+    often; other named agencies are supporting.
+  - `inferred`: nothing is named; the lead is a guess from the subject of the title (`TOPIC_AGENCY_RULES` in
+    `build_analysis_outputs.py`), else from the chapter (the generators' `infer_agencies`) (494 items). The site shows
+    these in italics with the reason.
+  - `assigned`: `MANUAL_ROW_OVERRIDES` (7). Blank: no basis for a guess (47).
+  - Checked offline against an outside list of known leads for 2022-2025: named leads agreed 85% of the time, inferred
+    79%. That list is not in this repo and nothing was copied from it; it was used only to choose between rule designs.
+- Trap found the same day: `choose_best_match` adds 0.15 when two items share a lead agency. Once nearly every item had
+  a lead, that bonus plus the theme bonus linked items with no title word in common, and the share of "new" items fell
+  from about 65% to about 46%. Fixed: the agency bonus applies only when both leads are named or assigned, and a match
+  needs at least one shared title word. After any change to agency or theme assignment, check
+  `crosswalks/agenda-character-by-year.csv` (`pct_new`) before and after.
+- `crosswalks/build_composition.py` prints tables when run; it writes the CSVs only through `write_outputs()`.
+- Pipeline order: generate_2022_tracker.py, generate_2023_tracker.py, generate_later_year_trackers.py ->
+  build_analysis_outputs.py -> extract_commitment_text.py -> rerun_text_inference.py -> build_site_data.py ->
+  run_quality_checks.py -> cp site/{app.js,styles.css,index.html} docs/ and site/data/site-data.json docs/data/
+  (bump `?v=` in index.html when app.js or styles.css change; now 20261202).
+- Adding a new year: no page range to maintain for the check. Add the book to `toc_structure.BOOKS` (and to
+  `NESTED_CONTENTS` if its contents nest proposals under group headings) and to the generator and extract configs.

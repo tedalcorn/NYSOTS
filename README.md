@@ -37,6 +37,12 @@ Prototype site:
 - Site styles: `site/styles.css`
 - Generated site data: `site/data/site-data.json`
 
+Completeness check:
+- `python3 run_quality_checks.py` reconciles every entry on each book's contents pages, and every heading in the body,
+  against the inventory, and fails if a proposal is unaccounted for. Output: `contents-reconciliation.csv`.
+- Lead agencies are marked `named` (the proposal names the agency) or `inferred` (a guess from the proposal's subject
+  or chapter). Inferred leads appear in italics on the site.
+
 Preview workflow:
 - Rebuild analysis data: `python3 build_analysis_outputs.py`
 - Rebuild site data: `python3 build_site_data.py`
