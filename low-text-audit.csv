@@ -1,8 +1,7 @@
 id,year,title,word_count,text_capture_confidence,lead_agencies,supporting_agencies,subgoal_count
-2023068,2023,Directly Admit All New York Students to Their Local Community Colleges,30,high,,SUNY,0
-2023017,2023,"Increase Operational Capacity for Inpatient Psychiatric Treatment by 1,000 Beds",38,high,,,1
-2023091,2023,Safeguard Abortion Access through Data Privacy Protections,25,high,,,1
-2024137,2024,Bolster Workforce Development,36,high,,,0
-2024034,2024,Establish Commercial Security Tax Credit,24,high,,,1
-2024090,2024,Getting Kids to the Pool,40,high,,,1
-2024011,2024,Provide Crisis Intervention Team Training for Law Enforcement,38,high,,,1
+2023072,2023,Directly Admit All New York Students to Their Local Community Colleges,30,high,SUNY,,0
+2023095,2023,Safeguard Abortion Access through Data Privacy Protections,25,high,DOH,,1
+2024031,2024,Establish Commercial Security Tax Credit,24,high,Department of Taxation and Finance,,1
+2024086,2024,Getting Kids to the Pool,40,high,"Office of Parks, Recreation and Historic Preservation",,1
+2024010,2024,Provide Crisis Intervention Team Training for Law Enforcement,38,high,DCJS,,1
+2025187,2025,Commission and Display Indigenous Artwork at the Capitol,27,high,,,1

@@ -307,6 +307,10 @@ def build_commitment(row):
         "binary_evaluable": row["binary_evaluable"],
         "binary_unit": row["binary_unit"],
         "lead_agencies": lead,
+        # how the lead was arrived at: "named" (the proposal names the agency), "inferred" (a guess from the
+        # chapter or the subject of the title; nothing is named), "assigned" (set by hand), or "" (none)
+        "lead_agency_basis": row.get("lead_agency_basis", "") if lead else "",
+        "lead_agency_basis_detail": row.get("lead_agency_basis_detail", "") if lead else "",
         "supporting_agencies": supporting,
         "all_agencies": agencies,
         "theme_keys": [theme_key],
@@ -334,7 +338,7 @@ def build_commitment(row):
 
 
 def build_indexes(commitments):
-    agency_index = defaultdict(lambda: {"id": "", "name": "", "commitment_ids": [], "years": Counter(), "themes": Counter(), "lead_count": 0, "support_count": 0})
+    agency_index = defaultdict(lambda: {"id": "", "name": "", "commitment_ids": [], "years": Counter(), "themes": Counter(), "lead_count": 0, "lead_inferred_count": 0, "support_count": 0})
     theme_index = defaultdict(lambda: {"id": "", "label": "", "commitment_ids": [], "years": Counter(), "agencies": Counter()})
     year_index = defaultdict(lambda: {"year": 0, "commitment_ids": [], "agencies": Counter(), "themes": Counter(), "types": Counter(), "quantified_yes": 0, "binary_yes": 0})
 
@@ -360,6 +364,8 @@ def build_indexes(commitments):
             year_info["agencies"][agency] += 1
         for agency in commitment["lead_agencies"]:
             agency_index[agency]["lead_count"] += 1
+            if commitment["lead_agency_basis"] == "inferred":
+                agency_index[agency]["lead_inferred_count"] += 1
         for agency in commitment["supporting_agencies"]:
             agency_index[agency]["support_count"] += 1
 
@@ -382,6 +388,7 @@ def build_indexes(commitments):
                 "name": agency["name"],
                 "commitment_count": len(agency["commitment_ids"]),
                 "lead_count": agency["lead_count"],
+                "lead_inferred_count": agency["lead_inferred_count"],
                 "support_count": agency["support_count"],
                 "years": dict(sorted(agency["years"].items())),
                 "top_themes": [
@@ -451,6 +458,7 @@ def build_analysis(commitments, agencies, themes, years):
         "pathway_counts": dict(pathway_counts),
         "continuity_counts": dict(continuity_counts),
         "progress_counts": dict(progress_counts),
+        "lead_agency_basis_counts": dict(Counter(item["lead_agency_basis"] or "none" for item in commitments)),
         "coded_shares": {
             "quantified_yes": round(sum(1 for item in commitments if item["quantified"] == "yes") / len(commitments), 3),
             "binary_yes": round(sum(1 for item in commitments if item["binary_evaluable"] == "yes") / len(commitments), 3),

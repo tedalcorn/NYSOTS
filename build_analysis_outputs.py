@@ -5,6 +5,8 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+import toc_structure
+
 
 ROOT = Path(__file__).resolve().parent
 INPUT_FILES = {
@@ -35,6 +37,7 @@ HEADERISH_2023 = {
     "EQUITABLE CHILD CARE SYSTEM",
     "TRANSPORTATION SAFETY, EQUITY, AND EFFICIENCY",
     "GOVERNMENT: THE CUSTOMER EXPERIENCE",
+    "GOVERNMENT: AGENCY OPERATIONS",
 }
 # 10/17/26: commit adc949e had listed the five 2023 mental health chapter items above as headers; they are real
 # commitments (2023 book pp.55-64), so they were restored.
@@ -69,6 +72,7 @@ AGENCY_FIXES = {
     "Department of Environmental Conservation": "DEC",
     "Homes and Community Renewal": "HCR",
     "State Education Department": "SED",
+    "Department of Veterans’ Services": "Department of Veterans' Services",
 }
 
 THEME_RULES = [
@@ -449,12 +453,18 @@ def clean_later_year_rows(rows, year):
         "Tackling Utility Costs",
         "Strengthening the Healthcare Delivery System",
     }
+    # Group headings read off the contents page itself: an entry with other entries nested under it organizes
+    # proposals and is not one. This catches headings the hand list above never named (added 12/2/26).
+    nested_headings = {toc_structure.normalize_title(title) for title in toc_structure.group_headings(year)}
     for row in rows:
         title = normalize_whitespace(row["proposal_title"])
         row = dict(row)
         row["proposal_title"] = TITLE_FIXES_LATER.get(title, title)
         row["subsection"] = normalize_whitespace(row["subsection"])
         normalized_title = row["proposal_title"]
+        if toc_structure.normalize_title(normalized_title) in nested_headings:
+            dropped.append((title, f"{year} group heading (has proposals nested under it in the contents)"))
+            continue
         if not normalized_title:
             dropped.append((title, f"{year} empty row"))
             continue
@@ -548,6 +558,9 @@ def infer_theme(row):
         "Equity / inclusion / social policy": "equity_general",
         "Equity / inclusion / veterans / immigrants": "equity_general",
         "Government / democracy": "government_general",
+        "Child care": "child_care_access",
+        "Government reform": "government_general",
+        "Government workforce / operations": "government_operations_general",
         "Transportation / infrastructure": "transportation_general",
         "Government operations / customer experience": "government_operations_general",
         "Communities / infrastructure": "transportation_general",
@@ -591,79 +604,199 @@ def infer_theme(row):
     return "unclear"
 
 
+# Agencies as the books name them. Full names are matched without regard to case; abbreviations are matched
+# exactly as written, so "DEC" is the agency and "Dec." is not. Order matters only for display.
+AGENCY_NAMES = [
+    ("HCR", ["Homes and Community Renewal"], ["HCR"]),
+    ("OMH", ["Office of Mental Health"], ["OMH"]),
+    ("DOH", ["Department of Health", "Health Department"], ["DOH"]),
+    ("DOL", ["Department of Labor"], ["DOL", "NYSDOL"]),
+    ("DEC", ["Department of Environmental Conservation"], ["DEC"]),
+    ("DFS", ["Department of Financial Services"], ["DFS"]),
+    ("DCJS", ["Division of Criminal Justice Services"], ["DCJS"]),
+    ("DOCCS", ["Department of Corrections and Community Supervision"], ["DOCCS"]),
+    ("Department of Taxation and Finance", ["Department of Taxation and Finance", "Tax Department"], ["DTF"]),
+    ("Agriculture & Markets", ["Department of Agriculture and Markets", "Agriculture and Markets", "Agriculture & Markets"], ["AGM"]),
+    ("Empire State Development", ["Empire State Development"], ["ESD"]),
+    ("OCFS", ["Office of Children and Family Services"], ["OCFS"]),
+    ("SED", ["State Education Department"], ["SED", "NYSED"]),
+    ("Higher Education Services Corporation", ["Higher Education Services Corporation"], ["HESC"]),
+    ("DOT", ["Department of Transportation"], ["DOT", "NYSDOT"]),
+    ("MTA", ["Metropolitan Transportation Authority", "MTA Police", "Long Island Rail Road", "NYC Transit", "AirTrain"], ["MTA", "LIRR"]),
+    ("Public Service Commission / DPS", ["Department of Public Service", "Public Service Commission"], ["DPS", "PSC"]),
+    ("OTDA", ["Office of Temporary and Disability Assistance", "Office for Temporary and Disability Assistance"], ["OTDA"]),
+    ("OASAS", ["Office of Addiction Services and Supports"], ["OASAS"]),
+    ("NYS Office for the Aging", ["Office for the Aging"], ["NYSOFA", "SOFA"]),
+    ("New York State Police", ["State Police"], ["NYSP"]),
+    ("NYSERDA", ["Energy Research and Development Authority"], ["NYSERDA"]),
+    ("NYPA", ["New York Power Authority", "Power Authority"], ["NYPA"]),
+    ("Office of Parks, Recreation and Historic Preservation", ["Office of Parks, Recreation and Historic Preservation", "State Parks"], ["OPRHP"]),
+    ("Department of State", ["Department of State"], ["DOS"]),
+    ("Office of Information Technology Services", ["Office of Information Technology Services"], ["ITS"]),
+    ("Office of General Services", ["Office of General Services"], ["OGS"]),
+    ("Office for People With Developmental Disabilities", ["Office for People With Developmental Disabilities"], ["OPWDD"]),
+    ("Division of Homeland Security and Emergency Services", ["Division of Homeland Security and Emergency Services"], ["DHSES"]),
+    ("Department of Veterans' Services", ["Department of Veterans' Services", "Division of Veterans' Services", "Department of Veterans’ Services", "Division of Veterans’ Services"], ["DVS"]),
+    ("DMV", ["Department of Motor Vehicles"], ["DMV"]),
+    ("Department of Civil Service", ["Department of Civil Service"], ["DCS"]),
+    ("Office for the Prevention of Domestic Violence", ["Office for the Prevention of Domestic Violence"], ["OPDV"]),
+    ("Division of Human Rights", ["Division of Human Rights"], ["DHR"]),
+    ("Office of Victim Services", ["Office of Victim Services"], ["OVS"]),
+    ("DASNY", ["Dormitory Authority"], ["DASNY"]),
+    ("Office of Cannabis Management", ["Office of Cannabis Management"], ["OCM"]),
+    ("State Liquor Authority", ["State Liquor Authority"], ["SLA"]),
+    ("Workers' Compensation Board", ["Workers' Compensation Board", "Workers’ Compensation Board"], ["WCB"]),
+    ("Thruway Authority", ["Thruway Authority"], []),
+    ("Port Authority of New York and New Jersey", ["Port Authority"], ["PANYNJ"]),
+    ("Canal Corporation", ["Canal Corporation"], []),
+    ("Office for New Americans", ["Office for New Americans"], ["ONA"]),
+    ("Environmental Facilities Corporation", ["Environmental Facilities Corporation"], ["EFC"]),
+    ("State Board of Elections", ["Board of Elections"], []),
+    ("New York State Council on the Arts", ["Council on the Arts"], ["NYSCA"]),
+    ("Division of the Budget", ["Division of the Budget"], []),
+    ("SUNY", ["State University of New York"], ["SUNY"]),
+    ("CUNY", ["City University of New York"], ["CUNY"]),
+]
+
+# Which agency a subject ordinarily belongs to, by words in the proposal's TITLE. Used only when the proposal names
+# no agency. General knowledge of State agency jurisdictions; first match wins, so specific subjects come first.
+TOPIC_AGENCY_RULES = [
+    ("Workers' Compensation Board", ["workers' compensation", "workers’ compensation"]),
+    ("OCFS", ["child care", "childcare", "foster care", "child welfare", "runaway", "adoptive", "adoption"]),
+    ("OASAS", ["opioid", "overdose", "addiction", "substance use", "naloxone", "buprenorphine"]),
+    ("Office for People With Developmental Disabilities", ["developmental disabilit*"]),
+    ("OMH", ["mental health", "mental illness", "psychiatric", "suicide", "behavioral health"]),
+    ("Department of Veterans' Services", ["veteran", "gold star"]),
+    ("Office for the Prevention of Domestic Violence", ["domestic violence", "gender-based violence", "sexual assault"]),
+    ("Division of Human Rights", ["discrimination", "human rights", "hate and bias"]),
+    ("Office for New Americans", ["immigrant", "new americans", "refugee"]),
+    ("NYS Office for the Aging", ["aging", "older adults", "older new yorkers", "seniors"]),
+    ("State Board of Elections", ["voting", "voter", "polling", "elections", "ballot"]),
+    ("State Liquor Authority", ["alcohol", "liquor", "to-go drinks"]),
+    ("Office of Cannabis Management", ["cannabis"]),
+    ("Public Service Commission / DPS", ["utility", "utilities", "ratepayer", "energy affordability", "energy service companies"]),
+    ("HCR", ["mitchell-lama", "land bank"]),
+    ("DFS", ["insurance", "insurer", "banking", "overdraft", "buy now, pay later", "buy now pay later", "pharmacy benefit", "medical debt", "student loan"]),
+    ("Department of State", ["consumer", "subscription", "refund", "llc", "cosmetology", "code official", "condominium", "filing requirements", "downtown revitalization", "ny forward", "new york forward", "attendance list"]),
+    ("Office of General Services", ["procurement", "state office building", "state fleet", "state assets"]),
+    ("Department of Civil Service", ["civil service", "public sector workforce", "state workforce", "public servants", "paid parental leave"]),
+    ("Office of Information Technology Services", ["digital", "e-signature", "one id", "cyber", "design system", "customer experience", "call wait"]),
+    ("OTDA", ["snap", "public assistance", "homeless", "shelter", "summer ebt", "food benefits", "benefits participation"]),
+    ("DOH", ["wic", "maternal", "birth", "doula", "lactation", "medicaid", "hospital", "nursing home", "abortion", "reproductive", "contraception", "healthcare", "health care", "public health", "medical", "essential plan", "emergency medical services"]),
+    ("DOCCS", ["parole", "incarcerat*", "prison", "correctional", "re-entry", "reentry"]),
+    ("New York State Police", ["state police"]),
+    ("DMV", ["dmv", "driver", "license plate", "dwi", "drugged driving", "motorcycle"]),
+    ("MTA", ["subway", "mta", "metro-north", "lirr", "penn station", "congestion pricing", "interborough", "second avenue", "transit"]),
+    ("DOT", ["highway", "bridge", "roads", "route 17", "interchange", "expressway", "skyway", "airport", "speed limit", "work zone", "crash", "bike lane", "pedestrian"]),
+    ("Division of Homeland Security and Emergency Services", ["emergency response", "disaster", "first responder", "fire service", "firefighter", "volunteer fire"]),
+    ("DCJS", ["gun", "violence", "crime", "prosecutor", "discovery", "bail", "law enforcement", "retail theft", "public safety", "victim"]),
+    ("Agriculture & Markets", ["farm", "farming", "farmer", "agricultur*", "agribusiness", "dairy", "maple", "food supply", "nourish new york", "state fair", "hemp"]),
+    ("Office of Parks, Recreation and Historic Preservation", ["state park", "parks", "swim*", "pool", "trail", "playground"]),
+    ("NYSERDA", ["offshore wind", "solar", "energy storage", "clean energy", "heat pump", "ev charging", "electrif*", "hydrogen", "renewable", "weatheriz*", "emissions", "nuclear"]),
+    ("DEC", ["clean water", "water quality", "wetland", "flood", "waste", "recycling", "pfas", "air quality", "forest", "environmental", "lake", "trees", "conservation"]),
+    ("HCR", ["housing", "tenant", "rent", "homeowner", "homebuyer", "homes", "mitchell-lama"]),
+    ("Department of Taxation and Finance", ["tax credit", "tax cut", "tax relief", "taxes", "rebate", "inflation refund"]),
+    ("Higher Education Services Corporation", ["tuition assistance", "financial aid", "loan forgiveness"]),
+    ("SED", ["school", "student", "teacher", "literacy", "reading", "pre-k", "prekindergarten", "tutoring", "college"]),
+    ("DOL", ["minimum wage", "wage", "workers", "apprenticeship", "unemployment", "workforce", "paid leave", "labor"]),
+    ("New York State Council on the Arts", ["arts"]),
+    ("Empire State Development", ["small business", "semiconductor", "startup", "economic development", "mwbe", "innovation", "manufactur*", "tourism", "businesses"]),
+]
+
+
+def agency_from_topic(title):
+    """Whole words only (a plural is allowed), so "transit" does not fire on "transitional" or "labor" on
+    "laboratory". A needle ending in * matches as a prefix ("incarcerat*")."""
+    lowered = normalize_whitespace(title).lower().replace("\u2019", "'")
+    for agency, needles in TOPIC_AGENCY_RULES:
+        for needle in needles:
+            needle = needle.replace("\u2019", "'")
+            if needle.endswith("*"):
+                pattern = r"(?<![a-z])" + re.escape(needle[:-1])
+            else:
+                pattern = r"(?<![a-z])" + re.escape(needle) + r"(?:s|es)?(?![a-z])"
+            if re.search(pattern, lowered):
+                return agency, needle.rstrip("*")
+    return "", ""
+
+
+AGENCY_INFERENCE_ORDER = "topic_first"  # "chapter_first" scored lower against known leads (12/2/26)
+
+NON_AGENCY_GUESSES = {"New York City", "Local law enforcement", "State ethics bodies"}
+
+
+def agencies_named_in(text):
+    """Agencies the text names outright: {canonical name: (position of first mention, number of mentions)}."""
+    text = (text or "").replace("\u2019", "'")
+    found = {}
+    for canonical, full_names, abbreviations in AGENCY_NAMES:
+        positions = []
+        for name in full_names:
+            pattern = re.escape(name.replace("\u2019", "'")).replace(r"\ ", r"\s+")
+            positions.extend(match.start() for match in re.finditer(pattern, text, flags=re.IGNORECASE))
+        for abbreviation in abbreviations:
+            positions.extend(match.start() for match in re.finditer(r"(?<![A-Za-z0-9])" + re.escape(abbreviation) + r"(?![A-Za-z0-9])", text))
+        if positions:
+            found[canonical] = (min(positions), len(positions))
+    return found
+
+
 def infer_agencies_with_text(row):
-    title = row["proposal_title"].lower()
-    subsection = row["subsection"].lower()
-    body = normalize_whitespace(row.get("commitment_text", "")).lower()
-    joined = f"{title} {subsection} {body}"
-    focus = f"{title} {subsection}"
-    section_bucket = row["section_bucket"]
+    """Assign lead and supporting agencies and record how the lead was arrived at.
+
+    lead_agency_basis:
+      named     the proposal's own title or text names the agency. Lead = the one named in the title, else the one
+                named most often (first-named breaks ties); any others named become supporting agencies.
+      inferred  no agency is named anywhere in the proposal. The lead is a guess from the chapter it sits in and
+                keywords in its title (the generators' infer_agencies rules). Treat as a guess.
+      (blank)   nothing named and no guess available.
+    MANUAL_ROW_OVERRIDES later marks hand-assigned leads as "assigned".
+    """
+    title = normalize_whitespace(row["proposal_title"])
+    body = row.get("commitment_text", "") or ""
+    in_title = agencies_named_in(title)
+    in_text = agencies_named_in(f"{title}\n{body}")
 
     lead = []
     support = []
-
-    def add(values, item):
-        if item and item not in values:
-            values.append(item)
-
-    if any(contains_phrase(joined, token) for token in ["homes and community renewal", "(hcr)", " hcr "]):
-        add(lead, "HCR")
-    if any(contains_phrase(joined, token) for token in ["office of mental health", "(omh)", " omh "]):
-        add(lead, "OMH")
-    if any(contains_phrase(joined, token) for token in ["department of health", "(doh)", " doh "]):
-        add(lead, "DOH")
-    if any(contains_phrase(joined, token) for token in ["department of labor", "(dol)", " dol "]):
-        add(lead, "DOL")
-    if any(contains_phrase(joined, token) for token in ["department of environmental conservation", "(dec)", " dec "]):
-        add(lead, "DEC")
-    if any(contains_phrase(joined, token) for token in ["department of financial services", "(dfs)", " dfs "]):
-        add(lead, "DFS")
-    if any(contains_phrase(joined, token) for token in ["division of criminal justice services", "(dcjs)", " dcjs "]):
-        add(lead, "DCJS")
-    if any(contains_phrase(joined, token) for token in ["department of corrections and community supervision", "(doccs)", " doccs "]):
-        add(lead, "DOCCS")
-    if any(contains_phrase(joined, token) for token in ["department of taxation and finance", "taxation and finance"]):
-        add(lead, "Department of Taxation and Finance")
-    if any(contains_phrase(joined, token) for token in ["department of agriculture and markets", "agriculture & markets", "agriculture and markets"]):
-        add(lead, "Agriculture & Markets")
-    if any(contains_phrase(joined, token) for token in ["empire state development", "(esd)", " esd "]):
-        add(lead, "Empire State Development")
-    if any(contains_phrase(joined, token) for token in ["office of children and family services", "(ocfs)", " ocfs "]):
-        add(lead, "OCFS")
-    if any(contains_phrase(joined, token) for token in ["state education department", "(sed)", " sed "]):
-        add(lead, "SED")
-    if any(contains_phrase(joined, token) for token in ["higher education services corporation", "(hesc)", " hesc "]):
-        add(lead, "Higher Education Services Corporation")
-    if any(contains_phrase(joined, token) for token in ["department of transportation", "nysdot", "(dot)", " dot "]):
-        add(lead, "DOT")
-    if any(contains_phrase(joined, token) for token in ["mta police", "metropolitan transportation authority", "(mta)", " mta ", "long island rail road", " lirr ", "nyc transit", "airtrain"]):
-        add(lead, "MTA")
-    if any(contains_phrase(joined, token) for token in ["department of public service", "public service commission", " dps ", "(dps)", "dps will", "dps is"]):
-        add(lead, "Public Service Commission / DPS")
-    if any(contains_phrase(joined, token) for token in ["office for temporary and disability assistance", "(otda)", " otda "]):
-        add(lead, "OTDA")
-    if any(contains_phrase(joined, token) for token in ["office of addiction services and supports", "(oasas)", " oasas "]):
-        add(lead, "OASAS")
-    if any(contains_phrase(joined, token) for token in ["office for the aging", "nys office for the aging"]):
-        add(lead, "NYS Office for the Aging")
-    if any(contains_phrase(joined, token) for token in ["nyc department of homeless services", "department of homeless services"]):
-        add(support, "NYC Department of Homeless Services")
-
-    if not lead and contains_phrase(joined, "suny"):
-        if "community college" in joined or "microcredential" in joined or "student challenge" in joined:
-            add(support, "SUNY")
-        elif not lead:
-            add(lead, "SUNY")
-    if contains_phrase(joined, "cuny"):
-        if not lead:
-            add(lead, "CUNY")
+    basis = ""
+    detail = ""
+    if in_text:
+        if in_title:
+            lead_name = min(in_title, key=lambda name: in_title[name][0])
         else:
-            add(support, "CUNY")
+            lead_name = min(in_text, key=lambda name: (-in_text[name][1], in_text[name][0]))
+        lead = [lead_name]
+        support = [name for name in sorted(in_text, key=lambda name: in_text[name][0]) if name != lead_name]
+        basis = "named"
+        detail = "named in the title" if in_title else "named in the proposal text"
+    else:
+        # A chapter guess of "Executive Chamber / cross-agency" is a shrug, not an agency; such items stay unidentified.
+        guess_lead = [name for name in split_agencies(row.get("lead_agency_section_guess", "")) if name not in NON_AGENCY_GUESSES and not name.startswith("Executive Chamber")]
+        guess_support = [name for name in split_agencies(row.get("supporting_agencies_section_guess", "")) if name not in NON_AGENCY_GUESSES]
+        topic_agency, topic_word = agency_from_topic(title)
+        chapter = normalize_whitespace(row.get("subsection") or row.get("section_bucket") or "")
+        if AGENCY_INFERENCE_ORDER == "topic_first" and topic_agency:
+            lead, basis, detail = [topic_agency], "inferred", f'subject of the title ("{topic_word}")'
+        elif guess_lead:
+            lead = [standardize_agencies(guess_lead[0])]
+            support = [standardize_agencies(name) for name in guess_lead[1:] + guess_support]
+            basis, detail = "inferred", f"chapter ({chapter})"
+        elif topic_agency:
+            lead, basis, detail = [topic_agency], "inferred", f'subject of the title ("{topic_word}")'
+
     row["lead_agency"] = "; ".join(lead)
     row["supporting_agencies"] = "; ".join(support)
     row["lead_agency_standardized"] = standardize_agencies(row["lead_agency"])
     row["supporting_agencies_standardized"] = standardize_agencies(row["supporting_agencies"])
+    row["lead_agency_basis"] = basis
+    row["lead_agency_basis_detail"] = detail
+    row["agencies_named_in_text"] = "; ".join(sorted(in_text, key=lambda name: in_text[name][0]))
     return row
+
+
+def split_agencies(value):
+    return [normalize_whitespace(part) for part in (value or "").split(";") if normalize_whitespace(part)]
 
 
 def contains_phrase(text, needle):
@@ -717,6 +850,8 @@ def choose_best_match(current_row, prior_rows):
             "Agriculture / food systems": {"People / workforce / reentry / food systems"},
             "Equity / inclusion / social policy": {"Equity / inclusion / veterans / immigrants", "Health care", "Housing / homelessness"},
             "Government / democracy": {"Government reform", "People / workforce / reentry / food systems"},
+            "Child care": {"People / workforce / reentry / food systems", "Schools / higher education"},
+            "Government workforce / operations": {"Government reform", "People / workforce / reentry / food systems"},
             "Transportation / infrastructure": {"Communities / infrastructure / economic development", "Climate / energy / environment"},
             "Government operations / customer experience": {"Government reform", "People / workforce / reentry / food systems"},
             "Communities / infrastructure": {"Communities / infrastructure / economic development", "Transportation / infrastructure", "Housing / homelessness"},
@@ -764,6 +899,13 @@ def enrich_rows(rows, year):
         out = dict(row)
         out["commitment_id"] = f"{year}{index:03d}"
         out["proposal_title"] = normalize_whitespace(out["proposal_title"])
+        # The generators' guess from chapter and title keywords. Kept in its own columns so the text pass
+        # (infer_agencies_with_text, run after body text is attached) can fall back on it and say so.
+        out["lead_agency_section_guess"] = out["lead_agency"]
+        out["supporting_agencies_section_guess"] = out["supporting_agencies"]
+        out["lead_agency_basis"] = "inferred" if out["lead_agency"] else ""
+        out["lead_agency_basis_detail"] = ""
+        out["agencies_named_in_text"] = ""
         out["lead_agency_standardized"] = standardize_agencies(out["lead_agency"])
         out["supporting_agencies_standardized"] = standardize_agencies(out["supporting_agencies"])
         out["item_type_clean"] = infer_item_type(out)
@@ -781,6 +923,8 @@ def enrich_rows(rows, year):
             if "lead_agency" in override:
                 out["lead_agency"] = override["lead_agency"]
                 out["lead_agency_standardized"] = standardize_agencies(out["lead_agency"])
+                out["lead_agency_basis"] = "assigned"
+                out["lead_agency_basis_detail"] = "assigned by hand"
             if "supporting_agencies" in override:
                 out["supporting_agencies"] = override["supporting_agencies"]
                 out["supporting_agencies_standardized"] = standardize_agencies(out["supporting_agencies"])

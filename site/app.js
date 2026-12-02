@@ -50,7 +50,27 @@ const AGENCY_LABELS = {
   "Division of Homeland Security and Emergency Services": "Division of Homeland Security and Emergency Services (DHSES)",
   "Office for the Prevention of Domestic Violence": "Office for the Prevention of Domestic Violence (OPDV)",
   "Department of Taxation and Finance": "Department of Taxation and Finance",
+  "NYPA": "New York Power Authority (NYPA)",
+  "DASNY": "Dormitory Authority of the State of New York (DASNY)",
+  "Office of Information Technology Services": "Office of Information Technology Services (ITS)",
+  "Office of General Services": "Office of General Services (OGS)",
+  "Office for People With Developmental Disabilities": "Office for People With Developmental Disabilities (OPWDD)",
+  "Office of Parks, Recreation and Historic Preservation": "Office of Parks, Recreation and Historic Preservation (State Parks)",
 };
+
+// How a commitment's lead agency was arrived at. "inferred" means the proposal names no agency and the lead is a
+// guess from its chapter or the subject of its title.
+function renderAgencyBasis(item) {
+  if (!item.lead_agencies.length || !item.lead_agency_basis) return "";
+  const detail = item.lead_agency_basis_detail || "";
+  if (item.lead_agency_basis === "named") {
+    return `<div class="basis-note">${escapeHtml(detail ? detail.charAt(0).toUpperCase() + detail.slice(1) : "Named in the proposal")}</div>`;
+  }
+  if (item.lead_agency_basis === "inferred") {
+    return `<div class="basis-note is-guess">Inferred, not named in the proposal. Based on the ${escapeHtml(detail || "chapter")}.</div>`;
+  }
+  return `<div class="basis-note">Assigned by hand</div>`;
+}
 
 const sidebarEl = document.getElementById("sidebar");
 const contentEl = document.getElementById("content");
@@ -155,7 +175,7 @@ function renderSidebar() {
       </div>
     </div>
     <div class="filter-group">
-      <label for="agency-filter">Agency (Inferred)</label>
+      <label for="agency-filter">Agency</label>
       <select id="agency-filter">
         <option value="all">All agencies</option>
         ${agencies.map((agency) => `<option value="${escapeAttr(agency)}" ${agency === state.filters.agency ? "selected" : ""}>${escapeHtml(formatAgencyLabel(agency))}</option>`).join("")}
@@ -229,6 +249,7 @@ function renderCommitmentsView() {
     <div class="view-header">
       <div>
         <h2>Commitments <span class="view-count">${commitments.length}</span></h2>
+        <p class="view-note">A lead agency in <span class="is-guess">italics</span> is inferred from the proposal's chapter or subject. The proposal itself names no agency.</p>
       </div>
     </div>
     ${commitments.length ? renderCommitmentTable(commitments) : `<div class="empty-state">No commitments match the current filters.</div>`}
@@ -258,11 +279,12 @@ function renderCommitmentTable(commitments) {
 
 function renderCommitmentRow(item) {
   const primaryAgency = item.lead_agencies.join(", ") || item.all_agencies.join(", ") || "Not yet identified";
+  const inferred = item.lead_agencies.length > 0 && item.lead_agency_basis === "inferred";
   return `
     <button class="dense-row dense-button ${item.id === state.selectedCommitmentId ? "is-selected" : ""}" type="button" data-commitment-id="${item.id}">
       <div>${item.year}</div>
       <div class="dense-title" title="${escapeAttr(item.title)}">${escapeHtml(item.title)}</div>
-      <div title="${escapeAttr(formatAgencyListFull(primaryAgency))}">${escapeHtml(formatAgencyListCompact(primaryAgency))}</div>
+      <div class="${inferred ? "is-guess" : ""}" title="${escapeAttr(formatAgencyListFull(primaryAgency) + (inferred ? " (inferred, not named in the proposal)" : ""))}">${escapeHtml(formatAgencyListCompact(primaryAgency))}</div>
       <div title="${escapeAttr(item.theme_labels[0] || "")}">${escapeHtml(item.theme_labels[0] || "")}</div>
       <div>${item.subgoals?.length || 0}</div>
       <div>${item.word_count || 0}</div>
@@ -428,7 +450,7 @@ function renderDetail() {
       <div class="detail-grid">
         <dl>
           <dt>Lead agency</dt>
-          <dd>${renderAgencyLinks(item.lead_agencies)}</dd>
+          <dd>${renderAgencyLinks(item.lead_agencies)}${renderAgencyBasis(item)}</dd>
         </dl>
         <dl>
           <dt>Supporting agencies</dt>
@@ -479,12 +501,13 @@ function renderAgencyDetail() {
     ${renderModalToolbar()}
     <div class="meta-line">
       <span class="meta-pill blue">${agency.commitment_count} commitments</span>
-      <span class="meta-pill">Lead on ${agency.lead_count}</span>
+      <span class="meta-pill">Lead on ${agency.lead_count}${agency.lead_inferred_count ? ` (${agency.lead_inferred_count} inferred)` : ""}</span>
       <span class="meta-pill">Support on ${agency.support_count}</span>
     </div>
     <h2 class="detail-title" id="detail-modal-title">${escapeHtml(agency.name)}</h2>
     <div class="detail-block">
       <h3>Commitments</h3>
+      ${agency.lead_inferred_count ? `<p class="view-note">Titles in <span class="is-guess">italics</span> are ones where this agency's lead role is inferred, not named in the proposal.</p>` : ""}
       <div class="dense-table dense-table-modal">
         <div class="dense-head dense-row">
           <button class="sort-button" type="button" data-sort-table="agencyCommitments" data-sort-key="year">${renderSortLabel("Year", "agencyCommitments", "year")}</button>
@@ -494,7 +517,7 @@ function renderAgencyDetail() {
         ${commitments.map((item) => `
           <button class="dense-row dense-button" type="button" data-jump-commitment="${item.id}">
             <div>${item.year}</div>
-            <div class="dense-title" title="${escapeAttr(item.title)}">${escapeHtml(item.title)}</div>
+            <div class="dense-title ${item.lead_agency_basis === "inferred" && item.lead_agencies.includes(agency.name) ? "is-guess" : ""}" title="${escapeAttr(item.title + (item.lead_agency_basis === "inferred" && item.lead_agencies.includes(agency.name) ? " (lead inferred, not named in the proposal)" : ""))}">${escapeHtml(item.title)}</div>
             <div title="${escapeAttr(item.theme_labels[0] || "")}">${escapeHtml(item.theme_labels[0] || "")}</div>
           </button>
         `).join("")}

@@ -1,77 +1,74 @@
 id,year,title,lead_agencies,text_capture_confidence,subgoal_count,reasons
-2022160,2022,Begin Construction on Major Retrofit Showcase Projects in 2022,,high,0,no_detected_commitment_language
+2022161,2022,Begin Construction on Major Retrofit Showcase Projects in 2022,NYSERDA,high,0,no_detected_commitment_language
+2022128,2022,Bring Affordable Broadband to New Yorkers and Transform the State’s Digital Infrastructure with over $1 Billion in New Investments,Public Service Commission / DPS,medium,5,medium_text_match
 2022090,2022,Complete the Albany Skyway,DOT,high,0,short_non_action_title; no_detected_commitment_language
-2022107,2022,Complete the Westchester RiverWalk,,high,1,short_non_action_title
-2022100,2022,Cover Portions of the Cross-Bronx Expressway to Reconnect Neighborhoods and Increase Open Space,,high,0,no_detected_commitment_language
-2022154,2022,Create High-Quality Solar Jobs for More New Yorkers,,high,0,no_detected_commitment_language
-2022111,2022,Develop the AI Industry Through a Cold Spring Harbor Laboratory and Stony Brook University Partnership,,high,0,no_detected_commitment_language
-2022009,2022,Grow the Home and Community-Based Health Care Workforce Through Benefits and Skills Development,,high,0,no_detected_commitment_language
-2022102,2022,Improve East Side Commercial and Residential Infrastructure in Buffalo,,high,0,no_detected_commitment_language
-2022011,2022,Improve Training and Coordination Between EMS Professionals Statewide,,high,0,no_detected_commitment_language
-2022104,2022,Improve the Utica Harbor Point Waterfront,,high,0,no_detected_commitment_language
-2022149,2022,"Power One-Third of New York City with Wind, Solar, and Hydro",,high,0,no_detected_commitment_language
+2022107,2022,Complete the Westchester RiverWalk,DOT,high,1,short_non_action_title
+2022100,2022,Cover Portions of the Cross-Bronx Expressway to Reconnect Neighborhoods and Increase Open Space,DOT,high,0,no_detected_commitment_language
+2022155,2022,Create High-Quality Solar Jobs for More New Yorkers,NYSERDA,high,0,no_detected_commitment_language
+2022111,2022,Develop the AI Industry Through a Cold Spring Harbor Laboratory and Stony Brook University Partnership,DOT,high,0,no_detected_commitment_language
+2022009,2022,Grow the Home and Community-Based Health Care Workforce Through Benefits and Skills Development,Office for People With Developmental Disabilities,high,0,no_detected_commitment_language
+2022102,2022,Improve East Side Commercial and Residential Infrastructure in Buffalo,DOT,high,0,no_detected_commitment_language
+2022011,2022,Improve Training and Coordination Between EMS Professionals Statewide,DOH,high,0,no_detected_commitment_language
+2022104,2022,Improve the Utica Harbor Point Waterfront,DOT,high,0,no_detected_commitment_language
+2022150,2022,"Power One-Third of New York City with Wind, Solar, and Hydro",NYSERDA,high,0,no_detected_commitment_language
 2022110,2022,Rebuild the Wadsworth Center in Albany into a World-Class Campus,DOH,high,0,no_detected_commitment_language
-2022099,2022,Reconnect and Restore Neighborhoods Across the Kensington Expressway in Buffalo,,high,0,no_detected_commitment_language
-2022136,2022,Spur Transit-Oriented Development,MTA,high,2,short_non_action_title
-2022106,2022,Strengthen Connections to the Niagara Falls Waterfront,,high,0,no_detected_commitment_language
-2022118,2022,Support Congestion Pricing in Manhattan to Reduce Traffic and Generate Funding for Transit,,high,0,no_detected_commitment_language
-2022010,2022,Support More Career Flexibility for Direct Care Workers,,high,0,no_detected_commitment_language
-2023120,2023,Allow New York City to Lower Its Speed Limit,,high,0,no_detected_commitment_language
-2023060,2023,"Clean Up ""Forever Chemicals""",,high,2,short_non_action_title
-2023125,2023,Close the DWI Loophole,,high,1,short_non_action_title
-2023033,2023,Counter Cyber Threats,,high,1,short_non_action_title
-2023068,2023,Directly Admit All New York Students to Their Local Community Colleges,,high,0,no_detected_commitment_language
-2023049,2023,End Preventable Epidemics,,high,2,short_non_action_title
-2023062,2023,Index the Minimum Wage,,high,2,short_non_action_title
-2023023,2023,Launch an Unprecedented Four New State Police Academy Classes,,high,0,no_detected_commitment_language
-2023055,2023,Make Buildings More Sustainable,,high,2,short_non_action_title
-2023054,2023,Make Energy More Affordable,,high,3,short_non_action_title
-2023061,2023,Make Our Parks Energy-Independent,,high,1,short_non_action_title
-2023051,2023,Rebuild the Wadsworth Laboratories,,high,2,short_non_action_title
-2023121,2023,Spur Transportation Innovation Upstate,,high,3,short_non_action_title
-2023124,2023,Stop Secondary Crashes,,high,1,short_non_action_title
-2024100,2024,Bolster Disaster Response,,high,3,short_non_action_title
-2024137,2024,Bolster Workforce Development,,high,0,short_non_action_title; no_detected_commitment_language
-2024054,2024,Eliminate Co-Pays for Insulin,DFS,high,1,short_non_action_title
-2024164,2024,End Preventable Epidemics,,high,5,short_non_action_title
-2024207,2024,Grow New York's Bioeconomy,,high,3,short_non_action_title
-2024163,2024,Improve Public Health for All New Yorkers,,high,0,no_detected_commitment_language
-2024156,2024,Increase Affordability and Accessibility,,high,0,no_detected_commitment_language
-2024079,2024,Make FAFSA Completion Universal,SUNY,high,1,short_non_action_title
-2024050,2024,Prohibit Unfair Business Practices,,high,1,short_non_action_title
-2024097,2024,Protect Our Communities,,high,0,no_detected_commitment_language
-2024093,2024,Protect Our Homes,,high,0,no_detected_commitment_language
-2024030,2024,Stop Organized Retail Theft,,high,1,short_non_action_title
-2024062,2024,Streamline Regulatory Processes to Increase Housing Production,DEC,high,0,no_detected_commitment_language
-2024151,2024,Strengthen the Healthcare Workforce,,high,0,no_detected_commitment_language
-2024131,2024,Transform Blighted Communities,,high,2,short_non_action_title
-2025010,2025,Charting a Brighter Future for Child Care,,high,0,no_detected_commitment_language
-2025100,2025,Create an Affordable Homebuyer Tax Incentive,,high,0,no_detected_commitment_language
-2025086,2025,Digitize Youth Working Papers,,high,1,short_non_action_title
-2025054,2025,Double Down on Shovel-Ready Sites for Modern Manufacturing,,high,0,no_detected_commitment_language
-2025089,2025,Embrace a Circular Economy at the Empire State Plaza,,high,0,no_detected_commitment_language
-2025036,2025,Expand Victim Support Services to Protect Vulnerable Populations,,high,0,no_detected_commitment_language
-2025115,2025,Extend Security Deposit Protections to Rent-Regulated Tenants,,high,0,no_detected_commitment_language
-2025003,2025,Fight for Federal Tax Relief,,high,0,no_detected_commitment_language
-2025124,2025,Standardize Returns and Refunds,,high,2,short_non_action_title
-2025062,2025,Supporting Agriculture,,high,1,very_short_title
-2025056,2025,Turbocharge Hiring by Startups,,high,1,short_non_action_title
-2025022,2025,Unplug and Play,,high,1,short_non_action_title
-2026089,2026,Accelerating Critical Infrastructure Projects,,high,3,short_non_action_title
-2026114,2026,Bolstering Biotechnology Statewide,,high,1,short_non_action_title
-2026105,2026,Ending Taxes on Tips,,high,1,short_non_action_title
-2026009,2026,Engaging with Employers as Partners,,high,0,no_detected_commitment_language
-2026110,2026,Enhancing Illegal Vape Enforcement,Department of Taxation and Finance,high,1,short_non_action_title
-2026138,2026,Enhancing Student Borrower Support,DFS,high,2,short_non_action_title
-2026080,2026,Exploring the Niagara Gorge,,high,3,short_non_action_title
-2026060,2026,Extending Orders of Protection,,high,1,short_non_action_title
-2026106,2026,Fighting Workers' Compensation Fraud,,high,1,short_non_action_title
-2026077,2026,Getting the Lead Out,,high,1,short_non_action_title
-2026135,2026,Holding the Line on Costs and Promoting College Affordability at SUNY and CUNY,CUNY,high,0,no_detected_commitment_language
-2026058,2026,Improving Police Training Academies,,high,1,short_non_action_title
-2026171,2026,Improving Vital Records Access,,high,3,short_non_action_title
-2026021,2026,Increasing Property Insurance Transparency,,high,2,short_non_action_title
+2022099,2022,Reconnect and Restore Neighborhoods Across the Kensington Expressway in Buffalo,DOT,high,0,no_detected_commitment_language
+2022137,2022,Spur Transit-Oriented Development,MTA,high,2,short_non_action_title
+2022106,2022,Strengthen Connections to the Niagara Falls Waterfront,DOT,high,0,no_detected_commitment_language
+2022118,2022,Support Congestion Pricing in Manhattan to Reduce Traffic and Generate Funding for Transit,MTA,high,0,no_detected_commitment_language
+2022010,2022,Support More Career Flexibility for Direct Care Workers,DOL,high,0,no_detected_commitment_language
+2023124,2023,Allow New York City to Lower Its Speed Limit,DOT,high,0,no_detected_commitment_language
+2023064,2023,"Clean Up ""Forever Chemicals""",DEC,high,2,short_non_action_title
+2023129,2023,Close the DWI Loophole,DMV,high,1,short_non_action_title
+2023037,2023,Counter Cyber Threats,Division of Homeland Security and Emergency Services,high,1,short_non_action_title
+2023072,2023,Directly Admit All New York Students to Their Local Community Colleges,SUNY,high,0,no_detected_commitment_language
+2023021,2023,Dramatically Expand Outpatient Services,OMH,high,2,short_non_action_title
+2023053,2023,End Preventable Epidemics,DOH,high,2,short_non_action_title
+2023066,2023,Index the Minimum Wage,DOL,high,2,short_non_action_title
+2023027,2023,Launch an Unprecedented Four New State Police Academy Classes,New York State Police,high,0,no_detected_commitment_language
+2023059,2023,Make Buildings More Sustainable,NYSERDA,high,2,short_non_action_title
+2023058,2023,Make Energy More Affordable,NYSERDA,high,3,short_non_action_title
+2023065,2023,Make Our Parks Energy-Independent,"Office of Parks, Recreation and Historic Preservation",high,1,short_non_action_title
+2023055,2023,Rebuild the Wadsworth Laboratories,DOH,high,2,short_non_action_title
+2023125,2023,Spur Transportation Innovation Upstate,MTA,high,3,short_non_action_title
+2023128,2023,Stop Secondary Crashes,DOT,high,1,short_non_action_title
+2024094,2024,Bolster Disaster Response,Division of Homeland Security and Emergency Services,high,3,short_non_action_title
+2024050,2024,Eliminate Co-Pays for Insulin,DFS,high,1,short_non_action_title
+2024150,2024,End Preventable Epidemics,DOH,high,5,short_non_action_title
+2024191,2024,Grow New York's Bioeconomy,Agriculture & Markets,high,3,short_non_action_title
+2024076,2024,Make FAFSA Completion Universal,SUNY,high,1,short_non_action_title
+2024046,2024,Prohibit Unfair Business Practices,DOL,high,1,short_non_action_title
+2024058,2024,Streamline Regulatory Processes to Increase Housing Production,DEC,high,0,no_detected_commitment_language
+2024122,2024,Transform Blighted Communities,,high,2,short_non_action_title
+2025098,2025,Create an Affordable Homebuyer Tax Incentive,HCR,high,0,no_detected_commitment_language
+2025084,2025,Digitize Youth Working Papers,,high,1,short_non_action_title
+2025053,2025,Double Down on Shovel-Ready Sites for Modern Manufacturing,Empire State Development,high,0,no_detected_commitment_language
+2025087,2025,Embrace a Circular Economy at the Empire State Plaza,,high,0,no_detected_commitment_language
+2025185,2025,Enhance Mentoring Programs,,high,0,short_non_action_title
+2025035,2025,Expand Victim Support Services to Protect Vulnerable Populations,DCJS,high,0,no_detected_commitment_language
+2025113,2025,Extend Security Deposit Protections to Rent-Regulated Tenants,HCR,high,0,no_detected_commitment_language
+2025004,2025,Fight for Federal Tax Relief,Department of Taxation and Finance,high,0,no_detected_commitment_language
+2025195,2025,Help Businesses Recover After Disasters,Division of Homeland Security and Emergency Services,high,0,no_detected_commitment_language
+2025122,2025,Standardize Returns and Refunds,Department of State,high,2,short_non_action_title
+2025055,2025,Turbocharge Hiring by Startups,Empire State Development,high,1,short_non_action_title
+2026087,2026,Accelerating Critical Infrastructure Projects,NYPA,high,3,short_non_action_title
+2026112,2026,Bolstering Biotechnology Statewide,Empire State Development,high,1,short_non_action_title
+2026103,2026,Ending Taxes on Tips,Department of Taxation and Finance,high,1,short_non_action_title
+2026009,2026,Engaging with Employers as Partners,DOL,high,0,no_detected_commitment_language
+2026108,2026,Enhancing Illegal Vape Enforcement,Department of Taxation and Finance,high,1,short_non_action_title
+2026136,2026,Enhancing Student Borrower Support,DFS,high,2,short_non_action_title
+2026079,2026,Exploring the Niagara Gorge,"Office of Parks, Recreation and Historic Preservation",high,3,short_non_action_title
+2026060,2026,Extending Orders of Protection,DCJS,high,1,short_non_action_title
+2026104,2026,Fighting Workers' Compensation Fraud,Workers' Compensation Board,high,1,short_non_action_title
+2026076,2026,Getting the Lead Out,DEC,high,1,short_non_action_title
+2026133,2026,Holding the Line on Costs and Promoting College Affordability at SUNY and CUNY,SUNY,high,0,no_detected_commitment_language
+2026058,2026,Improving Police Training Academies,New York State Police,high,1,short_non_action_title
+2026169,2026,Improving Vital Records Access,DOH,high,3,short_non_action_title
+2026021,2026,Increasing Property Insurance Transparency,DFS,high,2,short_non_action_title
+2026201,2026,Increasing Resources for Behavioral Health Supportive Housing Programs,OMH,high,0,no_detected_commitment_language
+2026179,2026,Investing in the Environmental Protection Fund to Safeguard Our Natural Resources,DEC,high,0,no_detected_commitment_language
 2026035,2026,Mitigating Energy Cost Burden,Public Service Commission / DPS,high,2,short_non_action_title
-2026083,2026,Preserving Performing Art Spaces,,high,2,short_non_action_title
-2026098,2026,Streamlining Public Procurement,,high,3,short_non_action_title
-2026020,2026,Tracking Home Insurer Profitability,,high,1,short_non_action_title
+2026082,2026,Preserving Performing Art Spaces,DOT,high,2,short_non_action_title
+2026193,2026,Safeguarding Tax-Deductible Charitable Donations,,high,2,short_non_action_title
+2026096,2026,Streamlining Public Procurement,Office of General Services,high,3,short_non_action_title
+2026020,2026,Tracking Home Insurer Profitability,DFS,high,1,short_non_action_title

@@ -35,6 +35,8 @@ def main():
                 if "lead_agency" in override:
                     row["lead_agency"] = override["lead_agency"]
                     row["lead_agency_standardized"] = bao.standardize_agencies(row["lead_agency"])
+                    row["lead_agency_basis"] = "assigned"
+                    row["lead_agency_basis_detail"] = "assigned by hand"
                 if "supporting_agencies" in override:
                     row["supporting_agencies"] = override["supporting_agencies"]
                     row["supporting_agencies_standardized"] = bao.standardize_agencies(row["supporting_agencies"])

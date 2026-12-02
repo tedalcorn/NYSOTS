@@ -59,8 +59,10 @@ NUMBER_WORDS = {
 
 
 def extract_rows():
+    # Contents run through PDF page 20. Reading only to page 19 dropped five of the six Section IX proposals (ethics
+    # and voting) until 12/2/26. run_quality_checks.py now reconciles the contents against the inventory.
     text = subprocess.check_output(
-        ["pdftotext", "-f", "11", "-l", "19", "-layout", str(SOURCE_PDF), "-"],
+        ["pdftotext", "-f", "11", "-l", "20", "-layout", str(SOURCE_PDF), "-"],
         text=True,
         errors="ignore",
     )
@@ -69,6 +71,16 @@ def extract_rows():
     section = None
     part = None
     current = None
+    # A Part with no bulleted proposals under it is itself the proposal (Part IV-G, the ConnectALL broadband plan,
+    # is one long item in the book). Track the Part's full title and whether anything was listed under it.
+    part_title = None
+    part_has_items = True
+    part_title_open = False
+
+    def close_part():
+        if part_title and not part_has_items:
+            title = re.sub(r"^Part\s+[IVXLC]+-[A-Z]\s*:\s*", "", part_title).strip()
+            rows.append((section, part, title))
 
     for line in text.splitlines():
         collapsed = " ".join(line.split())
@@ -79,20 +91,38 @@ def extract_rows():
             if current:
                 rows.append((section, part, current.strip()))
                 current = None
+            close_part()
+            part_title = None
+            part_title_open = False
+            part = None  # a new Section starts with no Part; Section IX has none at all
             section = re.sub(r"\.{2,}.*$", "", collapsed).strip()
+            continue
+
+        if collapsed.startswith("END NOTES"):
             continue
 
         if collapsed.startswith("Part "):
             if current:
                 rows.append((section, part, current.strip()))
                 current = None
+            close_part()
             part = re.sub(r"\.{2,}.*$", "", collapsed).strip()
+            part_title = part
+            part_has_items = False
+            part_title_open = not re.search(r"\.{2,}", collapsed)
             continue
 
         if collapsed.startswith("•"):
             if current:
                 rows.append((section, part, current.strip()))
+            part_has_items = True
+            part_title_open = False
             current = re.sub(r"\.{2,}\s*\d+\s*$", "", collapsed[1:].strip()).strip()
+            continue
+
+        if part_title_open and not re.match(r"^(TABLE OF CONTENTS|FOREWORD|END NOTES|\d+)$", collapsed):
+            part_title += " " + re.sub(r"\.{2,}.*$", "", collapsed).strip()
+            part_title_open = not re.search(r"\.{2,}", collapsed)
             continue
 
         if current and not re.match(r"^(TABLE OF CONTENTS|FOREWORD|END NOTES|\d+)$", collapsed):
@@ -102,6 +132,7 @@ def extract_rows():
 
     if current:
         rows.append((section, part, current.strip()))
+    close_part()
 
     cleaned = []
     for section, part, title in rows:

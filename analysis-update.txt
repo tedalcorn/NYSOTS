@@ -12,11 +12,11 @@ Outputs created:
 - 2026-crosswalk.csv
 
 Year summaries:
-- 2022: 220 raw rows, 0 dropped, 220 kept
-- 2023: 150 raw rows, 13 dropped, 137 kept
-- 2024: 253 raw rows, 34 dropped, 219 kept
-- 2025: 234 raw rows, 20 dropped, 214 kept
-- 2026: 242 raw rows, 31 dropped, 211 kept
+- 2022: 226 raw rows, 0 dropped, 226 kept
+- 2023: 162 raw rows, 14 dropped, 148 kept
+- 2024: 251 raw rows, 48 dropped, 203 kept
+- 2025: 234 raw rows, 32 dropped, 202 kept
+- 2026: 242 raw rows, 34 dropped, 208 kept
 
 Important caution:
 - 2024-2026 imports are first-pass TOC extractions and still include some subgroup noise.

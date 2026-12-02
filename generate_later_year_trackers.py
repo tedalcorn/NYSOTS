@@ -131,6 +131,10 @@ def extract_rows(config):
 
     for raw in text.splitlines():
         line = normalize_line(raw)
+        # The running page header ("2024 State of the State") is glued onto the last contents line of a page, sometimes
+        # cut short. Left in, it either hid that line's page number or prefixed the next title, and the cleaning step
+        # then threw the proposal out as a "source header" (two 2024 proposals were lost this way until 12/2/26).
+        line = re.sub(r"\s*\b20\d\d State of( the)?( S\w*)?\s*$", "", line).strip()
         if not line:
             continue
         if line in {"TABLE OF CONTENTS", "Table of Contents", "FOREWORD", "Foreword"}:
@@ -145,7 +149,9 @@ def extract_rows(config):
         if is_heading(line, config["heading_mode"]):
             if current_lines and section:
                 rows.append((section, " ".join(current_lines).strip()))
-                current_lines = []
+            # Always start clean at a heading. Before the first chapter this buffer holds the foreword, which used to
+            # be prepended to the first proposal's title and get the proposal dropped (2025's middle-class tax cut).
+            current_lines = []
             section = clean_heading(line)
             continue
 
@@ -337,9 +343,14 @@ def generate_year(year, config):
                 "notes",
             ]
         )
+        section_lookup = {normalize_line(key): value for key, value in config["section_map"].items()}
         for section, title in rows:
             bucket = config["section_map"].get(section, section)
-            lead, support = infer_agencies(bucket, title)
+            # 2025-26 chapter lines keep a trailing page number and a straight apostrophe, so the lookup above never
+            # matched and those years got no chapter-based agency guess. section_bucket is left as it was (other
+            # code keys on the raw chapter heading); only the agency guess uses the normalized match.
+            agency_bucket = section_lookup.get(re.sub(r"\s+\d+$", "", section or ""), bucket)
+            lead, support = infer_agencies(agency_bucket, title)
             kind = commitment_type(title)
             writer.writerow(
                 [

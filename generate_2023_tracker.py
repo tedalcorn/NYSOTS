@@ -23,7 +23,7 @@ SECTION_MAP = {
     "SECTION VIII: ATTRACTING AND GROWING": "Economic development / business",
     "SECTION IX: GROWING NEW YORK’S": "Agriculture / food systems",
     "SECTION X: LIFTING UP ALL NEW YORKERS": "Equity / inclusion / social policy",
-    "SECTION XI: BUILDING A STRONG,": "Government / democracy",
+    "SECTION XI: BUILDING A STRONG,": "Child care",  # was mislabeled "Government / democracy" until 12/2/26
     "SECTION XII: PRIORITIZING": "Transportation / infrastructure",
     "SECTION XIII: IMPROVING STATE": "Government operations / customer experience",
     "SECTION XIV: IMPROVING STATE": "Government workforce / operations",
@@ -64,8 +64,10 @@ NUMBER_WORDS = {
 
 
 def extract_rows():
+    # Contents run through PDF page 21. Reading only to page 20 dropped all of Section XIV (Agency Operations),
+    # eleven proposals, until 12/2/26. run_quality_checks.py now reconciles the contents against the inventory.
     text = subprocess.check_output(
-        ["pdftotext", "-f", "12", "-l", "20", "-raw", str(SOURCE_PDF), "-"],
+        ["pdftotext", "-f", "12", "-l", "21", "-raw", str(SOURCE_PDF), "-"],
         text=True,
         errors="ignore",
     )
@@ -88,6 +90,11 @@ def extract_rows():
                 rows.append((section, part, " ".join(current_lines).strip()))
                 current_lines = []
             section = re.sub(r"\.{2,}\s*\d+$", "", collapsed).strip()
+            # only Section IV has Parts; without this reset every later section carried "Part IV-C" as its subsection
+            part = None
+            continue
+
+        if collapsed.startswith("END NOTES"):
             continue
 
         if collapsed.startswith("Part "):
@@ -261,8 +268,8 @@ def infer_agencies(section_bucket, title):
         else:
             add(lead, "Executive Chamber / cross-agency")
 
-    elif section_bucket == "Government / democracy":
-        add(lead, "Executive Chamber / Legislature")
+    elif section_bucket == "Child care":
+        add(lead, "OCFS")
 
     elif section_bucket == "Transportation / infrastructure":
         add(lead, "Department of Transportation")

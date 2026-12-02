@@ -872,3 +872,21 @@ h1 {
     max-height: calc(100vh - 1rem);
   }
 }
+
+/* Lead agency provenance: italics mark a lead that is inferred rather than named in the proposal. */
+.is-guess {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.basis-note {
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.view-note {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--muted);
+}

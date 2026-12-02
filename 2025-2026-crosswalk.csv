@@ -1,32 +1,32 @@
 commitment_id,proposal_title,overlap_theme,continuity_to_prior_year,matched_prior_commitment_id,matched_prior_title,match_basis
 2026001,Launching 2-Care for New York City Families,disability_inclusion,new,,,
-2026002,Reaching Universal 3K Access within New York City,child_care_access,continuation,2025006,Expand Access to Vital Nutrition Programs for Mothers and Children,theme=child_care_access; shared_terms=access
+2026002,Reaching Universal 3K Access within New York City,child_care_access,continuation,2025007,Expand Access to Vital Nutrition Programs for Mothers and Children,theme=child_care_access; shared_terms=access
 2026003,Continuing to Expand the Child Care Assistance Program for Families Statewide,child_care_access,expansion,2025012,Create the New York Coalition for Child Care,"theme=child_care_access; shared_terms=care, child"
 2026004,Piloting Innovative Community Care Models,child_care_access,continuation,2025012,Create the New York Coalition for Child Care,theme=child_care_access; shared_terms=care
 2026005,Helping Defray Child Care Costs by Overhauling the Child and Dependent Care Tax Credit,child_care_access,continuation,2025012,Create the New York Coalition for Child Care,"theme=child_care_access; shared_terms=care, child"
 2026006,Launching the Office of Child Care and Early Education to Drive Universal Child Care,child_care_access,continuation,2025012,Create the New York Coalition for Child Care,"theme=child_care_access; shared_terms=care, child"
-2026007,Supporting Our Farmers' Families and Children,child_care_access,continuation,2025006,Expand Access to Vital Nutrition Programs for Mothers and Children,theme=child_care_access; shared_terms=children
+2026007,Supporting Our Farmers' Families and Children,child_care_access,continuation,2025007,Expand Access to Vital Nutrition Programs for Mothers and Children,theme=child_care_access; shared_terms=children
 2026008,Making It Easier to Provide Child Care,child_care_access,continuation,2025012,Create the New York Coalition for Child Care,"theme=child_care_access; shared_terms=care, child"
 2026009,Engaging with Employers as Partners,child_care_access,new,,,
-2026010,Supporting the Workforce through Early Childhood Educator Preparation,college_workforce_pathways,continuation,2025069,Fund Free Community College in High-Demand Occupations,theme=college_workforce_pathways; shared_terms=
-2026011,Boosting Awareness of the Child Tax Credit (CTC),labor_affordability_general,continuation,2025002,Vastly Expand New York's Child Tax Credit,"theme=labor_affordability_general; shared_terms=child, credit, tax"
+2026010,Supporting the Workforce through Early Childhood Educator Preparation,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026011,Boosting Awareness of the Child Tax Credit (CTC),labor_affordability_general,continuation,2025003,Vastly Expand New York's Child Tax Credit,"theme=labor_affordability_general; shared_terms=child, credit, tax"
 2026012,Lowering Rates by Cracking Down on Fraud,state_police_capacity,new,,,
 2026013,Strengthening Insurer Anti-Fraud Programs,labor_affordability_general,new,,,
-2026014,Limiting Damages for Individuals Engaging in Unlawful Behavior at the Time of an Accident,labor_affordability_general,new,,,
-2026015,Limiting Damages for Individuals Who Are “Mostly” at Fault in Causing an Accident,labor_affordability_general,new,,,
-2026016,Tightening the Serious Injury Threshold,labor_affordability_general,new,,,
+2026014,Limiting Damages for Individuals Engaging in Unlawful Behavior at the Time of an Accident,labor_affordability_general,continuation,2025074,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,theme=labor_affordability_general; shared_terms=
+2026015,Limiting Damages for Individuals Who Are “Mostly” at Fault in Causing an Accident,labor_affordability_general,continuation,2025074,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,theme=labor_affordability_general; shared_terms=
+2026016,Tightening the Serious Injury Threshold,labor_affordability_general,continuation,2025074,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,theme=labor_affordability_general; shared_terms=
 2026017,"Ensuring Consumers, Not Insurance Companies, Benefit from Savings",labor_affordability_general,new,,,
 2026018,Increasing Transparency for Policyholders in the Auto Insurance Market,labor_affordability_general,new,,,
-2026019,Improving Incentives to Drive Safely,labor_affordability_general,new,,,
+2026019,Improving Incentives to Drive Safely,labor_affordability_general,continuation,2025074,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,theme=labor_affordability_general; shared_terms=
 2026020,Tracking Home Insurer Profitability,labor_affordability_general,new,,,
 2026021,Increasing Property Insurance Transparency,labor_affordability_general,new,,,
 2026022,Expanding Automatic Discounts for Homeowners,labor_affordability_general,new,,,
-2026023,Expanding Automatic Discounts for Commercial Multifamily Properties,labor_affordability_general,new,,,
+2026023,Expanding Automatic Discounts for Commercial Multifamily Properties,labor_affordability_general,continuation,2025074,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,theme=labor_affordability_general; shared_terms=
 2026024,Increasing Transparency for Policyholders in the Home Insurance Market,labor_affordability_general,new,,,
 2026025,Convening Stakeholders to Bring Down Home and Property Insurance Costs,labor_affordability_general,new,,,
-2026026,Enhancing Penalties to Protect Rent-Regulated Tenants from Pervasive Harassment,tenant_protection,continuation,2025115,Extend Security Deposit Protections to Rent-Regulated Tenants,"theme=tenant_protection; shared_terms=regulated, rent, tenants"
-2026027,Reforming J-51 to Preserve More Rent-Regulated Housing,tenant_protection,continuation,2025115,Extend Security Deposit Protections to Rent-Regulated Tenants,"theme=tenant_protection; shared_terms=regulated, rent"
-2026028,Expanding a Critical Rent Freeze Program for Seniors and People with Disabilities,disability_inclusion,continuation,2025179,Supporting New Yorkers with Disabilities,theme=disability_inclusion; shared_terms=disabilities
+2026026,Enhancing Penalties to Protect Rent-Regulated Tenants from Pervasive Harassment,tenant_protection,continuation,2025113,Extend Security Deposit Protections to Rent-Regulated Tenants,"theme=tenant_protection; shared_terms=regulated, rent, tenants"
+2026027,Reforming J-51 to Preserve More Rent-Regulated Housing,tenant_protection,continuation,2025113,Extend Security Deposit Protections to Rent-Regulated Tenants,"theme=tenant_protection; shared_terms=regulated, rent"
+2026028,Expanding a Critical Rent Freeze Program for Seniors and People with Disabilities,disability_inclusion,continuation,2025180,Create the New York State Interpreter Fellowship Program,theme=disability_inclusion; shared_terms=program
 2026029,Improving Fairness for Ratepayers Through Affordable Utilities Omnibus Legislation,building_decarbonization,new,,,
 2026030,Revitalizing EmPower+ to Upgrade Homes,building_decarbonization,new,,,
 2026031,Excelsior Power: Cheaper Utility Bills for a More Flexible and Affordable Grid,building_decarbonization,new,,,
@@ -35,178 +35,175 @@ commitment_id,proposal_title,overlap_theme,continuity_to_prior_year,matched_prio
 2026034,Protecting Tenants from Unfair Utility Shutoffs,building_decarbonization,new,,,
 2026035,Mitigating Energy Cost Burden,building_decarbonization,new,,,
 2026036,Modernizing Utility Regulation to Protect Consumers,building_decarbonization,new,,,
-2026037,Investing in Food Banks and Pantries,food_access_agriculture,continuation,2025063,Enhance Local Food Supply Chains,theme=food_access_agriculture; shared_terms=food
+2026037,Investing in Food Banks and Pantries,food_access_agriculture,continuation,2025061,Enhance Local Food Supply Chains,theme=food_access_agriculture; shared_terms=food
 2026038,Investing in New York PLATES,food_access_agriculture,new,,,
-2026039,Slashing Food Benefits Theft with Modern EBT Cards,food_access_agriculture,continuation,2025063,Enhance Local Food Supply Chains,theme=food_access_agriculture; shared_terms=food
+2026039,Slashing Food Benefits Theft with Modern EBT Cards,food_access_agriculture,continuation,2025061,Enhance Local Food Supply Chains,theme=food_access_agriculture; shared_terms=food
 2026040,Promoting SNAP to Students and Families,public_education_funding,new,,,
 2026041,Expanding Free Summer Meal Sites,food_access_agriculture,new,,,
-2026042,Supporting Rural Summer Meals,food_access_agriculture,continuation,2025062,Supporting Agriculture,theme=food_access_agriculture; shared_terms=supporting
+2026042,Supporting Rural Summer Meals,food_access_agriculture,new,,,
 2026043,Promoting Summer EBT Across Agencies,digital_government,new,,,
 2026044,Cracking Down on 3D-Printed Firearms,gun_violence,new,,,
-2026045,Taking Aim at DIY Machine Guns,public_safety_general,new,,,
-2026046,Establishing a Right to Sue Federal Officers for Constitutional Violations,equity_general,new,,,
+2026045,Taking Aim at DIY Machine Guns,public_safety_general,continuation,2025034,Support Safe and Vibrant Communities,theme=public_safety_general; shared_terms=
+2026046,Establishing a Right to Sue Federal Officers for Constitutional Violations,equity_general,continuation,2025130,Expand Statewide Targeted Reductions in Intimate Partner Violence,theme=equity_general; shared_terms=
 2026047,Protecting New Yorkers in Sensitive Locations,child_care_access,new,,,
-2026048,Protecting Safe Access to Worship and Healthcare,equity_general,continuation,2025130,Require Access to Trained Forensic Medical Examiners at All Hospitals,theme=equity_general; shared_terms=access
+2026048,Protecting Safe Access to Worship and Healthcare,equity_general,continuation,2025128,Require Access to Trained Forensic Medical Examiners at All Hospitals,theme=equity_general; shared_terms=access
 2026049,Launching the Next Phase of the Autonomous Vehicle Pilot Program,state_police_capacity,new,,,
-2026050,Stopping New York City's Super Speeders through Intelligent Speed Assistance,street_safety,continuation,2025050,Allow New York City to Lower Speed Limits in Bike Lanes,"theme=street_safety; shared_terms=city, speed"
-2026051,Ensuring Safety First in Work Zones,street_safety,continuation,2025048,Improve Safety at New York City's Elementary School Intersections,theme=street_safety; shared_terms=safety
-2026052,Strengthening Motorcycle Licensing Standards for New and Inexperienced Riders,street_safety,new,,,
-2026053,Sustaining Record Lows in Subway Crime by Putting Police on Platforms,mta_service_and_finance,continuation,2025118,Advance Second Avenue Subway and Other Major Transit Improvements,theme=mta_service_and_finance; shared_terms=subway
-2026054,Expanding SCOUT Teams in the Subway System,mental_health_supportive_housing,continuation,2025140,Expand Intensive and Sustained Engagement Teams,theme=mental_health_supportive_housing; shared_terms=teams
+2026050,Stopping New York City's Super Speeders through Intelligent Speed Assistance,street_safety,continuation,2025049,Allow New York City to Lower Speed Limits in Bike Lanes,"theme=street_safety; shared_terms=city, speed"
+2026051,Ensuring Safety First in Work Zones,street_safety,continuation,2025049,Allow New York City to Lower Speed Limits in Bike Lanes,theme=street_safety; shared_terms=
+2026052,Strengthening Motorcycle Licensing Standards for New and Inexperienced Riders,street_safety,continuation,2025046,Strengthen Drugged Driving Laws,theme=street_safety; shared_terms=
+2026053,Sustaining Record Lows in Subway Crime by Putting Police on Platforms,mta_service_and_finance,continuation,2025116,Advance Second Avenue Subway and Other Major Transit Improvements,theme=mta_service_and_finance; shared_terms=subway
+2026054,Expanding SCOUT Teams in the Subway System,mental_health_supportive_housing,continuation,2025138,Expand Intensive and Sustained Engagement Teams,theme=mental_health_supportive_housing; shared_terms=teams
 2026055,Protecting Riders with Platform Edge Barriers,mta_service_and_finance,new,,,
-2026056,Expanding Crime Analysis Centers Statewide,public_safety_general,continuation,2025037,Ensure Child Victims of Crime Are Maximally Supported,theme=public_safety_general; shared_terms=crime
-2026057,Solving Crimes by Investing in Crime Labs,public_safety_general,continuation,2025037,Ensure Child Victims of Crime Are Maximally Supported,theme=public_safety_general; shared_terms=crime
+2026056,Expanding Crime Analysis Centers Statewide,public_safety_general,continuation,2025036,Ensure Child Victims of Crime Are Maximally Supported,theme=public_safety_general; shared_terms=crime
+2026057,Solving Crimes by Investing in Crime Labs,public_safety_general,continuation,2025036,Ensure Child Victims of Crime Are Maximally Supported,theme=public_safety_general; shared_terms=crime
 2026058,Improving Police Training Academies,public_safety_general,new,,,
-2026059,Supporting State Police after Critical Incidents,state_police_capacity,new,,,
-2026060,Extending Orders of Protection,public_safety_general,new,,,
-2026061,Supporting At-Risk and Survivor-Led Victim Assistance Programs,equity_general,continuation,2025131,Increase Funding for Rape Crisis Programs,theme=equity_general; shared_terms=programs
-2026062,Streamlining and Promoting Access to Victim Compensation,public_safety_general,continuation,2025036,Expand Victim Support Services to Protect Vulnerable Populations,theme=public_safety_general; shared_terms=victim
-2026063,Reforming Sexual Offense Evidence Collection Kit Procedures,equity_general,new,,,
-2026064,Streamlining Justice by Reducing Costs and Delays in Grand Jury Proceedings,state_police_capacity,new,,,
-2026065,Enhancing Readiness for Mass Violence Events,public_safety_general,new,,,
-2026066,Strengthening Statewide Urban Search and Rescue Capacity,cyber_emergency_response,continuation,2025094,Bolster the Security of Networks Statewide,theme=cyber_emergency_response; shared_terms=statewide
+2026059,Supporting State Police after Critical Incidents,state_police_capacity,continuation,2025031,Strengthen the State's Response Against Transnational Criminal Networks,theme=state_police_capacity; shared_terms=
+2026060,Extending Orders of Protection,public_safety_general,continuation,2025034,Support Safe and Vibrant Communities,theme=public_safety_general; shared_terms=
+2026061,Supporting At-Risk and Survivor-Led Victim Assistance Programs,equity_general,continuation,2025129,Increase Funding for Rape Crisis Programs,theme=equity_general; shared_terms=programs
+2026062,Streamlining and Promoting Access to Victim Compensation,public_safety_general,continuation,2025035,Expand Victim Support Services to Protect Vulnerable Populations,theme=public_safety_general; shared_terms=victim
+2026063,Reforming Sexual Offense Evidence Collection Kit Procedures,equity_general,continuation,2025130,Expand Statewide Targeted Reductions in Intimate Partner Violence,theme=equity_general; shared_terms=
+2026064,Streamlining Justice by Reducing Costs and Delays in Grand Jury Proceedings,state_police_capacity,continuation,2025033,Streamline and Clarify Discovery Requirements,theme=state_police_capacity; shared_terms=
+2026065,Enhancing Readiness for Mass Violence Events,public_safety_general,continuation,2025034,Support Safe and Vibrant Communities,theme=public_safety_general; shared_terms=
+2026066,Strengthening Statewide Urban Search and Rescue Capacity,cyber_emergency_response,continuation,2025092,Bolster the Security of Networks Statewide,theme=cyber_emergency_response; shared_terms=statewide
 2026067,Partnering with Canada to Strengthen Disaster Response,cyber_emergency_response,new,,,
-2026068,Developing a Comprehensive Plan for Drones,state_police_capacity,new,,,
-2026069,Supporting First Responders' Behavioral Health Needs,college_workforce_pathways,continuation,2025039,Launch First Responder Counseling Scholarship Program,theme=college_workforce_pathways; shared_terms=first
-2026070,Investing an Additional $250 Million to Accelerate Affordable Housing,mental_health_supportive_housing,expansion,2025114,Increase Funding for Supportive Housing,theme=mental_health_supportive_housing; shared_terms=housing
-2026071,Embracing Innovative Approaches to Build Homes More Quickly and at Lower Costs,aging_long_term_care,new,,,
-2026072,Expanding the Number of Land Banks Permitted,housing_supply,continuation,2025108,Unlock Historic Tax Credits by Decoupling and Expanding Eligibility,theme=housing_supply; shared_terms=expanding
-2026073,Creating the Manufactured Homes Park Improvement Revolving Loan Fund,housing_supply,continuation,2025106,Launch New York State's First Mixed-Income Revolving Loan Fund,"theme=housing_supply; shared_terms=fund, loan, revolving"
-2026074,Delivering Clean and Safe Water,aging_long_term_care,new,,,
-2026075,Tapping Into Growth: Expanding Water Resources to Unlock New Housing Development,housing_supply,continuation,2025108,Unlock Historic Tax Credits by Decoupling and Expanding Eligibility,"theme=housing_supply; shared_terms=expanding, unlock"
-2026076,Addressing Contamination from Landfills to Protect Water Quality,recycling_waste,new,,,
-2026077,Getting the Lead Out,climate_general,new,,,
-2026078,Investing in Rochester's First State Park: High Falls State Park,climate_general,new,,,
-2026079,Restoring Riverbank's Role as a Community Hub for Harlem and Beyond,aging_long_term_care,new,,,
-2026080,Exploring the Niagara Gorge,climate_general,new,,,
-2026081,Launching NY Kicks: A World Cup Legacy Investment Fund,climate_general,new,,,
-2026082,Building Community Centers to Foster Connections and Well-Being,climate_general,new,,,
-2026083,Preserving Performing Art Spaces,transportation_general,new,,,
-2026084,Improving Infrastructure at County Fairs,transportation_general,new,,,
-2026085,Reimagining Jamaica Station for the Millions of Commuters Who Depend on It,digital_government,new,,,
-2026086,Advancing the Second Avenue Subway Crosstown Expansion Project to Improve Commutes,mta_service_and_finance,follow_on,2025118,Advance Second Avenue Subway and Other Major Transit Improvements,"theme=mta_service_and_finance; shared_terms=avenue, second, subway"
-2026087,Launching the Let Them Build Agenda,housing_supply,new,,,
-2026088,Helping Our Communities Build Housing We Need,public_safety_general,continuation,2025035,Support Safe and Vibrant Communities,theme=public_safety_general; shared_terms=communities
-2026089,Accelerating Critical Infrastructure Projects,water_quality,new,,,
-2026090,Delivering Faster Decisions for Local Communities through Clear Timelines and Accountability,government_operations_general,new,,,
-2026091,Streamlining Environmental Impact Statements to Cut Down Review Timelines,government_operations_general,new,,,
-2026092,Modernizing Permitting Processes to Save Time and Money for Localities,government_operations_general,new,,,
-2026093,Expediting Major State Infrastructure Projects,government_operations_general,continuation,2025095,Safeguard New York's Water Infrastructure,theme=government_operations_general; shared_terms=infrastructure
-2026094,Supporting Local Communities Through a Permitting Academy,government_operations_general,new,,,
-2026095,Driving Economic Growth by Activating Underutilized Sites in the North Country,housing_supply,new,,,
-2026096,Making Every New Yorker Count,medicaid_coverage,new,,,
-2026097,Tackling Outdated and Burdensome Regulations that Stand in the Way of Delivering,government_operations_general,new,,,
-2026098,Streamlining Public Procurement,government_operations_general,continuation,2025096,Expand and Extend Public Broadband and Cell Service,theme=government_operations_general; shared_terms=public
-2026099,Delivering More with Smart Technology,digital_government,new,,,
-2026100,"Creating a New Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT)",digital_government,new,,,
-2026101,Protecting Our Private Data,digital_government,new,,,
-2026102,Requiring Labeling for AI-Generated Content,digital_government,new,,,
-2026103,Protecting Elections from Misleading or Deceptive AI Content,digital_government,new,,,
-2026104,Prohibiting Misleading “Discounts” in Online Sales,labor_affordability_general,new,,,
-2026105,Ending Taxes on Tips,labor_affordability_general,new,,,
-2026106,Fighting Workers' Compensation Fraud,labor_affordability_general,new,,,
-2026107,Combating Wage Theft,labor_affordability_general,continuation,2025076,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,"theme=labor_affordability_general; shared_terms=theft, wage"
-2026108,Improving Disclosures for Student Loan Refinancing,labor_affordability_general,new,,,
-2026109,Setting Cosigner Standards for Student Loans,labor_affordability_general,new,,,
-2026110,Enhancing Illegal Vape Enforcement,government_general,new,,,
-2026111,Making New York State “Chips Country” via a Downstate Semiconductor Chip Design Center,semiconductor_economic_development,continuation,2025053,Grow the Semiconductor Industry and Build the Semiconductor Supply Chain,theme=semiconductor_economic_development; shared_terms=semiconductor
-2026112,Building Our Quantum Edge through Quantum Technology Commercialization Hubs,college_workforce_pathways,continuation,2025021,Invest in Cutting-Edge Research by Funding a New York State Innovation Fund,theme=college_workforce_pathways; shared_terms=edge
-2026113,Launching Empire AI Beta and Creating the First Independent AI Research Center at SUNY Binghamton,college_workforce_pathways,continuation,2025055,Lead on Innovation Through Empire AI,theme=college_workforce_pathways; shared_terms=empire
-2026114,Bolstering Biotechnology Statewide,technology_innovation_economic_development,new,,,
-2026115,Modernizing Manufacturing in Tough Times,economic_development_general,continuation,2025082,Increase Opportunities for Minority- and Women-Owned Business Enterprises in State Procurement,theme=economic_development_general; shared_terms=
-2026116,Supporting Dairy Farmers to Modernize the Industry,aging_long_term_care,new,,,
-2026117,Protecting Farmers from the Disruption of Federal Tariffs,food_access_agriculture,new,,,
-2026118,Developing the Industrial Hemp Pipeline,economic_development_general,new,,,
-2026119,Investing in Equity Across the Cannabis Supply Chain,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
-2026120,Establishing New York as the Nation's Hard Cider Capital,economic_development_general,continuation,2025057,Support Small Businesses with Low INterest Capital,theme=economic_development_general; shared_terms=capital
-2026121,Modernizing the Alcoholic Beverage Control Law,economic_development_general,continuation,2025077,Align Child Labor Law Penalties with Severity of Violation,theme=economic_development_general; shared_terms=law
-2026122,Eliminating Outdated Restrictions on Dancing,economic_development_general,new,,,
-2026123,Enhancing the Downtown Revitalization Initiative and New York Forward,economic_development_general,new,,,
-2026124,Expanding the County Infrastructure Grant Program,economic_development_general,new,,,
-2026125,Enhancing Local Economic Development Project Tracking,economic_development_general,continuation,2025058,Transform Regional Economic Development with High-Impact Projects,"theme=economic_development_general; shared_terms=development, economic"
-2026126,Back to Basics in Math: Transforming Math Learning through Quality Instruction and Professional Learning,college_workforce_pathways,new,,,
-2026127,Building on Back to Basics Literacy Through Support for In-Service Teachers,college_workforce_pathways,continuation,2025069,Fund Free Community College in High-Demand Occupations,theme=college_workforce_pathways; shared_terms=
-2026128,Accelerating Learning with High-Impact Tutoring,tutoring_learning_loss,new,,,
-2026129,Creating a Sustainable Teacher Pipeline,child_care_access,new,,,
-2026130,Establishing the Empire AI Student Challenge,college_workforce_pathways,continuation,2025055,Lead on Innovation Through Empire AI,theme=college_workforce_pathways; shared_terms=empire
-2026131,Increasing Our Understanding of Our School System and Programs to Support our Students,education_general,new,,,
-2026132,Getting Offline and Outside with Cooler Schoolyards,child_care_access,new,,,
-2026133,"Ensuring Indigenous Youth Have Access to Relevant, Quality Civics Instruction",education_general,new,,,
-2026134,Elevating Excellence: Strengthening Mentoring Programs for Black and Latina Girls,education_general,new,,,
-2026135,Holding the Line on Costs and Promoting College Affordability at SUNY and CUNY,college_workforce_pathways,continuation,2025069,Fund Free Community College in High-Demand Occupations,theme=college_workforce_pathways; shared_terms=college
-2026136,Enhancing Affordability by Expanding SUNY and CUNY Reconnect for High-Demand Jobs,college_workforce_pathways,continuation,2025069,Fund Free Community College in High-Demand Occupations,"theme=college_workforce_pathways; shared_terms=demand, high"
-2026137,New York Career Connect Initiative: Better Preparing College Students for the Workforce across New York's Higher Education Systems,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
-2026138,Enhancing Student Borrower Support,labor_affordability_general,new,,,
-2026139,Creating Emergency Aid Funds at All SUNY and CUNY Campuses to Keep Students Enrolled,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
-2026140,Supporting Former Foster Students to Attain a Degree through the Reconnect for Foster Scholars Program,college_workforce_pathways,continuation,2025039,Launch First Responder Counseling Scholarship Program,theme=college_workforce_pathways; shared_terms=program
-2026141,Promoting Fairness and Affordability for Students by Reforming Tuition Refund Policies at SUNY,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
-2026142,Reducing Burden in the Certificate of Residency Process for SUNY Community College and Early College Students,college_workforce_pathways,continuation,2025069,Fund Free Community College in High-Demand Occupations,"theme=college_workforce_pathways; shared_terms=college, community"
-2026143,Equipping an Entire Generation with Mental Health First Aid Training,education_general,new,,,
-2026144,Supporting Youth Mental Health for LGBTQ+ New Yorkers,mental_health_youth,continuation,2025145,Support Youth Mental Health in After-School Programs,"theme=mental_health_youth; shared_terms=health, mental, youth"
-2026145,Expanding Youth Safe Spaces by Designating Two Additional Community Organizations,education_general,new,,,
-2026146,Recognizing Schools Providing Strong Mental Health Supports,education_general,new,,,
-2026147,Hosting a Youth-Led Substance Use Prevention Symposium,education_general,new,,,
-2026148,Ensuring All Child-Serving Clinicians in New York's Office of Mental Health Settings Are Trained in Evidence-Based Practices,mental_health_youth,continuation,2025145,Support Youth Mental Health in After-School Programs,"theme=mental_health_youth; shared_terms=health, mental"
-2026149,Opening up to 15 New Youth Clubhouses to Support Community-Based Recovery for Young People Suffering from a Substance Use Disorder,education_general,new,,,
-2026150,Establishing a Young Adult Recovery Residence for Individuals Recovering from Opioid Addiction,opioid_response,continuation,2025170,Fighting the Opioid Crisis,theme=opioid_response; shared_terms=opioid
-2026151,Scaling Mental Health Supports for Indigenous Youth,mental_health_insurance,continuation,2025147,Hold Health Insurance Companies Accountable,theme=mental_health_insurance; shared_terms=health
-2026152,Safe By Design: Creating Safer Digital Environments for Kids,mental_health_youth,new,,,
-2026153,Ensuring Fair Play in Online Betting and Limiting Access for Young People,education_general,new,,,
-2026154,Promoting Responsible Digital Citizenship: Supporting Distraction-Free Schools and Student Mental Health,education_general,new,,,
-2026155,Expanding the Safety Net Transformation Program,health_care_general,continuation,2025154,Extend the Safety Net Transformation Program,"theme=health_care_general; shared_terms=net, program, safety, transformation"
-2026156,Expanding the Use of Artificial Intelligence Technology in Healthcare Safely and Equitably,medicaid_coverage,continuation,2025156,Increase Access to Lifesaving Obesity Drugs,theme=medicaid_coverage; shared_terms=
-2026157,Strengthening Oversight of Healthcare Transactions,health_care_general,continuation,2025139,Streamline County Oversight and Enhance Funding,theme=health_care_general; shared_terms=oversight
-2026158,Enabling Transformation of the Healthcare Delivery System,health_care_general,continuation,2025154,Extend the Safety Net Transformation Program,theme=health_care_general; shared_terms=transformation
-2026159,Removing Unnecessary Restrictions on Healthcare Workers,health_care_general,continuation,2025159,Strengthen Reporting Requirements for Healthcare Investors,theme=health_care_general; shared_terms=healthcare
-2026160,Reducing Reliance on Temporary Staff to Stabilize the Healthcare Workforce,health_care_general,continuation,2025159,Strengthen Reporting Requirements for Healthcare Investors,theme=health_care_general; shared_terms=healthcare
-2026161,Expanding Healthcare Access through Workforce Investments,medicaid_coverage,continuation,2025155,Expand Access to Infertility Treatments,theme=medicaid_coverage; shared_terms=access
-2026162,"Protecting and Expanding Access to Quality, Affordable Health Coverage",medicaid_coverage,continuation,2025156,Increase Access to Lifesaving Obesity Drugs,theme=medicaid_coverage; shared_terms=access
-2026163,Leveraging New York's Purchasing Power to Drive Down Drug Costs,medicaid_coverage,new,,,
-2026164,Reforming Prior Authorizations to Improve Patient Care,public_education_funding,new,,,
-2026165,Increasing Access to Medical Care for Injured Workers,primary_care_and_ems,continuation,2025157,Ensure Access to Emergency Medical Services,"theme=primary_care_and_ems; shared_terms=access, medical"
-2026166,Assisting Older Adults to Age in Place,aging_long_term_care,new,,,
-2026167,Improving Access to End-of-Life Care,psychiatric_capacity,new,,,
-2026168,"Protecting Older Adults from Abuse, Scams, and Fraud",aging_long_term_care,new,,,
-2026169,Creating a One-Stop Shop for Benefits for Older New Yorkers,aging_long_term_care,new,,,
-2026170,Protecting Immunization Access,health_care_general,continuation,2025158,Expand Access to Dental Care,theme=health_care_general; shared_terms=access
-2026171,Improving Vital Records Access,aging_long_term_care,new,,,
-2026172,Strengthening Cardiac Emergency Readiness across New York State,health_care_general,new,,,
-2026173,Modernizing Pain Management Guidance and Care,opioid_response,new,,,
-2026174,Protecting Summer Campers from Extreme Weather Threats,health_care_general,new,,,
-2026175,Establishing a Nuclear Reliability Backbone for a Zero-Emission Grid,building_decarbonization,new,,,
-2026176,Ensuring New York's Nuclear Power Future is Built By and For New Yorkers,energy_affordability,new,,,
-2026177,Supporting Solar Energy in Public Schools by Aligning State Building Aid with Climate Goals,energy_affordability,new,,,
-2026178,Establishing a Sales Tax Exemption for Electric Vehicle (EV) Charging Stations,transport_electrification,new,,,
-2026179,Supporting Farms through the Sun and Soil Program,food_access_agriculture,continuation,2025062,Supporting Agriculture,theme=food_access_agriculture; shared_terms=supporting
-2026180,Protecting Our Energy Grid from Cyber Threats,cyber_emergency_response,continuation,2025092,Mandate Reporting of Local Government Cyber Incidents,theme=cyber_emergency_response; shared_terms=cyber
-2026181,Investing in the Environmental Protection Fund to Safeguard Our Natural Resources,climate_general,new,,,
-2026182,"Continuing Our Commitment to Green, Resilient Communities",water_quality,new,,,
-2026183,Mitigating Flood Risk Through FloodSafe NY,unclear,new,,,
-2026184,Investing in Coastal Resiliency for Local Communities,water_quality,new,,,
-2026185,Enhancing Implementation of Waterfront Revitalization Plans,water_quality,new,,,
-2026186,Coordinating and Streamlining Resilience Resources for Local Communities,unclear,continuation,2025204,Building Stronger Communities for a Changing Climate,theme=unclear; shared_terms=communities
-2026187,"Supporting Resilient, Adaptive Communities",unclear,continuation,2025205,Expand and Strengthen the Resilient and Ready Programs,theme=unclear; shared_terms=resilient
-2026188,"Supporting Plugging Toxic, Abandoned Wells",unclear,new,,,
-2026189,Expanding Access to State Parks for All New Yorkers,climate_general,new,,,
-2026190,Promoting Civic and Community Engagement,unclear,new,,,
-2026191,Establishing the Governor's Medal to Recognize New Yorkers Who Make Exceptional Civic Contributions,unclear,new,,,
-2026192,Commemorating the 250th Anniversary of the American Revolution and the History of New York,climate_general,new,,,
-2026193,Establishing the New York State Parks Trades Corps,aging_long_term_care,new,,,
-2026194,Doubling Empire State Service Corps Opportunities for SUNY Students,tutoring_learning_loss,new,,,
-2026195,Supporting Not-for-Profits that Serve New Yorkers,digital_government,new,,,
-2026196,Safeguarding Tax-Deductible Charitable Donations,unclear,new,,,
-2026197,Establishing On-Campus Clinics Serving Student Veterans,tutoring_learning_loss,new,,,
-2026198,Building a Center of Excellence for Cannabis Care and Health Equity,unclear,continuation,2025191,Promote Kinship Care,theme=unclear; shared_terms=care
-2026199,Strengthening Suicide Prevention and Well-being for Vulnerable New Yorkers,veterans_services,new,,,
-2026200,Building Community with GRACE,unclear,continuation,2025204,Building Stronger Communities for a Changing Climate,theme=unclear; shared_terms=building
-2026201,Broadening Access to Private Adoptive Placements,unclear,new,,,
-2026202,Integrating Care for Mental Health and Substance Use Disorders,unclear,continuation,2025191,Promote Kinship Care,theme=unclear; shared_terms=care
-2026203,Curbing Gambling Addiction through Additional Prevention and Treatment,unclear,new,,,
-2026204,Increasing Resources for Behavioral Health Supportive Housing Programs,mental_health_supportive_housing,continuation,2025114,Increase Funding for Supportive Housing,"theme=mental_health_supportive_housing; shared_terms=housing, supportive"
-2026205,Supporting Families by Improving Reading and Language Acquisition Equality for Deaf Children,disability_inclusion,continuation,2025179,Supporting New Yorkers with Disabilities,theme=disability_inclusion; shared_terms=supporting
-2026206,"Establishing ""These Lands are for Everyone"" to Expand Access to State Lands for All New Yorkers",disability_inclusion,expansion,2025179,Supporting New Yorkers with Disabilities,theme=disability_inclusion; shared_terms=yorkers
-2026207,Launching Inclusive SUNY and CUNY: Changes to Ensure Access for Students with Disabilities,college_workforce_pathways,new,,,
-2026208,Establishing an Assistive Technology Innovation Center,technology_innovation_economic_development,continuation,2025073,Diversify the Artificial Intelligence Pipeline with Artificial Intelligence Prep,theme=technology_innovation_economic_development; shared_terms=
-2026209,Expanding Governor Hochul's Fashion Innovation Center to Advance Adaptive Clothing for People with Disabilities,disability_inclusion,continuation,2025179,Supporting New Yorkers with Disabilities,theme=disability_inclusion; shared_terms=disabilities
-2026210,Streamlining Access to American Sign Language (ASL) Translation,disability_inclusion,new,,,
-2026211,Ensuring Health Equity for New Yorkers with Disabilities,disability_inclusion,continuation,2025179,Supporting New Yorkers with Disabilities,"theme=disability_inclusion; shared_terms=disabilities, yorkers"
+2026068,Developing a Comprehensive Plan for Drones,state_police_capacity,continuation,2025031,Strengthen the State's Response Against Transnational Criminal Networks,theme=state_police_capacity; shared_terms=
+2026069,Supporting First Responders' Behavioral Health Needs,college_workforce_pathways,continuation,2025038,Launch First Responder Counseling Scholarship Program,theme=college_workforce_pathways; shared_terms=first
+2026070,Investing an Additional $250 Million to Accelerate Affordable Housing,mental_health_supportive_housing,expansion,2025112,Increase Funding for Supportive Housing,theme=mental_health_supportive_housing; shared_terms=housing
+2026071,Embracing Innovative Approaches to Build Homes More Quickly and at Lower Costs,aging_long_term_care,continuation,2025108,Expand Affordable Farmworker Housing,theme=aging_long_term_care; shared_terms=
+2026072,Expanding the Number of Land Banks Permitted,housing_supply,continuation,2025097,Support First-Time Homebuyers' Down Payment Assistance,theme=housing_supply; shared_terms=
+2026073,Creating the Manufactured Homes Park Improvement Revolving Loan Fund,housing_supply,continuation,2025104,Launch New York State's First Mixed-Income Revolving Loan Fund,"theme=housing_supply; shared_terms=fund, loan, revolving"
+2026074,Tapping Into Growth: Expanding Water Resources to Unlock New Housing Development,housing_supply,continuation,2025101,Create a Pro-Housing Supply Infrastructure Fund,theme=housing_supply; shared_terms=housing
+2026075,Addressing Contamination from Landfills to Protect Water Quality,recycling_waste,new,,,
+2026076,Getting the Lead Out,climate_general,continuation,2025022,Invest in New York State's Recreation Infrastructure,theme=climate_general; shared_terms=
+2026077,Investing in Rochester's First State Park: High Falls State Park,climate_general,new,,,
+2026078,Restoring Riverbank's Role as a Community Hub for Harlem and Beyond,aging_long_term_care,new,,,
+2026079,Exploring the Niagara Gorge,climate_general,new,,,
+2026080,Launching NY Kicks: A World Cup Legacy Investment Fund,climate_general,new,,,
+2026081,Building Community Centers to Foster Connections and Well-Being,climate_general,new,,,
+2026082,Preserving Performing Art Spaces,transportation_general,continuation,2025118,Invest in New York Roads and Statewide Transit,theme=transportation_general; shared_terms=
+2026083,Improving Infrastructure at County Fairs,transportation_general,continuation,2025118,Invest in New York Roads and Statewide Transit,theme=transportation_general; shared_terms=
+2026084,Reimagining Jamaica Station for the Millions of Commuters Who Depend on It,digital_government,new,,,
+2026085,Advancing the Second Avenue Subway Crosstown Expansion Project to Improve Commutes,mta_service_and_finance,follow_on,2025116,Advance Second Avenue Subway and Other Major Transit Improvements,"theme=mta_service_and_finance; shared_terms=avenue, second, subway"
+2026086,Helping Our Communities Build Housing We Need,public_safety_general,continuation,2025034,Support Safe and Vibrant Communities,theme=public_safety_general; shared_terms=communities
+2026087,Accelerating Critical Infrastructure Projects,water_quality,new,,,
+2026088,Delivering Faster Decisions for Local Communities through Clear Timelines and Accountability,government_operations_general,new,,,
+2026089,Streamlining Environmental Impact Statements to Cut Down Review Timelines,government_operations_general,new,,,
+2026090,Modernizing Permitting Processes to Save Time and Money for Localities,government_operations_general,new,,,
+2026091,Expediting Major State Infrastructure Projects,government_operations_general,continuation,2025093,Safeguard New York's Water Infrastructure,theme=government_operations_general; shared_terms=infrastructure
+2026092,Supporting Local Communities Through a Permitting Academy,government_operations_general,new,,,
+2026093,Driving Economic Growth by Activating Underutilized Sites in the North Country,housing_supply,new,,,
+2026094,Making Every New Yorker Count,medicaid_coverage,new,,,
+2026095,Tackling Outdated and Burdensome Regulations that Stand in the Way of Delivering,government_operations_general,new,,,
+2026096,Streamlining Public Procurement,government_operations_general,continuation,2025085,Improve Tracking and Transparency for State Assets and Capital Projects,theme=government_operations_general; shared_terms=
+2026097,Delivering More with Smart Technology,digital_government,new,,,
+2026098,"Creating a New Office of Digital Innovation, Governance, Integrity, and Trust (DIGIT)",digital_government,new,,,
+2026099,Protecting Our Private Data,digital_government,new,,,
+2026100,Requiring Labeling for AI-Generated Content,digital_government,new,,,
+2026101,Protecting Elections from Misleading or Deceptive AI Content,digital_government,new,,,
+2026102,Prohibiting Misleading “Discounts” in Online Sales,labor_affordability_general,continuation,2025074,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,theme=labor_affordability_general; shared_terms=
+2026103,Ending Taxes on Tips,labor_affordability_general,continuation,2025002,Give Back $3 Billion in Inflation Rebates to New Yorkers,theme=labor_affordability_general; shared_terms=
+2026104,Fighting Workers' Compensation Fraud,labor_affordability_general,new,,,
+2026105,Combating Wage Theft,labor_affordability_general,continuation,2025074,Expand Enforcement Power Following an Unpaid Wage Theft Judgment,"theme=labor_affordability_general; shared_terms=theft, wage"
+2026106,Improving Disclosures for Student Loan Refinancing,labor_affordability_general,new,,,
+2026107,Setting Cosigner Standards for Student Loans,labor_affordability_general,new,,,
+2026108,Enhancing Illegal Vape Enforcement,government_general,new,,,
+2026109,Making New York State “Chips Country” via a Downstate Semiconductor Chip Design Center,semiconductor_economic_development,continuation,2025052,Grow the Semiconductor Industry and Build the Semiconductor Supply Chain,theme=semiconductor_economic_development; shared_terms=semiconductor
+2026110,Building Our Quantum Edge through Quantum Technology Commercialization Hubs,college_workforce_pathways,continuation,2025021,Invest in Cutting-Edge Research by Funding a New York State Innovation Fund,theme=college_workforce_pathways; shared_terms=edge
+2026111,Launching Empire AI Beta and Creating the First Independent AI Research Center at SUNY Binghamton,college_workforce_pathways,continuation,2025054,Lead on Innovation Through Empire AI,theme=college_workforce_pathways; shared_terms=empire
+2026112,Bolstering Biotechnology Statewide,technology_innovation_economic_development,continuation,2025055,Turbocharge Hiring by Startups,theme=technology_innovation_economic_development; shared_terms=
+2026113,Modernizing Manufacturing in Tough Times,economic_development_general,continuation,2025050,Promote Opportunity with Electric Readiness for Underdeveloped Properties Fund,theme=economic_development_general; shared_terms=
+2026114,Supporting Dairy Farmers to Modernize the Industry,aging_long_term_care,new,,,
+2026115,Protecting Farmers from the Disruption of Federal Tariffs,food_access_agriculture,continuation,2025061,Enhance Local Food Supply Chains,theme=food_access_agriculture; shared_terms=
+2026116,Developing the Industrial Hemp Pipeline,economic_development_general,new,,,
+2026117,Investing in Equity Across the Cannabis Supply Chain,college_workforce_pathways,continuation,2025040,Expand Educational Pathways to Public Service Careers,theme=college_workforce_pathways; shared_terms=
+2026118,Establishing New York as the Nation's Hard Cider Capital,economic_development_general,continuation,2025056,Support Small Businesses with Low INterest Capital,theme=economic_development_general; shared_terms=capital
+2026119,Modernizing the Alcoholic Beverage Control Law,economic_development_general,continuation,2025050,Promote Opportunity with Electric Readiness for Underdeveloped Properties Fund,theme=economic_development_general; shared_terms=
+2026120,Eliminating Outdated Restrictions on Dancing,economic_development_general,new,,,
+2026121,Enhancing the Downtown Revitalization Initiative and New York Forward,economic_development_general,new,,,
+2026122,Expanding the County Infrastructure Grant Program,economic_development_general,continuation,2025050,Promote Opportunity with Electric Readiness for Underdeveloped Properties Fund,theme=economic_development_general; shared_terms=
+2026123,Enhancing Local Economic Development Project Tracking,economic_development_general,continuation,2025057,Transform Regional Economic Development with High-Impact Projects,"theme=economic_development_general; shared_terms=development, economic"
+2026124,Back to Basics in Math: Transforming Math Learning through Quality Instruction and Professional Learning,college_workforce_pathways,continuation,2025018,Launch College in High School Opportunity Fund,theme=college_workforce_pathways; shared_terms=
+2026125,Building on Back to Basics Literacy Through Support for In-Service Teachers,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026126,Accelerating Learning with High-Impact Tutoring,tutoring_learning_loss,new,,,
+2026127,Creating a Sustainable Teacher Pipeline,child_care_access,continuation,2025016,Boost Literacy with Free Books from Dolly Parton's Imagination Library,theme=child_care_access; shared_terms=
+2026128,Establishing the Empire AI Student Challenge,college_workforce_pathways,continuation,2025054,Lead on Innovation Through Empire AI,theme=college_workforce_pathways; shared_terms=empire
+2026129,Increasing Our Understanding of Our School System and Programs to Support our Students,education_general,continuation,2025028,Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material,theme=education_general; shared_terms=
+2026130,Getting Offline and Outside with Cooler Schoolyards,child_care_access,continuation,2025016,Boost Literacy with Free Books from Dolly Parton's Imagination Library,theme=child_care_access; shared_terms=
+2026131,"Ensuring Indigenous Youth Have Access to Relevant, Quality Civics Instruction",education_general,continuation,2025028,Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material,theme=education_general; shared_terms=
+2026132,Elevating Excellence: Strengthening Mentoring Programs for Black and Latina Girls,education_general,continuation,2025028,Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material,theme=education_general; shared_terms=
+2026133,Holding the Line on Costs and Promoting College Affordability at SUNY and CUNY,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026134,Enhancing Affordability by Expanding SUNY and CUNY Reconnect for High-Demand Jobs,college_workforce_pathways,continuation,2025068,Facilitate New Training Pathways into High-Demand Occupations,"theme=college_workforce_pathways; shared_terms=demand, high"
+2026135,New York Career Connect Initiative: Better Preparing College Students for the Workforce across New York's Higher Education Systems,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026136,Enhancing Student Borrower Support,labor_affordability_general,new,,,
+2026137,Creating Emergency Aid Funds at All SUNY and CUNY Campuses to Keep Students Enrolled,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026138,Supporting Former Foster Students to Attain a Degree through the Reconnect for Foster Scholars Program,college_workforce_pathways,continuation,2025038,Launch First Responder Counseling Scholarship Program,theme=college_workforce_pathways; shared_terms=program
+2026139,Promoting Fairness and Affordability for Students by Reforming Tuition Refund Policies at SUNY,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026140,Reducing Burden in the Certificate of Residency Process for SUNY Community College and Early College Students,college_workforce_pathways,continuation,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026141,Equipping an Entire Generation with Mental Health First Aid Training,education_general,new,,,
+2026142,Supporting Youth Mental Health for LGBTQ+ New Yorkers,mental_health_youth,continuation,2025143,Support Youth Mental Health in After-School Programs,"theme=mental_health_youth; shared_terms=health, mental, youth"
+2026143,Expanding Youth Safe Spaces by Designating Two Additional Community Organizations,education_general,new,,,
+2026144,Recognizing Schools Providing Strong Mental Health Supports,education_general,new,,,
+2026145,Hosting a Youth-Led Substance Use Prevention Symposium,education_general,new,,,
+2026146,Ensuring All Child-Serving Clinicians in New York's Office of Mental Health Settings Are Trained in Evidence-Based Practices,mental_health_youth,continuation,2025143,Support Youth Mental Health in After-School Programs,"theme=mental_health_youth; shared_terms=health, mental"
+2026147,Opening up to 15 New Youth Clubhouses to Support Community-Based Recovery for Young People Suffering from a Substance Use Disorder,education_general,new,,,
+2026148,Establishing a Young Adult Recovery Residence for Individuals Recovering from Opioid Addiction,opioid_response,continuation,2025171,Allow Practitioners to Dispense Three-Day Supply of Opioid Use Disorder Medication,theme=opioid_response; shared_terms=opioid
+2026149,Scaling Mental Health Supports for Indigenous Youth,mental_health_insurance,continuation,2025145,Hold Health Insurance Companies Accountable,theme=mental_health_insurance; shared_terms=health
+2026150,Safe By Design: Creating Safer Digital Environments for Kids,mental_health_youth,new,,,
+2026151,Ensuring Fair Play in Online Betting and Limiting Access for Young People,education_general,continuation,2025028,Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material,theme=education_general; shared_terms=
+2026152,Promoting Responsible Digital Citizenship: Supporting Distraction-Free Schools and Student Mental Health,education_general,continuation,2025028,Outlaw Artificial Intelligence-Generated Child Sexual Abuse Material,theme=education_general; shared_terms=
+2026153,Expanding the Safety Net Transformation Program,health_care_general,continuation,2025152,Extend the Safety Net Transformation Program,"theme=health_care_general; shared_terms=net, program, safety, transformation"
+2026154,Expanding the Use of Artificial Intelligence Technology in Healthcare Safely and Equitably,medicaid_coverage,continuation,2025159,Remove Unnecessary Restrictions on Healthcare Workers,theme=medicaid_coverage; shared_terms=healthcare
+2026155,Strengthening Oversight of Healthcare Transactions,health_care_general,continuation,2025157,Strengthen Reporting Requirements for Healthcare Investors,theme=health_care_general; shared_terms=healthcare
+2026156,Enabling Transformation of the Healthcare Delivery System,health_care_general,continuation,2025152,Extend the Safety Net Transformation Program,theme=health_care_general; shared_terms=transformation
+2026157,Removing Unnecessary Restrictions on Healthcare Workers,health_care_general,continuation,2025157,Strengthen Reporting Requirements for Healthcare Investors,theme=health_care_general; shared_terms=healthcare
+2026158,Reducing Reliance on Temporary Staff to Stabilize the Healthcare Workforce,health_care_general,continuation,2025157,Strengthen Reporting Requirements for Healthcare Investors,theme=health_care_general; shared_terms=healthcare
+2026159,Expanding Healthcare Access through Workforce Investments,medicaid_coverage,continuation,2025153,Expand Access to Infertility Treatments,theme=medicaid_coverage; shared_terms=access
+2026160,"Protecting and Expanding Access to Quality, Affordable Health Coverage",medicaid_coverage,continuation,2025153,Expand Access to Infertility Treatments,theme=medicaid_coverage; shared_terms=access
+2026161,Leveraging New York's Purchasing Power to Drive Down Drug Costs,medicaid_coverage,continuation,2025010,Expand Lactation Support Services,theme=medicaid_coverage; shared_terms=
+2026162,Reforming Prior Authorizations to Improve Patient Care,public_education_funding,new,,,
+2026163,Increasing Access to Medical Care for Injured Workers,primary_care_and_ems,continuation,2025155,Ensure Access to Emergency Medical Services,"theme=primary_care_and_ems; shared_terms=access, medical"
+2026164,Assisting Older Adults to Age in Place,aging_long_term_care,new,,,
+2026165,Improving Access to End-of-Life Care,psychiatric_capacity,new,,,
+2026166,"Protecting Older Adults from Abuse, Scams, and Fraud",aging_long_term_care,new,,,
+2026167,Creating a One-Stop Shop for Benefits for Older New Yorkers,aging_long_term_care,new,,,
+2026168,Protecting Immunization Access,health_care_general,continuation,2025156,Expand Access to Dental Care,theme=health_care_general; shared_terms=access
+2026169,Improving Vital Records Access,aging_long_term_care,continuation,2025164,Advance Integrated Care for Better Health Outcomes,theme=aging_long_term_care; shared_terms=
+2026170,Strengthening Cardiac Emergency Readiness across New York State,health_care_general,continuation,2025152,Extend the Safety Net Transformation Program,theme=health_care_general; shared_terms=
+2026171,Modernizing Pain Management Guidance and Care,opioid_response,new,,,
+2026172,Protecting Summer Campers from Extreme Weather Threats,health_care_general,continuation,2025152,Extend the Safety Net Transformation Program,theme=health_care_general; shared_terms=
+2026173,Establishing a Nuclear Reliability Backbone for a Zero-Emission Grid,building_decarbonization,new,,,
+2026174,Ensuring New York's Nuclear Power Future is Built By and For New Yorkers,energy_affordability,new,,,
+2026175,Supporting Solar Energy in Public Schools by Aligning State Building Aid with Climate Goals,energy_affordability,new,,,
+2026176,Establishing a Sales Tax Exemption for Electric Vehicle (EV) Charging Stations,transport_electrification,new,,,
+2026177,Supporting Farms through the Sun and Soil Program,food_access_agriculture,continuation,2025061,Enhance Local Food Supply Chains,theme=food_access_agriculture; shared_terms=
+2026178,Protecting Our Energy Grid from Cyber Threats,cyber_emergency_response,continuation,2025090,Mandate Reporting of Local Government Cyber Incidents,theme=cyber_emergency_response; shared_terms=cyber
+2026179,Investing in the Environmental Protection Fund to Safeguard Our Natural Resources,climate_general,continuation,2025022,Invest in New York State's Recreation Infrastructure,theme=climate_general; shared_terms=
+2026180,"Continuing Our Commitment to Green, Resilient Communities",water_quality,new,,,
+2026181,Mitigating Flood Risk Through FloodSafe NY,unclear,continuation,2025194,Expand and Strengthen the Resilient and Ready Programs,theme=unclear; shared_terms=
+2026182,Investing in Coastal Resiliency for Local Communities,water_quality,new,,,
+2026183,Enhancing Implementation of Waterfront Revitalization Plans,water_quality,new,,,
+2026184,Coordinating and Streamlining Resilience Resources for Local Communities,unclear,continuation,2025194,Expand and Strengthen the Resilient and Ready Programs,theme=unclear; shared_terms=
+2026185,"Supporting Resilient, Adaptive Communities",unclear,continuation,2025194,Expand and Strengthen the Resilient and Ready Programs,theme=unclear; shared_terms=resilient
+2026186,"Supporting Plugging Toxic, Abandoned Wells",unclear,continuation,2025194,Expand and Strengthen the Resilient and Ready Programs,theme=unclear; shared_terms=
+2026187,Expanding Access to State Parks for All New Yorkers,climate_general,new,,,
+2026188,Establishing the Governor's Medal to Recognize New Yorkers Who Make Exceptional Civic Contributions,unclear,new,,,
+2026189,Commemorating the 250th Anniversary of the American Revolution and the History of New York,climate_general,new,,,
+2026190,Establishing the New York State Parks Trades Corps,aging_long_term_care,new,,,
+2026191,Doubling Empire State Service Corps Opportunities for SUNY Students,tutoring_learning_loss,new,,,
+2026192,Supporting Not-for-Profits that Serve New Yorkers,digital_government,new,,,
+2026193,Safeguarding Tax-Deductible Charitable Donations,unclear,new,,,
+2026194,Establishing On-Campus Clinics Serving Student Veterans,tutoring_learning_loss,new,,,
+2026195,Building a Center of Excellence for Cannabis Care and Health Equity,unclear,continuation,2025184,Promote Kinship Care,theme=unclear; shared_terms=care
+2026196,Strengthening Suicide Prevention and Well-being for Vulnerable New Yorkers,veterans_services,new,,,
+2026197,Building Community with GRACE,unclear,continuation,2025169,Continue and Expand Support for Street Outreach Activities,theme=unclear; shared_terms=
+2026198,Broadening Access to Private Adoptive Placements,unclear,new,,,
+2026199,Integrating Care for Mental Health and Substance Use Disorders,unclear,continuation,2025184,Promote Kinship Care,theme=unclear; shared_terms=care
+2026200,Curbing Gambling Addiction through Additional Prevention and Treatment,unclear,continuation,2025169,Continue and Expand Support for Street Outreach Activities,theme=unclear; shared_terms=
+2026201,Increasing Resources for Behavioral Health Supportive Housing Programs,mental_health_supportive_housing,continuation,2025112,Increase Funding for Supportive Housing,"theme=mental_health_supportive_housing; shared_terms=housing, supportive"
+2026202,Supporting Families by Improving Reading and Language Acquisition Equality for Deaf Children,disability_inclusion,new,,,
+2026203,"Establishing ""These Lands are for Everyone"" to Expand Access to State Lands for All New Yorkers",disability_inclusion,new,,,
+2026204,Launching Inclusive SUNY and CUNY: Changes to Ensure Access for Students with Disabilities,college_workforce_pathways,follow_on,2025020,Invest in Student Success at the State University of New York,theme=college_workforce_pathways; shared_terms=
+2026205,Establishing an Assistive Technology Innovation Center,technology_innovation_economic_development,continuation,2025055,Turbocharge Hiring by Startups,theme=technology_innovation_economic_development; shared_terms=
+2026206,Expanding Governor Hochul's Fashion Innovation Center to Advance Adaptive Clothing for People with Disabilities,disability_inclusion,continuation,2025175,Strengthen the Workers with Disabilities Employment Tax Credit,theme=disability_inclusion; shared_terms=disabilities
+2026207,Streamlining Access to American Sign Language (ASL) Translation,disability_inclusion,new,,,
+2026208,Ensuring Health Equity for New Yorkers with Disabilities,disability_inclusion,continuation,2025175,Strengthen the Workers with Disabilities Employment Tax Credit,theme=disability_inclusion; shared_terms=disabilities

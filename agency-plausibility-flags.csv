@@ -1,4 +1,16 @@
 id,year,title,lead_agencies,supporting_agencies,reasons
-2022119,2022,Launch a Billion-Dollar Plan to Assist Small Businesses,DOT,,DOT:no_keyword_overlap
-2023076,2023,"Establish the Office of Semiconductor Expansion, Management and Integration",HCR; DOL; DEC; Empire State Development; DOT; Public Service Commission / DPS,,HCR:no_keyword_overlap
-2024059,2024,Enact a Tax Abatement for New Rental and Affordable Housing in New York City,Empire State Development,,Empire State Development:no_keyword_overlap
+2022111,2022,Develop the AI Industry Through a Cold Spring Harbor Laboratory and Stony Brook University Partnership,DOT,,DOT:no_keyword_overlap
+2022072,2022,Fund the “Nourish New York” Initiative to Feed New Yorkers and Support Farmers,Agriculture & Markets,DOH,DOH:no_keyword_overlap
+2022119,2022,Launch a Billion-Dollar Plan to Assist Small Businesses,Empire State Development,DOT; Thruway Authority; MTA; Port Authority of New York and New Jersey,DOT:no_keyword_overlap
+2022124,2022,Renew Funding for and Expand the “Restore New York Communities” Blight Removal Initiative,DOT,,DOT:no_keyword_overlap
+2023080,2023,"Establish the Office of Semiconductor Expansion, Management and Integration",Empire State Development,DOL; NYSERDA; NYPA; DOT; Department of State; DEC; HCR; Public Service Commission / DPS; SUNY,HCR:no_keyword_overlap
+2024055,2024,Enact a Tax Abatement for New Rental and Affordable Housing in New York City,Empire State Development,,Empire State Development:no_keyword_overlap
+2024096,2024,"Prepare, Respond, and Prevent Flooding in the Mohawk and Oswego River Basin",Canal Corporation,DEC; DOT; Division of Homeland Security and Emergency Services,DOT:no_keyword_overlap
+2025194,2025,Expand and Strengthen the Resilient and Ready Programs,DEC,,DEC:no_keyword_overlap
+2025062,2025,Position New York as a Regional Leader in Fiber Production,Empire State Development,,Empire State Development:no_keyword_overlap
+2026081,2026,Building Community Centers to Foster Connections and Well-Being,DOT,,DOT:no_keyword_overlap
+2026091,2026,Expediting Major State Infrastructure Projects,HCR,DEC; Empire State Development,DEC:no_keyword_overlap
+2026080,2026,Launching NY Kicks: A World Cup Legacy Investment Fund,DOT,,DOT:no_keyword_overlap
+2026078,2026,Restoring Riverbank's Role as a Community Hub for Harlem and Beyond,DOT,,DOT:no_keyword_overlap
+2026030,2026,Revitalizing EmPower+ to Upgrade Homes,HCR,,HCR:no_keyword_overlap
+2026042,2026,Supporting Rural Summer Meals,OCFS,OTDA,OCFS:no_keyword_overlap
