@@ -85,6 +85,9 @@ document.querySelectorAll(".nav-link").forEach((button) => {
   button.addEventListener("click", () => {
     syncNav(button.dataset.view);
     state.view = button.dataset.view;
+    const url = new URL(window.location.href);
+    if (state.view === "commitments") url.searchParams.delete("view"); else url.searchParams.set("view", state.view);
+    window.history.replaceState({}, "", url);
     render();
   });
 });
@@ -124,6 +127,12 @@ async function init() {
     state.modalOpen = true;
   }
   state.selectedAgencyName = state.data.agencies[0]?.name || null;
+  // ?view=mentions (or agencies, themes) opens straight on that tab
+  const initialView = new URLSearchParams(window.location.search).get("view");
+  if (["agencies", "themes", "mentions"].includes(initialView)) {
+    state.view = initialView;
+    syncNav(initialView);
+  }
   renderHeaderStats();
   renderSiteNote();
   render();
