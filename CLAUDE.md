@@ -95,3 +95,7 @@ Mentions tab, 2026-12-07:
   is a five-column sparkline scaled to the row's peak, not a percent (the percent compared only the first and last
   book). (4) Hovering a number shows up to three trimmed mentions or proposal titles; data for that is in
   `mentions.json` (`samples`, `proposal_samples`); the full lists are in `mentions-hits-YEAR.json` (`__proposals`).
+- Addresses (12/7/26): the site uses the URL hash. `#agencies`, `#themes`, `#mentions` (opens on proposals),
+  `#mentions/words` (every-mention count), `#commitment/2024146`, `#agency/DOH`. Commitments is the default and
+  has no hash. Older `?commitment=` and `?view=` links still work and are rewritten to the hash form. Logic:
+  `currentHash()`, `applyHash()`, `updateUrl()` in `site/app.js`. Add a new tab's name to `VIEWS`.

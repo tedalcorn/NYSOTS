@@ -85,9 +85,7 @@ document.querySelectorAll(".nav-link").forEach((button) => {
   button.addEventListener("click", () => {
     syncNav(button.dataset.view);
     state.view = button.dataset.view;
-    const url = new URL(window.location.href);
-    if (state.view === "commitments") url.searchParams.delete("view"); else url.searchParams.set("view", state.view);
-    window.history.replaceState({}, "", url);
+    updateUrl();
     render();
   });
 });
@@ -127,12 +125,12 @@ async function init() {
     state.modalOpen = true;
   }
   state.selectedAgencyName = state.data.agencies[0]?.name || null;
-  // ?view=mentions (or agencies, themes) opens straight on that tab
+  // Older links used ?view= and ?commitment=; they still open the right place and are rewritten as a hash.
   const initialView = new URLSearchParams(window.location.search).get("view");
-  if (["agencies", "themes", "mentions"].includes(initialView)) {
-    state.view = initialView;
-    syncNav(initialView);
-  }
+  if (VIEWS.includes(initialView)) state.view = initialView;
+  applyHash();
+  syncNav(state.view);
+  updateUrl();
   renderHeaderStats();
   renderSiteNote();
   render();
@@ -565,7 +563,7 @@ function openCommitment(id, options = {}) {
   state.selectedCommitmentId = id;
   state.modalType = "commitment";
   state.modalOpen = true;
-  updateUrl(id);
+  updateUrl();
   renderDetail();
   renderContent();
   renderModalState();
@@ -576,7 +574,7 @@ function openAgency(name, options = {}) {
   state.selectedAgencyName = name;
   state.modalType = "agency";
   state.modalOpen = true;
-  updateUrl(null);
+  updateUrl();
   renderDetail();
   renderContent();
   renderModalState();
@@ -585,7 +583,7 @@ function openAgency(name, options = {}) {
 function closeModal() {
   state.modalOpen = false;
   state.modalHistory = [];
-  updateUrl(null);
+  updateUrl();
   renderModalState();
 }
 
@@ -596,25 +594,71 @@ function goBackModal() {
   state.selectedCommitmentId = previous.commitmentId;
   state.selectedAgencyName = previous.agencyName;
   state.modalOpen = true;
-  updateUrl(previous.type === "commitment" ? previous.commitmentId : null);
+  updateUrl();
   renderDetail();
   renderContent();
   renderModalState();
 }
 
-function updateUrl(id) {
+// Addresses: #commitments (default, left blank), #agencies, #themes, #mentions (opens on proposals),
+// #mentions/words (the every-mention count), #commitment/2024146, #agency/DOH.
+const VIEWS = ["commitments", "agencies", "themes", "mentions"];
+
+function currentHash() {
+  if (state.modalOpen && state.modalType === "commitment" && state.selectedCommitmentId) return `commitment/${state.selectedCommitmentId}`;
+  if (state.modalOpen && state.modalType === "agency" && state.selectedAgencyName) return `agency/${encodeURIComponent(state.selectedAgencyName)}`;
+  if (state.view === "mentions") return state.mentions.measure === "count" ? "mentions/words" : "mentions";
+  return state.view === "commitments" ? "" : state.view;
+}
+
+function updateUrl() {
   const url = new URL(window.location.href);
-  if (id) {
-    url.searchParams.set("commitment", id);
-  } else {
-    url.searchParams.delete("commitment");
-  }
+  url.searchParams.delete("commitment");
+  url.searchParams.delete("view");
+  url.hash = currentHash();
   window.history.replaceState({}, "", url);
 }
 
+// Read the address into state. Returns true if the hash named something.
+function applyHash() {
+  const [head, ...rest] = window.location.hash.replace(/^#\/?/, "").split("/");
+  const tail = decodeURIComponent(rest.join("/"));
+  if (head === "commitment" && state.data.commitments.some((item) => item.id === tail)) {
+    state.selectedCommitmentId = tail;
+    state.modalType = "commitment";
+    state.modalOpen = true;
+    state.modalHistory = [];
+    return true;
+  }
+  if (head === "agency" && state.data.agencies.some((item) => item.name === tail)) {
+    state.view = "agencies";
+    state.selectedAgencyName = tail;
+    state.modalType = "agency";
+    state.modalOpen = true;
+    state.modalHistory = [];
+    return true;
+  }
+  if (VIEWS.includes(head)) {
+    state.view = head;
+    state.modalOpen = false;
+    if (head === "mentions") state.mentions.measure = tail === "words" ? "count" : "proposals";
+    return true;
+  }
+  return false;
+}
+
+window.addEventListener("hashchange", () => {
+  if (!state.data) return;
+  if (window.location.hash.replace(/^#\/?/, "") === currentHash()) return;
+  if (!applyHash()) { state.view = "commitments"; state.modalOpen = false; }
+  syncNav(state.view);
+  render();
+});
+
 function buildCommitmentHref(id) {
   const url = new URL(window.location.href);
-  url.searchParams.set("commitment", id);
+  url.search = "";
+  url.hash = `commitment/${id}`;
   return url.toString();
 }
 
@@ -1037,6 +1081,7 @@ function renderMentionsSidebar() {
   sidebarEl.querySelectorAll("[data-mention-measure]").forEach((button) => {
     button.addEventListener("click", () => {
       m.measure = button.dataset.mentionMeasure;
+      updateUrl();
       renderMentionsSidebar();
       renderMentionsView();
     });
