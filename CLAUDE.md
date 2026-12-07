@@ -75,7 +75,7 @@ Completeness fixes and agency provenance, 2026-12-02 (commit c6fee31 plus a foll
 Mentions tab, 2026-12-07:
 - Purpose: people search the SOTS book for their constituency's words (LGBTQ, Indigenous, union, Black). The tab
   counts those words in each book, by group and by word, 2022-2026, and lets a reader open every mention in context.
-- `mentions_lexicon.py` holds the groups and words (37 groups, about 215 word patterns; each faith tradition is its own group, alongside a "faith in general" group). To add a group or word, edit
+- `mentions_lexicon.py` holds the groups and words (38 groups, about 220 word patterns; artificial intelligence is its own group, split from business 12/7; each faith tradition is its own group, alongside a "faith in general" group). To add a group or word, edit
   it and run `python3 build_mentions.py`, then copy `site/data/mentions*.json` to `docs/data/`. Exclusions for
   other meanings ("credit union", "Cooper Union", "state in the union", "digital citizenship") sit beside each word.
 - `build_mentions.py` reads the book PDFs (`pdftotext -layout`), not the inventory, so forewords, chapter

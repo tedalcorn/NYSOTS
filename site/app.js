@@ -955,7 +955,7 @@ function highlightEscapedText(text, highlights) {
 // Two measures: "count" = every time a word appears in the book; "proposals" = commitments whose title or text
 // holds the word, counted once each. "adjust" divides by the book's size (per 10,000 words, or % of proposals).
 
-const MENTIONS_VERSION = "20261207d";
+const MENTIONS_VERSION = "20261207g";
 
 async function loadMentions() {
   if (state.mentions.data) return state.mentions.data;

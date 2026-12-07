@@ -437,10 +437,22 @@ GROUPS = [
             ("small business", w(r"small business(?:es)?|mom-and-pop|Main Streets?|entrepreneurs?(?:hip)?"), ""),
             ("business / businesses", w(r"business(?:es)?|employers?|compan(?:y|ies)|industr(?:y|ies)|private sector"), ""),
             ("manufacturing / semiconductors", w(r"manufactur\w+|semiconductors?|chips?|Micron|GlobalFoundries"), ""),
-            ("tech / AI / startups", w(r"tech(?:nology)? (?:sector|industry|companies|jobs)|start-?ups?|artificial intelligence|AI|Empire AI|quantum|innovation"), "cs"),
+            ("tech / startups / innovation", w(r"tech(?:nology)? (?:sector|industry|companies|jobs)|start-?ups?|quantum|innovation"), ""),
             ("developers / real estate", w(r"developers?|real estate|builders?|421-a|485-x|tax incentives?|tax abatements?"), ""),
             ("regulation / red tape", w(r"red tape|regulatory (?:burden|relief|reform)|streamlin\w+|permitting|cut(?:ting)? costs for business\w*"), ""),
             ("unemployment insurance", w(r"unemployment insurance|UI (?:trust fund|debt)|workers[’'] comp\w*"), ""),
+        ],
+    },
+    {
+        "id": "ai",
+        "name": "Artificial intelligence",
+        "terms": [
+            ("AI / artificial intelligence", w(r"artificial intelligence|AI|A\.I\.|generative AI|GenAI"), "cs"),
+            ("Empire AI", w(r"Empire AI"), "cs"),
+            ("algorithm / automated decisions", w(r"algorithm\w*|automated (?:decision|employment)\w*(?: tools?| systems?)?|machine learning|large language models?|LLMs?"), ""),
+            ("chatbots / AI companions", w(r"chatbots?|AI companions?|companion (?:technology|bots?|apps?|models?)"), ""),
+            ("deepfakes / AI-generated content", w(r"deepfakes?|AI-generated|synthetic (?:media|content)|digital replicas?"), ""),
+            ("data centers", w(r"data centers?"), ""),
         ],
     },
     {

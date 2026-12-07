@@ -202,10 +202,16 @@ year,group,term,mentions,proposals
 2022,Business and employers,small business,56,10
 2022,Business and employers,business / businesses,210,53
 2022,Business and employers,manufacturing / semiconductors,37,10
-2022,Business and employers,tech / AI / startups,36,12
+2022,Business and employers,tech / startups / innovation,43,14
 2022,Business and employers,developers / real estate,10,3
 2022,Business and employers,regulation / red tape,15,10
 2022,Business and employers,unemployment insurance,2,1
+2022,Artificial intelligence,AI / artificial intelligence,5,1
+2022,Artificial intelligence,Empire AI,0,0
+2022,Artificial intelligence,algorithm / automated decisions,1,1
+2022,Artificial intelligence,chatbots / AI companions,0,0
+2022,Artificial intelligence,deepfakes / AI-generated content,0,0
+2022,Artificial intelligence,data centers,0,0
 2022,"Patients, mental health and addiction advocates",mental health,39,13
 2022,"Patients, mental health and addiction advocates",addiction / overdose,39,9
 2022,"Patients, mental health and addiction advocates",Medicaid / uninsured,36,10
@@ -416,10 +422,16 @@ year,group,term,mentions,proposals
 2023,Business and employers,small business,16,4
 2023,Business and employers,business / businesses,142,31
 2023,Business and employers,manufacturing / semiconductors,40,13
-2023,Business and employers,tech / AI / startups,15,9
+2023,Business and employers,tech / startups / innovation,20,8
 2023,Business and employers,developers / real estate,3,2
 2023,Business and employers,regulation / red tape,15,10
 2023,Business and employers,unemployment insurance,1,0
+2023,Artificial intelligence,AI / artificial intelligence,2,2
+2023,Artificial intelligence,Empire AI,0,0
+2023,Artificial intelligence,algorithm / automated decisions,1,1
+2023,Artificial intelligence,chatbots / AI companions,1,1
+2023,Artificial intelligence,deepfakes / AI-generated content,0,0
+2023,Artificial intelligence,data centers,0,0
 2023,"Patients, mental health and addiction advocates",mental health,73,10
 2023,"Patients, mental health and addiction advocates",addiction / overdose,39,5
 2023,"Patients, mental health and addiction advocates",Medicaid / uninsured,42,10
@@ -630,10 +642,16 @@ year,group,term,mentions,proposals
 2024,Business and employers,small business,20,6
 2024,Business and employers,business / businesses,97,34
 2024,Business and employers,manufacturing / semiconductors,24,5
-2024,Business and employers,tech / AI / startups,56,10
+2024,Business and employers,tech / startups / innovation,22,10
 2024,Business and employers,developers / real estate,23,5
 2024,Business and employers,regulation / red tape,16,10
 2024,Business and employers,unemployment insurance,0,0
+2024,Artificial intelligence,AI / artificial intelligence,37,3
+2024,Artificial intelligence,Empire AI,7,1
+2024,Artificial intelligence,algorithm / automated decisions,2,1
+2024,Artificial intelligence,chatbots / AI companions,0,0
+2024,Artificial intelligence,deepfakes / AI-generated content,2,1
+2024,Artificial intelligence,data centers,0,0
 2024,"Patients, mental health and addiction advocates",mental health,166,37
 2024,"Patients, mental health and addiction advocates",addiction / overdose,43,6
 2024,"Patients, mental health and addiction advocates",Medicaid / uninsured,79,21
@@ -844,10 +862,16 @@ year,group,term,mentions,proposals
 2025,Business and employers,small business,23,6
 2025,Business and employers,business / businesses,134,43
 2025,Business and employers,manufacturing / semiconductors,35,9
-2025,Business and employers,tech / AI / startups,62,11
+2025,Business and employers,tech / startups / innovation,24,9
 2025,Business and employers,developers / real estate,12,4
 2025,Business and employers,regulation / red tape,23,16
 2025,Business and employers,unemployment insurance,8,1
+2025,Artificial intelligence,AI / artificial intelligence,48,8
+2025,Artificial intelligence,Empire AI,9,1
+2025,Artificial intelligence,algorithm / automated decisions,9,3
+2025,Artificial intelligence,chatbots / AI companions,4,1
+2025,Artificial intelligence,deepfakes / AI-generated content,2,1
+2025,Artificial intelligence,data centers,0,0
 2025,"Patients, mental health and addiction advocates",mental health,62,26
 2025,"Patients, mental health and addiction advocates",addiction / overdose,19,8
 2025,"Patients, mental health and addiction advocates",Medicaid / uninsured,51,16
@@ -1058,10 +1082,16 @@ year,group,term,mentions,proposals
 2026,Business and employers,small business,10,3
 2026,Business and employers,business / businesses,102,39
 2026,Business and employers,manufacturing / semiconductors,61,12
-2026,Business and employers,tech / AI / startups,112,20
+2026,Business and employers,tech / startups / innovation,55,13
 2026,Business and employers,developers / real estate,9,7
 2026,Business and employers,regulation / red tape,60,26
 2026,Business and employers,unemployment insurance,12,2
+2026,Artificial intelligence,AI / artificial intelligence,73,12
+2026,Artificial intelligence,Empire AI,14,2
+2026,Artificial intelligence,algorithm / automated decisions,2,1
+2026,Artificial intelligence,chatbots / AI companions,6,2
+2026,Artificial intelligence,deepfakes / AI-generated content,13,4
+2026,Artificial intelligence,data centers,5,1
 2026,"Patients, mental health and addiction advocates",mental health,65,21
 2026,"Patients, mental health and addiction advocates",addiction / overdose,46,12
 2026,"Patients, mental health and addiction advocates",Medicaid / uninsured,20,7
