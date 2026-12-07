@@ -89,3 +89,9 @@ Mentions tab, 2026-12-07:
   every group after 2022. The tab's "Per 10,000 words" switch corrects for that.
 - Not hand-audited: the word patterns were spot-checked in context, not read hit by hit. Broad words (families,
   business, students, equity, diverse) include general uses.
+- Same day, after Ted's review: (1) a Mentions / Proposals switch. "Proposals" counts commitments whose title or text
+  holds a word, once each (searched in the inventory text, so foreword mentions do not count); a word used ten times
+  in one proposal counts once. (2) Groups and words sort highest-first on the most recent book. (3) The trend column
+  is a five-column sparkline scaled to the row's peak, not a percent (the percent compared only the first and last
+  book). (4) Hovering a number shows up to three trimmed mentions or proposal titles; data for that is in
+  `mentions.json` (`samples`, `proposal_samples`); the full lists are in `mentions-hits-YEAR.json` (`__proposals`).

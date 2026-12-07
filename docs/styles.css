@@ -918,8 +918,7 @@ h1 {
   font-size: 0.8rem;
 }
 
-.mention-year,
-.mention-trend {
+.mention-year {
   text-align: center;
 }
 
@@ -972,18 +971,47 @@ h1 {
   cursor: default;
 }
 
-.mention-trend {
-  font-variant-numeric: tabular-nums;
-  font-size: 0.85rem;
-  color: var(--ny-blue);
+.mention-spark {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 3px;
+  height: 1.7rem;
+  border-bottom: 1px solid rgba(18, 61, 111, 0.25);
 }
 
-.mention-trend.is-down {
-  color: #b4530a;
+.spark-col {
+  display: flex;
+  align-items: flex-end;
+  width: 7px;
+  height: 100%;
 }
 
-.mention-trend.is-flat {
-  color: #b3bcc7;
+.spark-col > span {
+  display: block;
+  width: 100%;
+  background: var(--ny-blue);
+  border-radius: 1px 1px 0 0;
+}
+
+.mention-year.is-sorted {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.mention-adjust {
+  margin-top: 0.6rem;
+}
+
+.mention-proposal {
+  text-align: left;
+  font-weight: 600;
+}
+
+.mention-snippet.is-sub {
+  grid-column: 2;
+  color: var(--muted);
+  font-size: 0.88rem;
 }
 
 .segmented {

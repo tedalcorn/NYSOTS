@@ -1,1071 +1,1071 @@
-year,group,term,mentions
-2022,Organized labor,union,2
-2022,Organized labor,unionize / unionized,0
-2022,Organized labor,organized labor / labor movement,0
-2022,Organized labor,collective bargaining,0
-2022,Organized labor,prevailing wage,1
-2022,Organized labor,project labor agreement,1
-2022,Organized labor,building trades,0
-2022,Organized labor,apprenticeship,20
-2022,Organized labor,labor standards,6
-2022,Organized labor,named unions,0
-2022,Organized labor,public employees / civil servants,3
-2022,Frontline and care workers,nurses,10
-2022,Frontline and care workers,home care / direct care workers,16
-2022,Frontline and care workers,health care workers,32
-2022,Frontline and care workers,teachers / educators,57
-2022,Frontline and care workers,child care workers,2
-2022,Frontline and care workers,firefighters / EMS,7
-2022,Frontline and care workers,farmworkers,6
-2022,Frontline and care workers,gig / delivery / retail workers,1
-2022,Frontline and care workers,minimum wage / paid leave,1
-2022,Black New Yorkers,Black,10
-2022,Black New Yorkers,African American,0
-2022,Black New Yorkers,Juneteenth / reparations / slavery,0
-2022,Black New Yorkers,HBCU / historically Black,0
-2022,Black New Yorkers,Caribbean / West Indian / African,0
-2022,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,4
-2022,"Race, equity and civil rights",race / racial,11
-2022,"Race, equity and civil rights",racism / racist,0
-2022,"Race, equity and civil rights",disparity / disparities,26
-2022,"Race, equity and civil rights",equity / equitable,80
-2022,"Race, equity and civil rights",communities / people of color,15
-2022,"Race, equity and civil rights",minority / minorities,9
-2022,"Race, equity and civil rights",MWBE,26
-2022,"Race, equity and civil rights",discrimination,22
-2022,"Race, equity and civil rights",civil rights / human rights,17
-2022,"Race, equity and civil rights",hate crimes,15
-2022,"Race, equity and civil rights",underserved / marginalized,70
-2022,"Race, equity and civil rights",diversity / inclusion,41
-2022,Latino New Yorkers,Latino / Latina / Latinx,0
-2022,Latino New Yorkers,Hispanic,10
-2022,Latino New Yorkers,Puerto Rico / Puerto Rican,1
-2022,Latino New Yorkers,Dominican / Mexican / other,0
-2022,Latino New Yorkers,Spanish,0
-2022,Asian American and Pacific Islander New Yorkers,Asian / Asian American,4
-2022,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0
-2022,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0
-2022,Asian American and Pacific Islander New Yorkers,Lunar New Year,0
-2022,Indigenous nations,Indigenous,3
-2022,Indigenous nations,Native American / Native,0
-2022,Indigenous nations,tribe / tribal,0
-2022,Indigenous nations,nation / nations (as governments),0
-2022,Indigenous nations,named nations,0
-2022,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0
-2022,European heritage communities,Irish,0
-2022,European heritage communities,Italian,0
-2022,European heritage communities,Polish / Greek / Eastern European,0
-2022,European heritage communities,Ukraine / Ukrainian,0
-2022,Jewish New Yorkers,Jewish / Jews,0
-2022,Jewish New Yorkers,antisemitism,0
-2022,Jewish New Yorkers,Holocaust,0
-2022,Jewish New Yorkers,Israel,0
-2022,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0
-2022,Muslim New Yorkers,Muslim / Islam,0
-2022,Muslim New Yorkers,Islamophobia,0
-2022,Muslim New Yorkers,mosque / halal / Eid,0
-2022,Catholic New Yorkers,Catholic,0
-2022,Catholic New Yorkers,diocese / parish / parochial,0
-2022,"Protestant and evangelical Christians, the Black church",Christian,0
-2022,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0
-2022,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,1
-2022,Hindu New Yorkers,Hindu,0
-2022,Hindu New Yorkers,Diwali / mandir,0
-2022,Sikh New Yorkers,Sikh,0
-2022,Sikh New Yorkers,gurdwara / Vaisakhi,0
-2022,Buddhist New Yorkers,Buddhist,0
-2022,Faith in general (no tradition named),faith / faith-based,0
-2022,Faith in general (no tradition named),religious / religion,0
-2022,Faith in general (no tradition named),houses of worship,1
-2022,Faith in general (no tradition named),clergy,0
-2022,Arab and Middle Eastern New Yorkers,Arab / Arab American,0
-2022,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0
-2022,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0
-2022,LGBTQ+ New Yorkers,LGBTQ (all spellings),7
-2022,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,3
-2022,LGBTQ+ New Yorkers,transgender / trans,14
-2022,LGBTQ+ New Yorkers,gender identity / sexual orientation,6
-2022,LGBTQ+ New Yorkers,Pride / Stonewall,0
-2022,LGBTQ+ New Yorkers,HIV / AIDS,5
-2022,Women and reproductive rights,women / woman,13
-2022,Women and reproductive rights,abortion,3
-2022,Women and reproductive rights,reproductive,7
-2022,Women and reproductive rights,maternal / pregnancy,32
-2022,Women and reproductive rights,gender equity / pay equity,7
-2022,Women and reproductive rights,domestic and gender-based violence,19
-2022,Women and reproductive rights,menopause / breast cancer / women's health,0
-2022,Women and reproductive rights,girls,2
-2022,Immigrants,immigrant / immigration,26
-2022,Immigrants,migrant / asylum seeker,3
-2022,Immigrants,refugee,0
-2022,Immigrants,undocumented / deportation,2
-2022,Immigrants,ICE / federal enforcement,0
-2022,Immigrants,New Americans,3
-2022,Immigrants,Dreamers / DACA / citizenship,4
-2022,Immigrants,language access / English learners,14
-2022,Older New Yorkers,seniors / senior citizens,15
-2022,Older New Yorkers,older adults / older New Yorkers,16
-2022,Older New Yorkers,aging,17
-2022,Older New Yorkers,retirees / pensions / Social Security,12
-2022,Older New Yorkers,Medicare / long-term care / nursing homes,22
-2022,Older New Yorkers,dementia / Alzheimer's,5
-2022,People with disabilities,disability / disabilities / disabled,29
-2022,People with disabilities,developmental disabilities / OPWDD,8
-2022,People with disabilities,accessible / accessibility,9
-2022,People with disabilities,deaf / blind,1
-2022,People with disabilities,special education,0
-2022,People with disabilities,independent living / Olmstead,2
-2022,People with disabilities,Chief Disability Officer / model employer,4
-2022,Veterans and military families,veteran / veterans,58
-2022,Veterans and military families,military / service members,10
-2022,Veterans and military families,National Guard,1
-2022,Veterans and military families,Gold Star / Dwyer,4
-2022,"Tenants, public housing and homeless New Yorkers",tenant / renter,9
-2022,"Tenants, public housing and homeless New Yorkers",rent / rents,20
-2022,"Tenants, public housing and homeless New Yorkers",eviction,17
-2022,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,3
-2022,"Tenants, public housing and homeless New Yorkers",affordable housing,26
-2022,"Tenants, public housing and homeless New Yorkers",homeless / shelter,61
-2022,Homeowners and suburbs,homeowner / homeownership,16
-2022,Homeowners and suburbs,property taxes / STAR,3
-2022,Homeowners and suburbs,suburb / suburban,0
-2022,Homeowners and suburbs,local control / zoning,30
-2022,Homeowners and suburbs,Long Island,10
-2022,Homeowners and suburbs,Westchester / Hudson Valley,11
-2022,Upstate regions,Upstate,7
-2022,Upstate regions,Buffalo / Western New York,25
-2022,Upstate regions,Rochester / Finger Lakes,20
-2022,Upstate regions,Syracuse / Central New York,7
-2022,Upstate regions,Albany / Capital Region,20
-2022,Upstate regions,North Country / Adirondacks,17
-2022,Upstate regions,Southern Tier / Mohawk Valley,18
-2022,New York City and its boroughs,New York City,45
-2022,New York City and its boroughs,the Bronx,16
-2022,New York City and its boroughs,Brooklyn,9
-2022,New York City and its boroughs,Queens,8
-2022,New York City and its boroughs,Manhattan,11
-2022,New York City and its boroughs,Staten Island,0
-2022,New York City and its boroughs,downstate,7
-2022,New York City and its boroughs,subway / MTA riders,26
-2022,Farmers and rural New York,farm / farmer,68
-2022,Farmers and rural New York,agriculture,24
-2022,Farmers and rural New York,rural,23
-2022,Farmers and rural New York,dairy,0
-2022,Farmers and rural New York,hunters / anglers / sportsmen,1
-2022,Farmers and rural New York,broadband,30
-2022,Working families and low-income New Yorkers,working families / working people,4
-2022,Working families and low-income New Yorkers,middle class,10
-2022,Working families and low-income New Yorkers,low-income,39
-2022,Working families and low-income New Yorkers,poverty,16
-2022,Working families and low-income New Yorkers,affordability / cost of living,65
-2022,Working families and low-income New Yorkers,SNAP / public assistance / hunger,12
-2022,Working families and low-income New Yorkers,tax credits for families,4
-2022,"Parents, children and youth",parents,8
-2022,"Parents, children and youth",families,49
-2022,"Parents, children and youth",children / kids,41
-2022,"Parents, children and youth",child care,23
-2022,"Parents, children and youth",youth / young people,19
-2022,"Parents, children and youth",foster care,9
-2022,"Parents, children and youth",babies / infants,5
-2022,"Students, SUNY and CUNY",students,158
-2022,"Students, SUNY and CUNY",SUNY,167
-2022,"Students, SUNY and CUNY",CUNY,33
-2022,"Students, SUNY and CUNY",community college,11
-2022,"Students, SUNY and CUNY",tuition / TAP / financial aid,43
-2022,"Students, SUNY and CUNY",public schools / school aid,28
-2022,"Students, SUNY and CUNY",school meals / cell phones,2
-2022,Law enforcement and crime victims,police,19
-2022,Law enforcement and crime victims,law enforcement,40
-2022,Law enforcement and crime victims,State Police / troopers,11
-2022,Law enforcement and crime victims,correction officers,12
-2022,Law enforcement and crime victims,prosecutors / district attorneys,2
-2022,Law enforcement and crime victims,crime victims,14
-2022,Law enforcement and crime victims,retail theft / subway crime / fentanyl,6
-2022,Law enforcement and crime victims,bail / discovery,6
-2022,Criminal justice reform,incarcerated / formerly incarcerated,37
-2022,Criminal justice reform,reentry,14
-2022,Criminal justice reform,parole / probation,24
-2022,Criminal justice reform,prison / jail,23
-2022,Criminal justice reform,alternatives / violence interruption,11
-2022,Criminal justice reform,police accountability,0
-2022,Gun safety,gun / guns,56
-2022,Gun safety,gun violence,34
-2022,Gun safety,firearm,19
-2022,Gun safety,red flag / background checks,4
-2022,Climate and environmental justice advocates,climate,77
-2022,Climate and environmental justice advocates,environmental justice,21
-2022,Climate and environmental justice advocates,clean energy / renewables,98
-2022,Climate and environmental justice advocates,fossil fuels / emissions,78
-2022,Climate and environmental justice advocates,nuclear,0
-2022,Climate and environmental justice advocates,clean water / air / parks,22
-2022,Climate and environmental justice advocates,utility bills / ratepayers,1
-2022,Business and employers,small business,56
-2022,Business and employers,business / businesses,210
-2022,Business and employers,manufacturing / semiconductors,37
-2022,Business and employers,tech / AI / startups,36
-2022,Business and employers,developers / real estate,10
-2022,Business and employers,regulation / red tape,15
-2022,Business and employers,unemployment insurance,2
-2022,"Patients, mental health and addiction advocates",mental health,39
-2022,"Patients, mental health and addiction advocates",addiction / overdose,39
-2022,"Patients, mental health and addiction advocates",Medicaid / uninsured,36
-2022,"Patients, mental health and addiction advocates",hospitals / safety net,11
-2022,"Patients, mental health and addiction advocates",suicide / 988,13
-2022,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,0
-2022,"Patients, mental health and addiction advocates",prescription drugs / insulin,17
-2023,Organized labor,union,2
-2023,Organized labor,unionize / unionized,0
-2023,Organized labor,organized labor / labor movement,0
-2023,Organized labor,collective bargaining,1
-2023,Organized labor,prevailing wage,1
-2023,Organized labor,project labor agreement,0
-2023,Organized labor,building trades,0
-2023,Organized labor,apprenticeship,2
-2023,Organized labor,labor standards,0
-2023,Organized labor,named unions,0
-2023,Organized labor,public employees / civil servants,6
-2023,Frontline and care workers,nurses,8
-2023,Frontline and care workers,home care / direct care workers,5
-2023,Frontline and care workers,health care workers,5
-2023,Frontline and care workers,teachers / educators,2
-2023,Frontline and care workers,child care workers,5
-2023,Frontline and care workers,firefighters / EMS,18
-2023,Frontline and care workers,farmworkers,2
-2023,Frontline and care workers,gig / delivery / retail workers,0
-2023,Frontline and care workers,minimum wage / paid leave,18
-2023,Black New Yorkers,Black,4
-2023,Black New Yorkers,African American,0
-2023,Black New Yorkers,Juneteenth / reparations / slavery,0
-2023,Black New Yorkers,HBCU / historically Black,0
-2023,Black New Yorkers,Caribbean / West Indian / African,0
-2023,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,1
-2023,"Race, equity and civil rights",race / racial,0
-2023,"Race, equity and civil rights",racism / racist,0
-2023,"Race, equity and civil rights",disparity / disparities,14
-2023,"Race, equity and civil rights",equity / equitable,21
-2023,"Race, equity and civil rights",communities / people of color,10
-2023,"Race, equity and civil rights",minority / minorities,0
-2023,"Race, equity and civil rights",MWBE,12
-2023,"Race, equity and civil rights",discrimination,2
-2023,"Race, equity and civil rights",civil rights / human rights,3
-2023,"Race, equity and civil rights",hate crimes,2
-2023,"Race, equity and civil rights",underserved / marginalized,18
-2023,"Race, equity and civil rights",diversity / inclusion,16
-2023,Latino New Yorkers,Latino / Latina / Latinx,0
-2023,Latino New Yorkers,Hispanic,3
-2023,Latino New Yorkers,Puerto Rico / Puerto Rican,0
-2023,Latino New Yorkers,Dominican / Mexican / other,0
-2023,Latino New Yorkers,Spanish,0
-2023,Asian American and Pacific Islander New Yorkers,Asian / Asian American,1
-2023,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0
-2023,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,1
-2023,Asian American and Pacific Islander New Yorkers,Lunar New Year,0
-2023,Indigenous nations,Indigenous,2
-2023,Indigenous nations,Native American / Native,0
-2023,Indigenous nations,tribe / tribal,1
-2023,Indigenous nations,nation / nations (as governments),0
-2023,Indigenous nations,named nations,0
-2023,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0
-2023,European heritage communities,Irish,0
-2023,European heritage communities,Italian,0
-2023,European heritage communities,Polish / Greek / Eastern European,0
-2023,European heritage communities,Ukraine / Ukrainian,2
-2023,Jewish New Yorkers,Jewish / Jews,0
-2023,Jewish New Yorkers,antisemitism,0
-2023,Jewish New Yorkers,Holocaust,0
-2023,Jewish New Yorkers,Israel,0
-2023,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0
-2023,Muslim New Yorkers,Muslim / Islam,0
-2023,Muslim New Yorkers,Islamophobia,0
-2023,Muslim New Yorkers,mosque / halal / Eid,0
-2023,Catholic New Yorkers,Catholic,0
-2023,Catholic New Yorkers,diocese / parish / parochial,0
-2023,"Protestant and evangelical Christians, the Black church",Christian,0
-2023,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0
-2023,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,0
-2023,Hindu New Yorkers,Hindu,0
-2023,Hindu New Yorkers,Diwali / mandir,0
-2023,Sikh New Yorkers,Sikh,0
-2023,Sikh New Yorkers,gurdwara / Vaisakhi,0
-2023,Buddhist New Yorkers,Buddhist,0
-2023,Faith in general (no tradition named),faith / faith-based,0
-2023,Faith in general (no tradition named),religious / religion,0
-2023,Faith in general (no tradition named),houses of worship,0
-2023,Faith in general (no tradition named),clergy,0
-2023,Arab and Middle Eastern New Yorkers,Arab / Arab American,0
-2023,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0
-2023,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0
-2023,LGBTQ+ New Yorkers,LGBTQ (all spellings),6
-2023,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0
-2023,LGBTQ+ New Yorkers,transgender / trans,0
-2023,LGBTQ+ New Yorkers,gender identity / sexual orientation,0
-2023,LGBTQ+ New Yorkers,Pride / Stonewall,0
-2023,LGBTQ+ New Yorkers,HIV / AIDS,1
-2023,Women and reproductive rights,women / woman,9
-2023,Women and reproductive rights,abortion,20
-2023,Women and reproductive rights,reproductive,15
-2023,Women and reproductive rights,maternal / pregnancy,11
-2023,Women and reproductive rights,gender equity / pay equity,3
-2023,Women and reproductive rights,domestic and gender-based violence,14
-2023,Women and reproductive rights,menopause / breast cancer / women's health,0
-2023,Women and reproductive rights,girls,0
-2023,Immigrants,immigrant / immigration,6
-2023,Immigrants,migrant / asylum seeker,8
-2023,Immigrants,refugee,8
-2023,Immigrants,undocumented / deportation,0
-2023,Immigrants,ICE / federal enforcement,0
-2023,Immigrants,New Americans,6
-2023,Immigrants,Dreamers / DACA / citizenship,0
-2023,Immigrants,language access / English learners,1
-2023,Older New Yorkers,seniors / senior citizens,5
-2023,Older New Yorkers,older adults / older New Yorkers,1
-2023,Older New Yorkers,aging,5
-2023,Older New Yorkers,retirees / pensions / Social Security,1
-2023,Older New Yorkers,Medicare / long-term care / nursing homes,13
-2023,Older New Yorkers,dementia / Alzheimer's,0
-2023,People with disabilities,disability / disabilities / disabled,16
-2023,People with disabilities,developmental disabilities / OPWDD,0
-2023,People with disabilities,accessible / accessibility,6
-2023,People with disabilities,deaf / blind,7
-2023,People with disabilities,special education,0
-2023,People with disabilities,independent living / Olmstead,0
-2023,People with disabilities,Chief Disability Officer / model employer,5
-2023,Veterans and military families,veteran / veterans,24
-2023,Veterans and military families,military / service members,11
-2023,Veterans and military families,National Guard,0
-2023,Veterans and military families,Gold Star / Dwyer,1
-2023,"Tenants, public housing and homeless New Yorkers",tenant / renter,7
-2023,"Tenants, public housing and homeless New Yorkers",rent / rents,21
-2023,"Tenants, public housing and homeless New Yorkers",eviction,1
-2023,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,2
-2023,"Tenants, public housing and homeless New Yorkers",affordable housing,20
-2023,"Tenants, public housing and homeless New Yorkers",homeless / shelter,10
-2023,Homeowners and suburbs,homeowner / homeownership,8
-2023,Homeowners and suburbs,property taxes / STAR,9
-2023,Homeowners and suburbs,suburb / suburban,3
-2023,Homeowners and suburbs,local control / zoning,34
-2023,Homeowners and suburbs,Long Island,5
-2023,Homeowners and suburbs,Westchester / Hudson Valley,4
-2023,Upstate regions,Upstate,13
-2023,Upstate regions,Buffalo / Western New York,9
-2023,Upstate regions,Rochester / Finger Lakes,6
-2023,Upstate regions,Syracuse / Central New York,15
-2023,Upstate regions,Albany / Capital Region,5
-2023,Upstate regions,North Country / Adirondacks,1
-2023,Upstate regions,Southern Tier / Mohawk Valley,1
-2023,New York City and its boroughs,New York City,55
-2023,New York City and its boroughs,the Bronx,5
-2023,New York City and its boroughs,Brooklyn,1
-2023,New York City and its boroughs,Queens,3
-2023,New York City and its boroughs,Manhattan,4
-2023,New York City and its boroughs,Staten Island,0
-2023,New York City and its boroughs,downstate,4
-2023,New York City and its boroughs,subway / MTA riders,35
-2023,Farmers and rural New York,farm / farmer,23
-2023,Farmers and rural New York,agriculture,18
-2023,Farmers and rural New York,rural,6
-2023,Farmers and rural New York,dairy,1
-2023,Farmers and rural New York,hunters / anglers / sportsmen,1
-2023,Farmers and rural New York,broadband,0
-2023,Working families and low-income New Yorkers,working families / working people,1
-2023,Working families and low-income New Yorkers,middle class,2
-2023,Working families and low-income New Yorkers,low-income,12
-2023,Working families and low-income New Yorkers,poverty,11
-2023,Working families and low-income New Yorkers,affordability / cost of living,46
-2023,Working families and low-income New Yorkers,SNAP / public assistance / hunger,21
-2023,Working families and low-income New Yorkers,tax credits for families,3
-2023,"Parents, children and youth",parents,9
-2023,"Parents, children and youth",families,104
-2023,"Parents, children and youth",children / kids,47
-2023,"Parents, children and youth",child care,82
-2023,"Parents, children and youth",youth / young people,9
-2023,"Parents, children and youth",foster care,10
-2023,"Parents, children and youth",babies / infants,8
-2023,"Students, SUNY and CUNY",students,41
-2023,"Students, SUNY and CUNY",SUNY,29
-2023,"Students, SUNY and CUNY",CUNY,7
-2023,"Students, SUNY and CUNY",community college,3
-2023,"Students, SUNY and CUNY",tuition / TAP / financial aid,13
-2023,"Students, SUNY and CUNY",public schools / school aid,19
-2023,"Students, SUNY and CUNY",school meals / cell phones,0
-2023,Law enforcement and crime victims,police,8
-2023,Law enforcement and crime victims,law enforcement,17
-2023,Law enforcement and crime victims,State Police / troopers,7
-2023,Law enforcement and crime victims,correction officers,3
-2023,Law enforcement and crime victims,prosecutors / district attorneys,12
-2023,Law enforcement and crime victims,crime victims,0
-2023,Law enforcement and crime victims,retail theft / subway crime / fentanyl,17
-2023,Law enforcement and crime victims,bail / discovery,22
-2023,Criminal justice reform,incarcerated / formerly incarcerated,11
-2023,Criminal justice reform,reentry,6
-2023,Criminal justice reform,parole / probation,5
-2023,Criminal justice reform,prison / jail,7
-2023,Criminal justice reform,alternatives / violence interruption,2
-2023,Criminal justice reform,police accountability,0
-2023,Gun safety,gun / guns,32
-2023,Gun safety,gun violence,23
-2023,Gun safety,firearm,2
-2023,Gun safety,red flag / background checks,0
-2023,Climate and environmental justice advocates,climate,36
-2023,Climate and environmental justice advocates,environmental justice,11
-2023,Climate and environmental justice advocates,clean energy / renewables,26
-2023,Climate and environmental justice advocates,fossil fuels / emissions,74
-2023,Climate and environmental justice advocates,nuclear,0
-2023,Climate and environmental justice advocates,clean water / air / parks,17
-2023,Climate and environmental justice advocates,utility bills / ratepayers,11
-2023,Business and employers,small business,16
-2023,Business and employers,business / businesses,142
-2023,Business and employers,manufacturing / semiconductors,40
-2023,Business and employers,tech / AI / startups,15
-2023,Business and employers,developers / real estate,3
-2023,Business and employers,regulation / red tape,15
-2023,Business and employers,unemployment insurance,1
-2023,"Patients, mental health and addiction advocates",mental health,73
-2023,"Patients, mental health and addiction advocates",addiction / overdose,39
-2023,"Patients, mental health and addiction advocates",Medicaid / uninsured,42
-2023,"Patients, mental health and addiction advocates",hospitals / safety net,41
-2023,"Patients, mental health and addiction advocates",suicide / 988,0
-2023,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,4
-2023,"Patients, mental health and addiction advocates",prescription drugs / insulin,7
-2024,Organized labor,union,3
-2024,Organized labor,unionize / unionized,0
-2024,Organized labor,organized labor / labor movement,1
-2024,Organized labor,collective bargaining,0
-2024,Organized labor,prevailing wage,0
-2024,Organized labor,project labor agreement,0
-2024,Organized labor,building trades,0
-2024,Organized labor,apprenticeship,8
-2024,Organized labor,labor standards,3
-2024,Organized labor,named unions,0
-2024,Organized labor,public employees / civil servants,13
-2024,Frontline and care workers,nurses,15
-2024,Frontline and care workers,home care / direct care workers,6
-2024,Frontline and care workers,health care workers,19
-2024,Frontline and care workers,teachers / educators,25
-2024,Frontline and care workers,child care workers,7
-2024,Frontline and care workers,firefighters / EMS,10
-2024,Frontline and care workers,farmworkers,1
-2024,Frontline and care workers,gig / delivery / retail workers,3
-2024,Frontline and care workers,minimum wage / paid leave,7
-2024,Black New Yorkers,Black,18
-2024,Black New Yorkers,African American,0
-2024,Black New Yorkers,Juneteenth / reparations / slavery,1
-2024,Black New Yorkers,HBCU / historically Black,0
-2024,Black New Yorkers,Caribbean / West Indian / African,0
-2024,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,3
-2024,"Race, equity and civil rights",race / racial,8
-2024,"Race, equity and civil rights",racism / racist,2
-2024,"Race, equity and civil rights",disparity / disparities,20
-2024,"Race, equity and civil rights",equity / equitable,41
-2024,"Race, equity and civil rights",communities / people of color,11
-2024,"Race, equity and civil rights",minority / minorities,0
-2024,"Race, equity and civil rights",MWBE,0
-2024,"Race, equity and civil rights",discrimination,19
-2024,"Race, equity and civil rights",civil rights / human rights,4
-2024,"Race, equity and civil rights",hate crimes,8
-2024,"Race, equity and civil rights",underserved / marginalized,27
-2024,"Race, equity and civil rights",diversity / inclusion,30
-2024,Latino New Yorkers,Latino / Latina / Latinx,1
-2024,Latino New Yorkers,Hispanic,5
-2024,Latino New Yorkers,Puerto Rico / Puerto Rican,0
-2024,Latino New Yorkers,Dominican / Mexican / other,0
-2024,Latino New Yorkers,Spanish,2
-2024,Asian American and Pacific Islander New Yorkers,Asian / Asian American,0
-2024,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0
-2024,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0
-2024,Asian American and Pacific Islander New Yorkers,Lunar New Year,0
-2024,Indigenous nations,Indigenous,18
-2024,Indigenous nations,Native American / Native,8
-2024,Indigenous nations,tribe / tribal,0
-2024,Indigenous nations,nation / nations (as governments),4
-2024,Indigenous nations,named nations,2
-2024,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0
-2024,European heritage communities,Irish,0
-2024,European heritage communities,Italian,0
-2024,European heritage communities,Polish / Greek / Eastern European,0
-2024,European heritage communities,Ukraine / Ukrainian,0
-2024,Jewish New Yorkers,Jewish / Jews,1
-2024,Jewish New Yorkers,antisemitism,0
-2024,Jewish New Yorkers,Holocaust,0
-2024,Jewish New Yorkers,Israel,1
-2024,Jewish New Yorkers,synagogue / yeshiva / Orthodox,1
-2024,Muslim New Yorkers,Muslim / Islam,0
-2024,Muslim New Yorkers,Islamophobia,0
-2024,Muslim New Yorkers,mosque / halal / Eid,0
-2024,Catholic New Yorkers,Catholic,0
-2024,Catholic New Yorkers,diocese / parish / parochial,0
-2024,"Protestant and evangelical Christians, the Black church",Christian,0
-2024,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0
-2024,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,1
-2024,Hindu New Yorkers,Hindu,0
-2024,Hindu New Yorkers,Diwali / mandir,0
-2024,Sikh New Yorkers,Sikh,0
-2024,Sikh New Yorkers,gurdwara / Vaisakhi,0
-2024,Buddhist New Yorkers,Buddhist,0
-2024,Faith in general (no tradition named),faith / faith-based,0
-2024,Faith in general (no tradition named),religious / religion,0
-2024,Faith in general (no tradition named),houses of worship,0
-2024,Faith in general (no tradition named),clergy,0
-2024,Arab and Middle Eastern New Yorkers,Arab / Arab American,0
-2024,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0
-2024,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0
-2024,LGBTQ+ New Yorkers,LGBTQ (all spellings),19
-2024,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0
-2024,LGBTQ+ New Yorkers,transgender / trans,9
-2024,LGBTQ+ New Yorkers,gender identity / sexual orientation,4
-2024,LGBTQ+ New Yorkers,Pride / Stonewall,0
-2024,LGBTQ+ New Yorkers,HIV / AIDS,11
-2024,Women and reproductive rights,women / woman,27
-2024,Women and reproductive rights,abortion,11
-2024,Women and reproductive rights,reproductive,6
-2024,Women and reproductive rights,maternal / pregnancy,81
-2024,Women and reproductive rights,gender equity / pay equity,0
-2024,Women and reproductive rights,domestic and gender-based violence,38
-2024,Women and reproductive rights,menopause / breast cancer / women's health,1
-2024,Women and reproductive rights,girls,0
-2024,Immigrants,immigrant / immigration,8
-2024,Immigrants,migrant / asylum seeker,0
-2024,Immigrants,refugee,0
-2024,Immigrants,undocumented / deportation,0
-2024,Immigrants,ICE / federal enforcement,0
-2024,Immigrants,New Americans,2
-2024,Immigrants,Dreamers / DACA / citizenship,2
-2024,Immigrants,language access / English learners,10
-2024,Older New Yorkers,seniors / senior citizens,4
-2024,Older New Yorkers,older adults / older New Yorkers,9
-2024,Older New Yorkers,aging,9
-2024,Older New Yorkers,retirees / pensions / Social Security,3
-2024,Older New Yorkers,Medicare / long-term care / nursing homes,10
-2024,Older New Yorkers,dementia / Alzheimer's,2
-2024,People with disabilities,disability / disabilities / disabled,30
-2024,People with disabilities,developmental disabilities / OPWDD,6
-2024,People with disabilities,accessible / accessibility,7
-2024,People with disabilities,deaf / blind,0
-2024,People with disabilities,special education,1
-2024,People with disabilities,independent living / Olmstead,7
-2024,People with disabilities,Chief Disability Officer / model employer,4
-2024,Veterans and military families,veteran / veterans,31
-2024,Veterans and military families,military / service members,4
-2024,Veterans and military families,National Guard,0
-2024,Veterans and military families,Gold Star / Dwyer,0
-2024,"Tenants, public housing and homeless New Yorkers",tenant / renter,7
-2024,"Tenants, public housing and homeless New Yorkers",rent / rents,11
-2024,"Tenants, public housing and homeless New Yorkers",eviction,1
-2024,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,15
-2024,"Tenants, public housing and homeless New Yorkers",affordable housing,19
-2024,"Tenants, public housing and homeless New Yorkers",homeless / shelter,7
-2024,Homeowners and suburbs,homeowner / homeownership,11
-2024,Homeowners and suburbs,property taxes / STAR,1
-2024,Homeowners and suburbs,suburb / suburban,1
-2024,Homeowners and suburbs,local control / zoning,34
-2024,Homeowners and suburbs,Long Island,7
-2024,Homeowners and suburbs,Westchester / Hudson Valley,7
-2024,Upstate regions,Upstate,15
-2024,Upstate regions,Buffalo / Western New York,8
-2024,Upstate regions,Rochester / Finger Lakes,7
-2024,Upstate regions,Syracuse / Central New York,12
-2024,Upstate regions,Albany / Capital Region,10
-2024,Upstate regions,North Country / Adirondacks,2
-2024,Upstate regions,Southern Tier / Mohawk Valley,2
-2024,New York City and its boroughs,New York City,51
-2024,New York City and its boroughs,the Bronx,6
-2024,New York City and its boroughs,Brooklyn,2
-2024,New York City and its boroughs,Queens,4
-2024,New York City and its boroughs,Manhattan,3
-2024,New York City and its boroughs,Staten Island,1
-2024,New York City and its boroughs,downstate,4
-2024,New York City and its boroughs,subway / MTA riders,28
-2024,Farmers and rural New York,farm / farmer,20
-2024,Farmers and rural New York,agriculture,32
-2024,Farmers and rural New York,rural,8
-2024,Farmers and rural New York,dairy,15
-2024,Farmers and rural New York,hunters / anglers / sportsmen,0
-2024,Farmers and rural New York,broadband,1
-2024,Working families and low-income New Yorkers,working families / working people,5
-2024,Working families and low-income New Yorkers,middle class,5
-2024,Working families and low-income New Yorkers,low-income,21
-2024,Working families and low-income New Yorkers,poverty,14
-2024,Working families and low-income New Yorkers,affordability / cost of living,56
-2024,Working families and low-income New Yorkers,SNAP / public assistance / hunger,25
-2024,Working families and low-income New Yorkers,tax credits for families,3
-2024,"Parents, children and youth",parents,7
-2024,"Parents, children and youth",families,62
-2024,"Parents, children and youth",children / kids,97
-2024,"Parents, children and youth",child care,23
-2024,"Parents, children and youth",youth / young people,81
-2024,"Parents, children and youth",foster care,5
-2024,"Parents, children and youth",babies / infants,30
-2024,"Students, SUNY and CUNY",students,86
-2024,"Students, SUNY and CUNY",SUNY,44
-2024,"Students, SUNY and CUNY",CUNY,31
-2024,"Students, SUNY and CUNY",community college,6
-2024,"Students, SUNY and CUNY",tuition / TAP / financial aid,25
-2024,"Students, SUNY and CUNY",public schools / school aid,14
-2024,"Students, SUNY and CUNY",school meals / cell phones,1
-2024,Law enforcement and crime victims,police,16
-2024,Law enforcement and crime victims,law enforcement,35
-2024,Law enforcement and crime victims,State Police / troopers,10
-2024,Law enforcement and crime victims,correction officers,7
-2024,Law enforcement and crime victims,prosecutors / district attorneys,10
-2024,Law enforcement and crime victims,crime victims,14
-2024,Law enforcement and crime victims,retail theft / subway crime / fentanyl,22
-2024,Law enforcement and crime victims,bail / discovery,8
-2024,Criminal justice reform,incarcerated / formerly incarcerated,9
-2024,Criminal justice reform,reentry,4
-2024,Criminal justice reform,parole / probation,4
-2024,Criminal justice reform,prison / jail,7
-2024,Criminal justice reform,alternatives / violence interruption,4
-2024,Criminal justice reform,police accountability,0
-2024,Gun safety,gun / guns,26
-2024,Gun safety,gun violence,20
-2024,Gun safety,firearm,8
-2024,Gun safety,red flag / background checks,6
-2024,Climate and environmental justice advocates,climate,65
-2024,Climate and environmental justice advocates,environmental justice,17
-2024,Climate and environmental justice advocates,clean energy / renewables,40
-2024,Climate and environmental justice advocates,fossil fuels / emissions,38
-2024,Climate and environmental justice advocates,nuclear,0
-2024,Climate and environmental justice advocates,clean water / air / parks,37
-2024,Climate and environmental justice advocates,utility bills / ratepayers,11
-2024,Business and employers,small business,20
-2024,Business and employers,business / businesses,97
-2024,Business and employers,manufacturing / semiconductors,24
-2024,Business and employers,tech / AI / startups,56
-2024,Business and employers,developers / real estate,23
-2024,Business and employers,regulation / red tape,16
-2024,Business and employers,unemployment insurance,0
-2024,"Patients, mental health and addiction advocates",mental health,166
-2024,"Patients, mental health and addiction advocates",addiction / overdose,43
-2024,"Patients, mental health and addiction advocates",Medicaid / uninsured,79
-2024,"Patients, mental health and addiction advocates",hospitals / safety net,53
-2024,"Patients, mental health and addiction advocates",suicide / 988,25
-2024,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,0
-2024,"Patients, mental health and addiction advocates",prescription drugs / insulin,14
-2025,Organized labor,union,2
-2025,Organized labor,unionize / unionized,0
-2025,Organized labor,organized labor / labor movement,0
-2025,Organized labor,collective bargaining,0
-2025,Organized labor,prevailing wage,0
-2025,Organized labor,project labor agreement,0
-2025,Organized labor,building trades,1
-2025,Organized labor,apprenticeship,13
-2025,Organized labor,labor standards,4
-2025,Organized labor,named unions,0
-2025,Organized labor,public employees / civil servants,4
-2025,Frontline and care workers,nurses,4
-2025,Frontline and care workers,home care / direct care workers,5
-2025,Frontline and care workers,health care workers,5
-2025,Frontline and care workers,teachers / educators,9
-2025,Frontline and care workers,child care workers,8
-2025,Frontline and care workers,firefighters / EMS,24
-2025,Frontline and care workers,farmworkers,4
-2025,Frontline and care workers,gig / delivery / retail workers,1
-2025,Frontline and care workers,minimum wage / paid leave,6
-2025,Black New Yorkers,Black,3
-2025,Black New Yorkers,African American,5
-2025,Black New Yorkers,Juneteenth / reparations / slavery,1
-2025,Black New Yorkers,HBCU / historically Black,0
-2025,Black New Yorkers,Caribbean / West Indian / African,0
-2025,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,5
-2025,"Race, equity and civil rights",race / racial,4
-2025,"Race, equity and civil rights",racism / racist,0
-2025,"Race, equity and civil rights",disparity / disparities,17
-2025,"Race, equity and civil rights",equity / equitable,23
-2025,"Race, equity and civil rights",communities / people of color,1
-2025,"Race, equity and civil rights",minority / minorities,1
-2025,"Race, equity and civil rights",MWBE,9
-2025,"Race, equity and civil rights",discrimination,9
-2025,"Race, equity and civil rights",civil rights / human rights,2
-2025,"Race, equity and civil rights",hate crimes,0
-2025,"Race, equity and civil rights",underserved / marginalized,19
-2025,"Race, equity and civil rights",diversity / inclusion,13
-2025,Latino New Yorkers,Latino / Latina / Latinx,3
-2025,Latino New Yorkers,Hispanic,0
-2025,Latino New Yorkers,Puerto Rico / Puerto Rican,0
-2025,Latino New Yorkers,Dominican / Mexican / other,0
-2025,Latino New Yorkers,Spanish,0
-2025,Asian American and Pacific Islander New Yorkers,Asian / Asian American,0
-2025,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0
-2025,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0
-2025,Asian American and Pacific Islander New Yorkers,Lunar New Year,0
-2025,Indigenous nations,Indigenous,17
-2025,Indigenous nations,Native American / Native,2
-2025,Indigenous nations,tribe / tribal,0
-2025,Indigenous nations,nation / nations (as governments),9
-2025,Indigenous nations,named nations,2
-2025,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,1
-2025,European heritage communities,Irish,0
-2025,European heritage communities,Italian,0
-2025,European heritage communities,Polish / Greek / Eastern European,0
-2025,European heritage communities,Ukraine / Ukrainian,0
-2025,Jewish New Yorkers,Jewish / Jews,0
-2025,Jewish New Yorkers,antisemitism,0
-2025,Jewish New Yorkers,Holocaust,0
-2025,Jewish New Yorkers,Israel,0
-2025,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0
-2025,Muslim New Yorkers,Muslim / Islam,0
-2025,Muslim New Yorkers,Islamophobia,0
-2025,Muslim New Yorkers,mosque / halal / Eid,0
-2025,Catholic New Yorkers,Catholic,0
-2025,Catholic New Yorkers,diocese / parish / parochial,0
-2025,"Protestant and evangelical Christians, the Black church",Christian,0
-2025,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0
-2025,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,0
-2025,Hindu New Yorkers,Hindu,0
-2025,Hindu New Yorkers,Diwali / mandir,0
-2025,Sikh New Yorkers,Sikh,0
-2025,Sikh New Yorkers,gurdwara / Vaisakhi,0
-2025,Buddhist New Yorkers,Buddhist,0
-2025,Faith in general (no tradition named),faith / faith-based,0
-2025,Faith in general (no tradition named),religious / religion,0
-2025,Faith in general (no tradition named),houses of worship,0
-2025,Faith in general (no tradition named),clergy,0
-2025,Arab and Middle Eastern New Yorkers,Arab / Arab American,0
-2025,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0
-2025,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0
-2025,LGBTQ+ New Yorkers,LGBTQ (all spellings),0
-2025,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0
-2025,LGBTQ+ New Yorkers,transgender / trans,0
-2025,LGBTQ+ New Yorkers,gender identity / sexual orientation,0
-2025,LGBTQ+ New Yorkers,Pride / Stonewall,0
-2025,LGBTQ+ New Yorkers,HIV / AIDS,1
-2025,Women and reproductive rights,women / woman,11
-2025,Women and reproductive rights,abortion,21
-2025,Women and reproductive rights,reproductive,17
-2025,Women and reproductive rights,maternal / pregnancy,22
-2025,Women and reproductive rights,gender equity / pay equity,0
-2025,Women and reproductive rights,domestic and gender-based violence,77
-2025,Women and reproductive rights,menopause / breast cancer / women's health,0
-2025,Women and reproductive rights,girls,1
-2025,Immigrants,immigrant / immigration,0
-2025,Immigrants,migrant / asylum seeker,0
-2025,Immigrants,refugee,0
-2025,Immigrants,undocumented / deportation,0
-2025,Immigrants,ICE / federal enforcement,0
-2025,Immigrants,New Americans,0
-2025,Immigrants,Dreamers / DACA / citizenship,0
-2025,Immigrants,language access / English learners,6
-2025,Older New Yorkers,seniors / senior citizens,2
-2025,Older New Yorkers,older adults / older New Yorkers,6
-2025,Older New Yorkers,aging,4
-2025,Older New Yorkers,retirees / pensions / Social Security,1
-2025,Older New Yorkers,Medicare / long-term care / nursing homes,6
-2025,Older New Yorkers,dementia / Alzheimer's,0
-2025,People with disabilities,disability / disabilities / disabled,26
-2025,People with disabilities,developmental disabilities / OPWDD,7
-2025,People with disabilities,accessible / accessibility,13
-2025,People with disabilities,deaf / blind,6
-2025,People with disabilities,special education,2
-2025,People with disabilities,independent living / Olmstead,1
-2025,People with disabilities,Chief Disability Officer / model employer,0
-2025,Veterans and military families,veteran / veterans,14
-2025,Veterans and military families,military / service members,7
-2025,Veterans and military families,National Guard,1
-2025,Veterans and military families,Gold Star / Dwyer,4
-2025,"Tenants, public housing and homeless New Yorkers",tenant / renter,13
-2025,"Tenants, public housing and homeless New Yorkers",rent / rents,14
-2025,"Tenants, public housing and homeless New Yorkers",eviction,1
-2025,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,8
-2025,"Tenants, public housing and homeless New Yorkers",affordable housing,27
-2025,"Tenants, public housing and homeless New Yorkers",homeless / shelter,22
-2025,Homeowners and suburbs,homeowner / homeownership,27
-2025,Homeowners and suburbs,property taxes / STAR,10
-2025,Homeowners and suburbs,suburb / suburban,0
-2025,Homeowners and suburbs,local control / zoning,23
-2025,Homeowners and suburbs,Long Island,1
-2025,Homeowners and suburbs,Westchester / Hudson Valley,3
-2025,Upstate regions,Upstate,3
-2025,Upstate regions,Buffalo / Western New York,10
-2025,Upstate regions,Rochester / Finger Lakes,1
-2025,Upstate regions,Syracuse / Central New York,7
-2025,Upstate regions,Albany / Capital Region,18
-2025,Upstate regions,North Country / Adirondacks,2
-2025,Upstate regions,Southern Tier / Mohawk Valley,1
-2025,New York City and its boroughs,New York City,32
-2025,New York City and its boroughs,the Bronx,6
-2025,New York City and its boroughs,Brooklyn,1
-2025,New York City and its boroughs,Queens,1
-2025,New York City and its boroughs,Manhattan,1
-2025,New York City and its boroughs,Staten Island,1
-2025,New York City and its boroughs,downstate,0
-2025,New York City and its boroughs,subway / MTA riders,28
-2025,Farmers and rural New York,farm / farmer,21
-2025,Farmers and rural New York,agriculture,17
-2025,Farmers and rural New York,rural,2
-2025,Farmers and rural New York,dairy,5
-2025,Farmers and rural New York,hunters / anglers / sportsmen,0
-2025,Farmers and rural New York,broadband,6
-2025,Working families and low-income New Yorkers,working families / working people,7
-2025,Working families and low-income New Yorkers,middle class,8
-2025,Working families and low-income New Yorkers,low-income,19
-2025,Working families and low-income New Yorkers,poverty,13
-2025,Working families and low-income New Yorkers,affordability / cost of living,59
-2025,Working families and low-income New Yorkers,SNAP / public assistance / hunger,23
-2025,Working families and low-income New Yorkers,tax credits for families,12
-2025,"Parents, children and youth",parents,25
-2025,"Parents, children and youth",families,117
-2025,"Parents, children and youth",children / kids,118
-2025,"Parents, children and youth",child care,44
-2025,"Parents, children and youth",youth / young people,53
-2025,"Parents, children and youth",foster care,9
-2025,"Parents, children and youth",babies / infants,24
-2025,"Students, SUNY and CUNY",students,45
-2025,"Students, SUNY and CUNY",SUNY,27
-2025,"Students, SUNY and CUNY",CUNY,19
-2025,"Students, SUNY and CUNY",community college,6
-2025,"Students, SUNY and CUNY",tuition / TAP / financial aid,16
-2025,"Students, SUNY and CUNY",public schools / school aid,4
-2025,"Students, SUNY and CUNY",school meals / cell phones,10
-2025,Law enforcement and crime victims,police,11
-2025,Law enforcement and crime victims,law enforcement,32
-2025,Law enforcement and crime victims,State Police / troopers,6
-2025,Law enforcement and crime victims,correction officers,1
-2025,Law enforcement and crime victims,prosecutors / district attorneys,8
-2025,Law enforcement and crime victims,crime victims,18
-2025,Law enforcement and crime victims,retail theft / subway crime / fentanyl,4
-2025,Law enforcement and crime victims,bail / discovery,11
-2025,Criminal justice reform,incarcerated / formerly incarcerated,7
-2025,Criminal justice reform,reentry,2
-2025,Criminal justice reform,parole / probation,1
-2025,Criminal justice reform,prison / jail,2
-2025,Criminal justice reform,alternatives / violence interruption,1
-2025,Criminal justice reform,police accountability,0
-2025,Gun safety,gun / guns,3
-2025,Gun safety,gun violence,5
-2025,Gun safety,firearm,4
-2025,Gun safety,red flag / background checks,1
-2025,Climate and environmental justice advocates,climate,17
-2025,Climate and environmental justice advocates,environmental justice,4
-2025,Climate and environmental justice advocates,clean energy / renewables,34
-2025,Climate and environmental justice advocates,fossil fuels / emissions,20
-2025,Climate and environmental justice advocates,nuclear,5
-2025,Climate and environmental justice advocates,clean water / air / parks,12
-2025,Climate and environmental justice advocates,utility bills / ratepayers,6
-2025,Business and employers,small business,23
-2025,Business and employers,business / businesses,134
-2025,Business and employers,manufacturing / semiconductors,35
-2025,Business and employers,tech / AI / startups,62
-2025,Business and employers,developers / real estate,12
-2025,Business and employers,regulation / red tape,23
-2025,Business and employers,unemployment insurance,8
-2025,"Patients, mental health and addiction advocates",mental health,62
-2025,"Patients, mental health and addiction advocates",addiction / overdose,19
-2025,"Patients, mental health and addiction advocates",Medicaid / uninsured,51
-2025,"Patients, mental health and addiction advocates",hospitals / safety net,28
-2025,"Patients, mental health and addiction advocates",suicide / 988,7
-2025,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,11
-2025,"Patients, mental health and addiction advocates",prescription drugs / insulin,12
-2026,Organized labor,union,1
-2026,Organized labor,unionize / unionized,0
-2026,Organized labor,organized labor / labor movement,1
-2026,Organized labor,collective bargaining,0
-2026,Organized labor,prevailing wage,0
-2026,Organized labor,project labor agreement,0
-2026,Organized labor,building trades,1
-2026,Organized labor,apprenticeship,0
-2026,Organized labor,labor standards,7
-2026,Organized labor,named unions,0
-2026,Organized labor,public employees / civil servants,1
-2026,Frontline and care workers,nurses,9
-2026,Frontline and care workers,home care / direct care workers,0
-2026,Frontline and care workers,health care workers,7
-2026,Frontline and care workers,teachers / educators,47
-2026,Frontline and care workers,child care workers,8
-2026,Frontline and care workers,firefighters / EMS,12
-2026,Frontline and care workers,farmworkers,0
-2026,Frontline and care workers,gig / delivery / retail workers,1
-2026,Frontline and care workers,minimum wage / paid leave,6
-2026,Black New Yorkers,Black,5
-2026,Black New Yorkers,African American,0
-2026,Black New Yorkers,Juneteenth / reparations / slavery,1
-2026,Black New Yorkers,HBCU / historically Black,0
-2026,Black New Yorkers,Caribbean / West Indian / African,0
-2026,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,2
-2026,"Race, equity and civil rights",race / racial,0
-2026,"Race, equity and civil rights",racism / racist,0
-2026,"Race, equity and civil rights",disparity / disparities,8
-2026,"Race, equity and civil rights",equity / equitable,17
-2026,"Race, equity and civil rights",communities / people of color,2
-2026,"Race, equity and civil rights",minority / minorities,1
-2026,"Race, equity and civil rights",MWBE,0
-2026,"Race, equity and civil rights",discrimination,2
-2026,"Race, equity and civil rights",civil rights / human rights,2
-2026,"Race, equity and civil rights",hate crimes,3
-2026,"Race, equity and civil rights",underserved / marginalized,9
-2026,"Race, equity and civil rights",diversity / inclusion,16
-2026,Latino New Yorkers,Latino / Latina / Latinx,4
-2026,Latino New Yorkers,Hispanic,0
-2026,Latino New Yorkers,Puerto Rico / Puerto Rican,0
-2026,Latino New Yorkers,Dominican / Mexican / other,0
-2026,Latino New Yorkers,Spanish,0
-2026,Asian American and Pacific Islander New Yorkers,Asian / Asian American,0
-2026,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0
-2026,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0
-2026,Asian American and Pacific Islander New Yorkers,Lunar New Year,0
-2026,Indigenous nations,Indigenous,13
-2026,Indigenous nations,Native American / Native,0
-2026,Indigenous nations,tribe / tribal,5
-2026,Indigenous nations,nation / nations (as governments),2
-2026,Indigenous nations,named nations,0
-2026,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0
-2026,European heritage communities,Irish,0
-2026,European heritage communities,Italian,0
-2026,European heritage communities,Polish / Greek / Eastern European,0
-2026,European heritage communities,Ukraine / Ukrainian,0
-2026,Jewish New Yorkers,Jewish / Jews,0
-2026,Jewish New Yorkers,antisemitism,0
-2026,Jewish New Yorkers,Holocaust,0
-2026,Jewish New Yorkers,Israel,0
-2026,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0
-2026,Muslim New Yorkers,Muslim / Islam,0
-2026,Muslim New Yorkers,Islamophobia,0
-2026,Muslim New Yorkers,mosque / halal / Eid,0
-2026,Catholic New Yorkers,Catholic,0
-2026,Catholic New Yorkers,diocese / parish / parochial,0
-2026,"Protestant and evangelical Christians, the Black church",Christian,0
-2026,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0
-2026,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,1
-2026,Hindu New Yorkers,Hindu,0
-2026,Hindu New Yorkers,Diwali / mandir,0
-2026,Sikh New Yorkers,Sikh,0
-2026,Sikh New Yorkers,gurdwara / Vaisakhi,0
-2026,Buddhist New Yorkers,Buddhist,0
-2026,Faith in general (no tradition named),faith / faith-based,5
-2026,Faith in general (no tradition named),religious / religion,1
-2026,Faith in general (no tradition named),houses of worship,2
-2026,Faith in general (no tradition named),clergy,0
-2026,Arab and Middle Eastern New Yorkers,Arab / Arab American,0
-2026,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0
-2026,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0
-2026,LGBTQ+ New Yorkers,LGBTQ (all spellings),9
-2026,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0
-2026,LGBTQ+ New Yorkers,transgender / trans,0
-2026,LGBTQ+ New Yorkers,gender identity / sexual orientation,0
-2026,LGBTQ+ New Yorkers,Pride / Stonewall,1
-2026,LGBTQ+ New Yorkers,HIV / AIDS,0
-2026,Women and reproductive rights,women / woman,4
-2026,Women and reproductive rights,abortion,0
-2026,Women and reproductive rights,reproductive,0
-2026,Women and reproductive rights,maternal / pregnancy,12
-2026,Women and reproductive rights,gender equity / pay equity,0
-2026,Women and reproductive rights,domestic and gender-based violence,20
-2026,Women and reproductive rights,menopause / breast cancer / women's health,0
-2026,Women and reproductive rights,girls,2
-2026,Immigrants,immigrant / immigration,3
-2026,Immigrants,migrant / asylum seeker,0
-2026,Immigrants,refugee,0
-2026,Immigrants,undocumented / deportation,3
-2026,Immigrants,ICE / federal enforcement,0
-2026,Immigrants,New Americans,0
-2026,Immigrants,Dreamers / DACA / citizenship,0
-2026,Immigrants,language access / English learners,6
-2026,Older New Yorkers,seniors / senior citizens,11
-2026,Older New Yorkers,older adults / older New Yorkers,24
-2026,Older New Yorkers,aging,11
-2026,Older New Yorkers,retirees / pensions / Social Security,1
-2026,Older New Yorkers,Medicare / long-term care / nursing homes,3
-2026,Older New Yorkers,dementia / Alzheimer's,0
-2026,People with disabilities,disability / disabilities / disabled,42
-2026,People with disabilities,developmental disabilities / OPWDD,0
-2026,People with disabilities,accessible / accessibility,5
-2026,People with disabilities,deaf / blind,11
-2026,People with disabilities,special education,8
-2026,People with disabilities,independent living / Olmstead,2
-2026,People with disabilities,Chief Disability Officer / model employer,3
-2026,Veterans and military families,veteran / veterans,17
-2026,Veterans and military families,military / service members,1
-2026,Veterans and military families,National Guard,0
-2026,Veterans and military families,Gold Star / Dwyer,2
-2026,"Tenants, public housing and homeless New Yorkers",tenant / renter,15
-2026,"Tenants, public housing and homeless New Yorkers",rent / rents,25
-2026,"Tenants, public housing and homeless New Yorkers",eviction,8
-2026,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,10
-2026,"Tenants, public housing and homeless New Yorkers",affordable housing,22
-2026,"Tenants, public housing and homeless New Yorkers",homeless / shelter,7
-2026,Homeowners and suburbs,homeowner / homeownership,12
-2026,Homeowners and suburbs,property taxes / STAR,2
-2026,Homeowners and suburbs,suburb / suburban,0
-2026,Homeowners and suburbs,local control / zoning,22
-2026,Homeowners and suburbs,Long Island,8
-2026,Homeowners and suburbs,Westchester / Hudson Valley,3
-2026,Upstate regions,Upstate,5
-2026,Upstate regions,Buffalo / Western New York,10
-2026,Upstate regions,Rochester / Finger Lakes,4
-2026,Upstate regions,Syracuse / Central New York,3
-2026,Upstate regions,Albany / Capital Region,4
-2026,Upstate regions,North Country / Adirondacks,6
-2026,Upstate regions,Southern Tier / Mohawk Valley,3
-2026,New York City and its boroughs,New York City,40
-2026,New York City and its boroughs,the Bronx,2
-2026,New York City and its boroughs,Brooklyn,2
-2026,New York City and its boroughs,Queens,1
-2026,New York City and its boroughs,Manhattan,2
-2026,New York City and its boroughs,Staten Island,0
-2026,New York City and its boroughs,downstate,3
-2026,New York City and its boroughs,subway / MTA riders,27
-2026,Farmers and rural New York,farm / farmer,40
-2026,Farmers and rural New York,agriculture,14
-2026,Farmers and rural New York,rural,9
-2026,Farmers and rural New York,dairy,14
-2026,Farmers and rural New York,hunters / anglers / sportsmen,0
-2026,Farmers and rural New York,broadband,0
-2026,Working families and low-income New Yorkers,working families / working people,10
-2026,Working families and low-income New Yorkers,middle class,1
-2026,Working families and low-income New Yorkers,low-income,7
-2026,Working families and low-income New Yorkers,poverty,1
-2026,Working families and low-income New Yorkers,affordability / cost of living,102
-2026,Working families and low-income New Yorkers,SNAP / public assistance / hunger,27
-2026,Working families and low-income New Yorkers,tax credits for families,4
-2026,"Parents, children and youth",parents,14
-2026,"Parents, children and youth",families,120
-2026,"Parents, children and youth",children / kids,95
-2026,"Parents, children and youth",child care,91
-2026,"Parents, children and youth",youth / young people,80
-2026,"Parents, children and youth",foster care,12
-2026,"Parents, children and youth",babies / infants,7
-2026,"Students, SUNY and CUNY",students,113
-2026,"Students, SUNY and CUNY",SUNY,39
-2026,"Students, SUNY and CUNY",CUNY,24
-2026,"Students, SUNY and CUNY",community college,6
-2026,"Students, SUNY and CUNY",tuition / TAP / financial aid,27
-2026,"Students, SUNY and CUNY",public schools / school aid,18
-2026,"Students, SUNY and CUNY",school meals / cell phones,10
-2026,Law enforcement and crime victims,police,16
-2026,Law enforcement and crime victims,law enforcement,28
-2026,Law enforcement and crime victims,State Police / troopers,8
-2026,Law enforcement and crime victims,correction officers,0
-2026,Law enforcement and crime victims,prosecutors / district attorneys,12
-2026,Law enforcement and crime victims,crime victims,20
-2026,Law enforcement and crime victims,retail theft / subway crime / fentanyl,9
-2026,Law enforcement and crime victims,bail / discovery,6
-2026,Criminal justice reform,incarcerated / formerly incarcerated,0
-2026,Criminal justice reform,reentry,0
-2026,Criminal justice reform,parole / probation,0
-2026,Criminal justice reform,prison / jail,3
-2026,Criminal justice reform,alternatives / violence interruption,0
-2026,Criminal justice reform,police accountability,0
-2026,Gun safety,gun / guns,17
-2026,Gun safety,gun violence,7
-2026,Gun safety,firearm,26
-2026,Gun safety,red flag / background checks,3
-2026,Climate and environmental justice advocates,climate,13
-2026,Climate and environmental justice advocates,environmental justice,8
-2026,Climate and environmental justice advocates,clean energy / renewables,43
-2026,Climate and environmental justice advocates,fossil fuels / emissions,17
-2026,Climate and environmental justice advocates,nuclear,19
-2026,Climate and environmental justice advocates,clean water / air / parks,26
-2026,Climate and environmental justice advocates,utility bills / ratepayers,37
-2026,Business and employers,small business,10
-2026,Business and employers,business / businesses,102
-2026,Business and employers,manufacturing / semiconductors,61
-2026,Business and employers,tech / AI / startups,112
-2026,Business and employers,developers / real estate,9
-2026,Business and employers,regulation / red tape,60
-2026,Business and employers,unemployment insurance,12
-2026,"Patients, mental health and addiction advocates",mental health,65
-2026,"Patients, mental health and addiction advocates",addiction / overdose,46
-2026,"Patients, mental health and addiction advocates",Medicaid / uninsured,20
-2026,"Patients, mental health and addiction advocates",hospitals / safety net,11
-2026,"Patients, mental health and addiction advocates",suicide / 988,10
-2026,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,0
-2026,"Patients, mental health and addiction advocates",prescription drugs / insulin,7
+year,group,term,mentions,proposals
+2022,Organized labor,union,2,2
+2022,Organized labor,unionize / unionized,0,0
+2022,Organized labor,organized labor / labor movement,0,0
+2022,Organized labor,collective bargaining,0,0
+2022,Organized labor,prevailing wage,1,1
+2022,Organized labor,project labor agreement,1,1
+2022,Organized labor,building trades,0,0
+2022,Organized labor,apprenticeship,20,4
+2022,Organized labor,labor standards,6,1
+2022,Organized labor,named unions,0,0
+2022,Organized labor,public employees / civil servants,3,1
+2022,Frontline and care workers,nurses,10,4
+2022,Frontline and care workers,home care / direct care workers,16,4
+2022,Frontline and care workers,health care workers,32,7
+2022,Frontline and care workers,teachers / educators,57,6
+2022,Frontline and care workers,child care workers,2,1
+2022,Frontline and care workers,firefighters / EMS,7,2
+2022,Frontline and care workers,farmworkers,6,2
+2022,Frontline and care workers,gig / delivery / retail workers,1,0
+2022,Frontline and care workers,minimum wage / paid leave,1,0
+2022,Black New Yorkers,Black,10,5
+2022,Black New Yorkers,African American,0,0
+2022,Black New Yorkers,Juneteenth / reparations / slavery,0,0
+2022,Black New Yorkers,HBCU / historically Black,0,0
+2022,Black New Yorkers,Caribbean / West Indian / African,0,0
+2022,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,4,2
+2022,"Race, equity and civil rights",race / racial,11,5
+2022,"Race, equity and civil rights",racism / racist,0,0
+2022,"Race, equity and civil rights",disparity / disparities,26,13
+2022,"Race, equity and civil rights",equity / equitable,80,23
+2022,"Race, equity and civil rights",communities / people of color,15,10
+2022,"Race, equity and civil rights",minority / minorities,9,6
+2022,"Race, equity and civil rights",MWBE,26,5
+2022,"Race, equity and civil rights",discrimination,22,8
+2022,"Race, equity and civil rights",civil rights / human rights,17,5
+2022,"Race, equity and civil rights",hate crimes,15,3
+2022,"Race, equity and civil rights",underserved / marginalized,70,30
+2022,"Race, equity and civil rights",diversity / inclusion,41,15
+2022,Latino New Yorkers,Latino / Latina / Latinx,0,0
+2022,Latino New Yorkers,Hispanic,10,4
+2022,Latino New Yorkers,Puerto Rico / Puerto Rican,1,1
+2022,Latino New Yorkers,Dominican / Mexican / other,0,0
+2022,Latino New Yorkers,Spanish,0,0
+2022,Asian American and Pacific Islander New Yorkers,Asian / Asian American,4,3
+2022,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0,0
+2022,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0,0
+2022,Asian American and Pacific Islander New Yorkers,Lunar New Year,0,0
+2022,Indigenous nations,Indigenous,3,2
+2022,Indigenous nations,Native American / Native,0,0
+2022,Indigenous nations,tribe / tribal,0,0
+2022,Indigenous nations,nation / nations (as governments),0,0
+2022,Indigenous nations,named nations,0,0
+2022,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0,0
+2022,European heritage communities,Irish,0,0
+2022,European heritage communities,Italian,0,0
+2022,European heritage communities,Polish / Greek / Eastern European,0,0
+2022,European heritage communities,Ukraine / Ukrainian,0,0
+2022,Jewish New Yorkers,Jewish / Jews,0,0
+2022,Jewish New Yorkers,antisemitism,0,0
+2022,Jewish New Yorkers,Holocaust,0,0
+2022,Jewish New Yorkers,Israel,0,0
+2022,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0,0
+2022,Muslim New Yorkers,Muslim / Islam,0,0
+2022,Muslim New Yorkers,Islamophobia,0,0
+2022,Muslim New Yorkers,mosque / halal / Eid,0,0
+2022,Catholic New Yorkers,Catholic,0,0
+2022,Catholic New Yorkers,diocese / parish / parochial,0,0
+2022,"Protestant and evangelical Christians, the Black church",Christian,0,0
+2022,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0,0
+2022,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,1,1
+2022,Hindu New Yorkers,Hindu,0,0
+2022,Hindu New Yorkers,Diwali / mandir,0,0
+2022,Sikh New Yorkers,Sikh,0,0
+2022,Sikh New Yorkers,gurdwara / Vaisakhi,0,0
+2022,Buddhist New Yorkers,Buddhist,0,0
+2022,Faith in general (no tradition named),faith / faith-based,0,0
+2022,Faith in general (no tradition named),religious / religion,0,0
+2022,Faith in general (no tradition named),houses of worship,1,1
+2022,Faith in general (no tradition named),clergy,0,0
+2022,Arab and Middle Eastern New Yorkers,Arab / Arab American,0,0
+2022,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0,0
+2022,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0,0
+2022,LGBTQ+ New Yorkers,LGBTQ (all spellings),7,2
+2022,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,3,1
+2022,LGBTQ+ New Yorkers,transgender / trans,14,4
+2022,LGBTQ+ New Yorkers,gender identity / sexual orientation,6,2
+2022,LGBTQ+ New Yorkers,Pride / Stonewall,0,0
+2022,LGBTQ+ New Yorkers,HIV / AIDS,5,3
+2022,Women and reproductive rights,women / woman,13,7
+2022,Women and reproductive rights,abortion,3,1
+2022,Women and reproductive rights,reproductive,7,1
+2022,Women and reproductive rights,maternal / pregnancy,32,3
+2022,Women and reproductive rights,gender equity / pay equity,7,2
+2022,Women and reproductive rights,domestic and gender-based violence,19,7
+2022,Women and reproductive rights,menopause / breast cancer / women's health,0,0
+2022,Women and reproductive rights,girls,2,1
+2022,Immigrants,immigrant / immigration,26,5
+2022,Immigrants,migrant / asylum seeker,3,1
+2022,Immigrants,refugee,0,0
+2022,Immigrants,undocumented / deportation,2,1
+2022,Immigrants,ICE / federal enforcement,0,0
+2022,Immigrants,New Americans,3,3
+2022,Immigrants,Dreamers / DACA / citizenship,4,2
+2022,Immigrants,language access / English learners,14,4
+2022,Older New Yorkers,seniors / senior citizens,15,8
+2022,Older New Yorkers,older adults / older New Yorkers,16,7
+2022,Older New Yorkers,aging,17,6
+2022,Older New Yorkers,retirees / pensions / Social Security,12,5
+2022,Older New Yorkers,Medicare / long-term care / nursing homes,22,8
+2022,Older New Yorkers,dementia / Alzheimer's,5,2
+2022,People with disabilities,disability / disabilities / disabled,29,9
+2022,People with disabilities,developmental disabilities / OPWDD,8,4
+2022,People with disabilities,accessible / accessibility,9,7
+2022,People with disabilities,deaf / blind,1,1
+2022,People with disabilities,special education,0,0
+2022,People with disabilities,independent living / Olmstead,2,1
+2022,People with disabilities,Chief Disability Officer / model employer,4,1
+2022,Veterans and military families,veteran / veterans,58,12
+2022,Veterans and military families,military / service members,10,5
+2022,Veterans and military families,National Guard,1,1
+2022,Veterans and military families,Gold Star / Dwyer,4,1
+2022,"Tenants, public housing and homeless New Yorkers",tenant / renter,9,2
+2022,"Tenants, public housing and homeless New Yorkers",rent / rents,20,7
+2022,"Tenants, public housing and homeless New Yorkers",eviction,17,3
+2022,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,3,3
+2022,"Tenants, public housing and homeless New Yorkers",affordable housing,26,12
+2022,"Tenants, public housing and homeless New Yorkers",homeless / shelter,61,10
+2022,Homeowners and suburbs,homeowner / homeownership,16,9
+2022,Homeowners and suburbs,property taxes / STAR,3,3
+2022,Homeowners and suburbs,suburb / suburban,0,0
+2022,Homeowners and suburbs,local control / zoning,30,12
+2022,Homeowners and suburbs,Long Island,10,6
+2022,Homeowners and suburbs,Westchester / Hudson Valley,11,7
+2022,Upstate regions,Upstate,7,4
+2022,Upstate regions,Buffalo / Western New York,25,9
+2022,Upstate regions,Rochester / Finger Lakes,20,5
+2022,Upstate regions,Syracuse / Central New York,7,3
+2022,Upstate regions,Albany / Capital Region,20,8
+2022,Upstate regions,North Country / Adirondacks,17,4
+2022,Upstate regions,Southern Tier / Mohawk Valley,18,5
+2022,New York City and its boroughs,New York City,45,22
+2022,New York City and its boroughs,the Bronx,16,5
+2022,New York City and its boroughs,Brooklyn,9,1
+2022,New York City and its boroughs,Queens,8,1
+2022,New York City and its boroughs,Manhattan,11,6
+2022,New York City and its boroughs,Staten Island,0,0
+2022,New York City and its boroughs,downstate,7,3
+2022,New York City and its boroughs,subway / MTA riders,26,9
+2022,Farmers and rural New York,farm / farmer,68,17
+2022,Farmers and rural New York,agriculture,24,10
+2022,Farmers and rural New York,rural,23,8
+2022,Farmers and rural New York,dairy,0,0
+2022,Farmers and rural New York,hunters / anglers / sportsmen,1,1
+2022,Farmers and rural New York,broadband,30,1
+2022,Working families and low-income New Yorkers,working families / working people,4,3
+2022,Working families and low-income New Yorkers,middle class,10,2
+2022,Working families and low-income New Yorkers,low-income,39,20
+2022,Working families and low-income New Yorkers,poverty,16,10
+2022,Working families and low-income New Yorkers,affordability / cost of living,65,25
+2022,Working families and low-income New Yorkers,SNAP / public assistance / hunger,12,4
+2022,Working families and low-income New Yorkers,tax credits for families,4,1
+2022,"Parents, children and youth",parents,8,6
+2022,"Parents, children and youth",families,49,27
+2022,"Parents, children and youth",children / kids,41,9
+2022,"Parents, children and youth",child care,23,6
+2022,"Parents, children and youth",youth / young people,19,11
+2022,"Parents, children and youth",foster care,9,5
+2022,"Parents, children and youth",babies / infants,5,2
+2022,"Students, SUNY and CUNY",students,158,29
+2022,"Students, SUNY and CUNY",SUNY,167,24
+2022,"Students, SUNY and CUNY",CUNY,33,13
+2022,"Students, SUNY and CUNY",community college,11,4
+2022,"Students, SUNY and CUNY",tuition / TAP / financial aid,43,13
+2022,"Students, SUNY and CUNY",public schools / school aid,28,10
+2022,"Students, SUNY and CUNY",school meals / cell phones,2,1
+2022,Law enforcement and crime victims,police,19,11
+2022,Law enforcement and crime victims,law enforcement,40,13
+2022,Law enforcement and crime victims,State Police / troopers,11,7
+2022,Law enforcement and crime victims,correction officers,12,7
+2022,Law enforcement and crime victims,prosecutors / district attorneys,2,2
+2022,Law enforcement and crime victims,crime victims,14,5
+2022,Law enforcement and crime victims,retail theft / subway crime / fentanyl,6,2
+2022,Law enforcement and crime victims,bail / discovery,6,1
+2022,Criminal justice reform,incarcerated / formerly incarcerated,37,14
+2022,Criminal justice reform,reentry,14,7
+2022,Criminal justice reform,parole / probation,24,6
+2022,Criminal justice reform,prison / jail,23,7
+2022,Criminal justice reform,alternatives / violence interruption,11,2
+2022,Criminal justice reform,police accountability,0,0
+2022,Gun safety,gun / guns,56,8
+2022,Gun safety,gun violence,34,7
+2022,Gun safety,firearm,19,9
+2022,Gun safety,red flag / background checks,4,3
+2022,Climate and environmental justice advocates,climate,77,23
+2022,Climate and environmental justice advocates,environmental justice,21,11
+2022,Climate and environmental justice advocates,clean energy / renewables,98,17
+2022,Climate and environmental justice advocates,fossil fuels / emissions,78,18
+2022,Climate and environmental justice advocates,nuclear,0,0
+2022,Climate and environmental justice advocates,clean water / air / parks,22,10
+2022,Climate and environmental justice advocates,utility bills / ratepayers,1,1
+2022,Business and employers,small business,56,10
+2022,Business and employers,business / businesses,210,53
+2022,Business and employers,manufacturing / semiconductors,37,10
+2022,Business and employers,tech / AI / startups,36,12
+2022,Business and employers,developers / real estate,10,3
+2022,Business and employers,regulation / red tape,15,10
+2022,Business and employers,unemployment insurance,2,1
+2022,"Patients, mental health and addiction advocates",mental health,39,13
+2022,"Patients, mental health and addiction advocates",addiction / overdose,39,9
+2022,"Patients, mental health and addiction advocates",Medicaid / uninsured,36,10
+2022,"Patients, mental health and addiction advocates",hospitals / safety net,11,4
+2022,"Patients, mental health and addiction advocates",suicide / 988,13,4
+2022,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,0,0
+2022,"Patients, mental health and addiction advocates",prescription drugs / insulin,17,3
+2023,Organized labor,union,2,2
+2023,Organized labor,unionize / unionized,0,0
+2023,Organized labor,organized labor / labor movement,0,0
+2023,Organized labor,collective bargaining,1,1
+2023,Organized labor,prevailing wage,1,0
+2023,Organized labor,project labor agreement,0,0
+2023,Organized labor,building trades,0,0
+2023,Organized labor,apprenticeship,2,2
+2023,Organized labor,labor standards,0,0
+2023,Organized labor,named unions,0,0
+2023,Organized labor,public employees / civil servants,6,4
+2023,Frontline and care workers,nurses,8,4
+2023,Frontline and care workers,home care / direct care workers,5,3
+2023,Frontline and care workers,health care workers,5,2
+2023,Frontline and care workers,teachers / educators,2,1
+2023,Frontline and care workers,child care workers,5,1
+2023,Frontline and care workers,firefighters / EMS,18,4
+2023,Frontline and care workers,farmworkers,2,1
+2023,Frontline and care workers,gig / delivery / retail workers,0,0
+2023,Frontline and care workers,minimum wage / paid leave,18,2
+2023,Black New Yorkers,Black,4,2
+2023,Black New Yorkers,African American,0,0
+2023,Black New Yorkers,Juneteenth / reparations / slavery,0,0
+2023,Black New Yorkers,HBCU / historically Black,0,0
+2023,Black New Yorkers,Caribbean / West Indian / African,0,0
+2023,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,1,1
+2023,"Race, equity and civil rights",race / racial,0,0
+2023,"Race, equity and civil rights",racism / racist,0,0
+2023,"Race, equity and civil rights",disparity / disparities,14,6
+2023,"Race, equity and civil rights",equity / equitable,21,12
+2023,"Race, equity and civil rights",communities / people of color,10,7
+2023,"Race, equity and civil rights",minority / minorities,0,0
+2023,"Race, equity and civil rights",MWBE,12,2
+2023,"Race, equity and civil rights",discrimination,2,0
+2023,"Race, equity and civil rights",civil rights / human rights,3,1
+2023,"Race, equity and civil rights",hate crimes,2,1
+2023,"Race, equity and civil rights",underserved / marginalized,18,9
+2023,"Race, equity and civil rights",diversity / inclusion,16,10
+2023,Latino New Yorkers,Latino / Latina / Latinx,0,0
+2023,Latino New Yorkers,Hispanic,3,1
+2023,Latino New Yorkers,Puerto Rico / Puerto Rican,0,0
+2023,Latino New Yorkers,Dominican / Mexican / other,0,0
+2023,Latino New Yorkers,Spanish,0,0
+2023,Asian American and Pacific Islander New Yorkers,Asian / Asian American,1,1
+2023,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0,0
+2023,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,1,1
+2023,Asian American and Pacific Islander New Yorkers,Lunar New Year,0,0
+2023,Indigenous nations,Indigenous,2,2
+2023,Indigenous nations,Native American / Native,0,0
+2023,Indigenous nations,tribe / tribal,1,1
+2023,Indigenous nations,nation / nations (as governments),0,0
+2023,Indigenous nations,named nations,0,0
+2023,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0,0
+2023,European heritage communities,Irish,0,0
+2023,European heritage communities,Italian,0,0
+2023,European heritage communities,Polish / Greek / Eastern European,0,0
+2023,European heritage communities,Ukraine / Ukrainian,2,1
+2023,Jewish New Yorkers,Jewish / Jews,0,0
+2023,Jewish New Yorkers,antisemitism,0,0
+2023,Jewish New Yorkers,Holocaust,0,0
+2023,Jewish New Yorkers,Israel,0,0
+2023,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0,0
+2023,Muslim New Yorkers,Muslim / Islam,0,0
+2023,Muslim New Yorkers,Islamophobia,0,0
+2023,Muslim New Yorkers,mosque / halal / Eid,0,0
+2023,Catholic New Yorkers,Catholic,0,0
+2023,Catholic New Yorkers,diocese / parish / parochial,0,0
+2023,"Protestant and evangelical Christians, the Black church",Christian,0,0
+2023,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0,0
+2023,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,0,0
+2023,Hindu New Yorkers,Hindu,0,0
+2023,Hindu New Yorkers,Diwali / mandir,0,0
+2023,Sikh New Yorkers,Sikh,0,0
+2023,Sikh New Yorkers,gurdwara / Vaisakhi,0,0
+2023,Buddhist New Yorkers,Buddhist,0,0
+2023,Faith in general (no tradition named),faith / faith-based,0,0
+2023,Faith in general (no tradition named),religious / religion,0,0
+2023,Faith in general (no tradition named),houses of worship,0,0
+2023,Faith in general (no tradition named),clergy,0,0
+2023,Arab and Middle Eastern New Yorkers,Arab / Arab American,0,0
+2023,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0,0
+2023,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0,0
+2023,LGBTQ+ New Yorkers,LGBTQ (all spellings),6,1
+2023,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0,0
+2023,LGBTQ+ New Yorkers,transgender / trans,0,0
+2023,LGBTQ+ New Yorkers,gender identity / sexual orientation,0,0
+2023,LGBTQ+ New Yorkers,Pride / Stonewall,0,0
+2023,LGBTQ+ New Yorkers,HIV / AIDS,1,0
+2023,Women and reproductive rights,women / woman,9,5
+2023,Women and reproductive rights,abortion,20,5
+2023,Women and reproductive rights,reproductive,15,4
+2023,Women and reproductive rights,maternal / pregnancy,11,5
+2023,Women and reproductive rights,gender equity / pay equity,3,2
+2023,Women and reproductive rights,domestic and gender-based violence,14,1
+2023,Women and reproductive rights,menopause / breast cancer / women's health,0,0
+2023,Women and reproductive rights,girls,0,0
+2023,Immigrants,immigrant / immigration,6,2
+2023,Immigrants,migrant / asylum seeker,8,4
+2023,Immigrants,refugee,8,2
+2023,Immigrants,undocumented / deportation,0,0
+2023,Immigrants,ICE / federal enforcement,0,0
+2023,Immigrants,New Americans,6,2
+2023,Immigrants,Dreamers / DACA / citizenship,0,0
+2023,Immigrants,language access / English learners,1,0
+2023,Older New Yorkers,seniors / senior citizens,5,4
+2023,Older New Yorkers,older adults / older New Yorkers,1,1
+2023,Older New Yorkers,aging,5,2
+2023,Older New Yorkers,retirees / pensions / Social Security,1,1
+2023,Older New Yorkers,Medicare / long-term care / nursing homes,13,5
+2023,Older New Yorkers,dementia / Alzheimer's,0,0
+2023,People with disabilities,disability / disabilities / disabled,16,5
+2023,People with disabilities,developmental disabilities / OPWDD,0,0
+2023,People with disabilities,accessible / accessibility,6,6
+2023,People with disabilities,deaf / blind,7,1
+2023,People with disabilities,special education,0,0
+2023,People with disabilities,independent living / Olmstead,0,0
+2023,People with disabilities,Chief Disability Officer / model employer,5,3
+2023,Veterans and military families,veteran / veterans,24,4
+2023,Veterans and military families,military / service members,11,3
+2023,Veterans and military families,National Guard,0,0
+2023,Veterans and military families,Gold Star / Dwyer,1,0
+2023,"Tenants, public housing and homeless New Yorkers",tenant / renter,7,2
+2023,"Tenants, public housing and homeless New Yorkers",rent / rents,21,6
+2023,"Tenants, public housing and homeless New Yorkers",eviction,1,1
+2023,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,2,0
+2023,"Tenants, public housing and homeless New Yorkers",affordable housing,20,7
+2023,"Tenants, public housing and homeless New Yorkers",homeless / shelter,10,4
+2023,Homeowners and suburbs,homeowner / homeownership,8,4
+2023,Homeowners and suburbs,property taxes / STAR,9,3
+2023,Homeowners and suburbs,suburb / suburban,3,1
+2023,Homeowners and suburbs,local control / zoning,34,16
+2023,Homeowners and suburbs,Long Island,5,3
+2023,Homeowners and suburbs,Westchester / Hudson Valley,4,2
+2023,Upstate regions,Upstate,13,6
+2023,Upstate regions,Buffalo / Western New York,9,5
+2023,Upstate regions,Rochester / Finger Lakes,6,2
+2023,Upstate regions,Syracuse / Central New York,15,3
+2023,Upstate regions,Albany / Capital Region,5,3
+2023,Upstate regions,North Country / Adirondacks,1,1
+2023,Upstate regions,Southern Tier / Mohawk Valley,1,1
+2023,New York City and its boroughs,New York City,55,16
+2023,New York City and its boroughs,the Bronx,5,2
+2023,New York City and its boroughs,Brooklyn,1,1
+2023,New York City and its boroughs,Queens,3,2
+2023,New York City and its boroughs,Manhattan,4,0
+2023,New York City and its boroughs,Staten Island,0,0
+2023,New York City and its boroughs,downstate,4,4
+2023,New York City and its boroughs,subway / MTA riders,35,7
+2023,Farmers and rural New York,farm / farmer,23,6
+2023,Farmers and rural New York,agriculture,18,4
+2023,Farmers and rural New York,rural,6,6
+2023,Farmers and rural New York,dairy,1,1
+2023,Farmers and rural New York,hunters / anglers / sportsmen,1,1
+2023,Farmers and rural New York,broadband,0,0
+2023,Working families and low-income New Yorkers,working families / working people,1,1
+2023,Working families and low-income New Yorkers,middle class,2,1
+2023,Working families and low-income New Yorkers,low-income,12,6
+2023,Working families and low-income New Yorkers,poverty,11,6
+2023,Working families and low-income New Yorkers,affordability / cost of living,46,15
+2023,Working families and low-income New Yorkers,SNAP / public assistance / hunger,21,5
+2023,Working families and low-income New Yorkers,tax credits for families,3,1
+2023,"Parents, children and youth",parents,9,3
+2023,"Parents, children and youth",families,104,29
+2023,"Parents, children and youth",children / kids,47,19
+2023,"Parents, children and youth",child care,82,12
+2023,"Parents, children and youth",youth / young people,9,3
+2023,"Parents, children and youth",foster care,10,9
+2023,"Parents, children and youth",babies / infants,8,4
+2023,"Students, SUNY and CUNY",students,41,11
+2023,"Students, SUNY and CUNY",SUNY,29,9
+2023,"Students, SUNY and CUNY",CUNY,7,2
+2023,"Students, SUNY and CUNY",community college,3,2
+2023,"Students, SUNY and CUNY",tuition / TAP / financial aid,13,6
+2023,"Students, SUNY and CUNY",public schools / school aid,19,8
+2023,"Students, SUNY and CUNY",school meals / cell phones,0,0
+2023,Law enforcement and crime victims,police,8,5
+2023,Law enforcement and crime victims,law enforcement,17,10
+2023,Law enforcement and crime victims,State Police / troopers,7,4
+2023,Law enforcement and crime victims,correction officers,3,2
+2023,Law enforcement and crime victims,prosecutors / district attorneys,12,4
+2023,Law enforcement and crime victims,crime victims,0,0
+2023,Law enforcement and crime victims,retail theft / subway crime / fentanyl,17,4
+2023,Law enforcement and crime victims,bail / discovery,22,4
+2023,Criminal justice reform,incarcerated / formerly incarcerated,11,4
+2023,Criminal justice reform,reentry,6,1
+2023,Criminal justice reform,parole / probation,5,1
+2023,Criminal justice reform,prison / jail,7,5
+2023,Criminal justice reform,alternatives / violence interruption,2,1
+2023,Criminal justice reform,police accountability,0,0
+2023,Gun safety,gun / guns,32,7
+2023,Gun safety,gun violence,23,5
+2023,Gun safety,firearm,2,2
+2023,Gun safety,red flag / background checks,0,0
+2023,Climate and environmental justice advocates,climate,36,8
+2023,Climate and environmental justice advocates,environmental justice,11,4
+2023,Climate and environmental justice advocates,clean energy / renewables,26,3
+2023,Climate and environmental justice advocates,fossil fuels / emissions,74,9
+2023,Climate and environmental justice advocates,nuclear,0,0
+2023,Climate and environmental justice advocates,clean water / air / parks,17,5
+2023,Climate and environmental justice advocates,utility bills / ratepayers,11,3
+2023,Business and employers,small business,16,4
+2023,Business and employers,business / businesses,142,31
+2023,Business and employers,manufacturing / semiconductors,40,13
+2023,Business and employers,tech / AI / startups,15,9
+2023,Business and employers,developers / real estate,3,2
+2023,Business and employers,regulation / red tape,15,10
+2023,Business and employers,unemployment insurance,1,0
+2023,"Patients, mental health and addiction advocates",mental health,73,10
+2023,"Patients, mental health and addiction advocates",addiction / overdose,39,5
+2023,"Patients, mental health and addiction advocates",Medicaid / uninsured,42,10
+2023,"Patients, mental health and addiction advocates",hospitals / safety net,41,11
+2023,"Patients, mental health and addiction advocates",suicide / 988,0,0
+2023,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,4,0
+2023,"Patients, mental health and addiction advocates",prescription drugs / insulin,7,2
+2024,Organized labor,union,3,1
+2024,Organized labor,unionize / unionized,0,0
+2024,Organized labor,organized labor / labor movement,1,1
+2024,Organized labor,collective bargaining,0,0
+2024,Organized labor,prevailing wage,0,0
+2024,Organized labor,project labor agreement,0,0
+2024,Organized labor,building trades,0,0
+2024,Organized labor,apprenticeship,8,2
+2024,Organized labor,labor standards,3,1
+2024,Organized labor,named unions,0,0
+2024,Organized labor,public employees / civil servants,13,6
+2024,Frontline and care workers,nurses,15,6
+2024,Frontline and care workers,home care / direct care workers,6,3
+2024,Frontline and care workers,health care workers,19,5
+2024,Frontline and care workers,teachers / educators,25,4
+2024,Frontline and care workers,child care workers,7,4
+2024,Frontline and care workers,firefighters / EMS,10,3
+2024,Frontline and care workers,farmworkers,1,1
+2024,Frontline and care workers,gig / delivery / retail workers,3,1
+2024,Frontline and care workers,minimum wage / paid leave,7,2
+2024,Black New Yorkers,Black,18,5
+2024,Black New Yorkers,African American,0,0
+2024,Black New Yorkers,Juneteenth / reparations / slavery,1,0
+2024,Black New Yorkers,HBCU / historically Black,0,0
+2024,Black New Yorkers,Caribbean / West Indian / African,0,0
+2024,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,3,1
+2024,"Race, equity and civil rights",race / racial,8,4
+2024,"Race, equity and civil rights",racism / racist,2,1
+2024,"Race, equity and civil rights",disparity / disparities,20,15
+2024,"Race, equity and civil rights",equity / equitable,41,17
+2024,"Race, equity and civil rights",communities / people of color,11,5
+2024,"Race, equity and civil rights",minority / minorities,0,0
+2024,"Race, equity and civil rights",MWBE,0,0
+2024,"Race, equity and civil rights",discrimination,19,5
+2024,"Race, equity and civil rights",civil rights / human rights,4,3
+2024,"Race, equity and civil rights",hate crimes,8,2
+2024,"Race, equity and civil rights",underserved / marginalized,27,14
+2024,"Race, equity and civil rights",diversity / inclusion,30,9
+2024,Latino New Yorkers,Latino / Latina / Latinx,1,0
+2024,Latino New Yorkers,Hispanic,5,1
+2024,Latino New Yorkers,Puerto Rico / Puerto Rican,0,0
+2024,Latino New Yorkers,Dominican / Mexican / other,0,0
+2024,Latino New Yorkers,Spanish,2,2
+2024,Asian American and Pacific Islander New Yorkers,Asian / Asian American,0,0
+2024,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0,0
+2024,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0,0
+2024,Asian American and Pacific Islander New Yorkers,Lunar New Year,0,0
+2024,Indigenous nations,Indigenous,18,5
+2024,Indigenous nations,Native American / Native,8,2
+2024,Indigenous nations,tribe / tribal,0,0
+2024,Indigenous nations,nation / nations (as governments),4,3
+2024,Indigenous nations,named nations,0,0
+2024,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0,0
+2024,European heritage communities,Irish,0,0
+2024,European heritage communities,Italian,0,0
+2024,European heritage communities,Polish / Greek / Eastern European,0,0
+2024,European heritage communities,Ukraine / Ukrainian,0,0
+2024,Jewish New Yorkers,Jewish / Jews,1,1
+2024,Jewish New Yorkers,antisemitism,0,0
+2024,Jewish New Yorkers,Holocaust,0,0
+2024,Jewish New Yorkers,Israel,1,0
+2024,Jewish New Yorkers,synagogue / yeshiva / Orthodox,1,0
+2024,Muslim New Yorkers,Muslim / Islam,0,0
+2024,Muslim New Yorkers,Islamophobia,0,0
+2024,Muslim New Yorkers,mosque / halal / Eid,0,0
+2024,Catholic New Yorkers,Catholic,0,0
+2024,Catholic New Yorkers,diocese / parish / parochial,0,0
+2024,"Protestant and evangelical Christians, the Black church",Christian,0,0
+2024,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0,0
+2024,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,1,0
+2024,Hindu New Yorkers,Hindu,0,0
+2024,Hindu New Yorkers,Diwali / mandir,0,0
+2024,Sikh New Yorkers,Sikh,0,0
+2024,Sikh New Yorkers,gurdwara / Vaisakhi,0,0
+2024,Buddhist New Yorkers,Buddhist,0,0
+2024,Faith in general (no tradition named),faith / faith-based,0,0
+2024,Faith in general (no tradition named),religious / religion,0,0
+2024,Faith in general (no tradition named),houses of worship,0,0
+2024,Faith in general (no tradition named),clergy,0,0
+2024,Arab and Middle Eastern New Yorkers,Arab / Arab American,0,0
+2024,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0,0
+2024,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0,0
+2024,LGBTQ+ New Yorkers,LGBTQ (all spellings),19,3
+2024,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0,0
+2024,LGBTQ+ New Yorkers,transgender / trans,9,2
+2024,LGBTQ+ New Yorkers,gender identity / sexual orientation,4,2
+2024,LGBTQ+ New Yorkers,Pride / Stonewall,0,0
+2024,LGBTQ+ New Yorkers,HIV / AIDS,11,1
+2024,Women and reproductive rights,women / woman,27,9
+2024,Women and reproductive rights,abortion,11,1
+2024,Women and reproductive rights,reproductive,6,2
+2024,Women and reproductive rights,maternal / pregnancy,81,14
+2024,Women and reproductive rights,gender equity / pay equity,0,0
+2024,Women and reproductive rights,domestic and gender-based violence,38,7
+2024,Women and reproductive rights,menopause / breast cancer / women's health,1,1
+2024,Women and reproductive rights,girls,0,0
+2024,Immigrants,immigrant / immigration,8,1
+2024,Immigrants,migrant / asylum seeker,0,0
+2024,Immigrants,refugee,0,0
+2024,Immigrants,undocumented / deportation,0,0
+2024,Immigrants,ICE / federal enforcement,0,0
+2024,Immigrants,New Americans,2,1
+2024,Immigrants,Dreamers / DACA / citizenship,2,2
+2024,Immigrants,language access / English learners,10,1
+2024,Older New Yorkers,seniors / senior citizens,4,3
+2024,Older New Yorkers,older adults / older New Yorkers,9,1
+2024,Older New Yorkers,aging,9,6
+2024,Older New Yorkers,retirees / pensions / Social Security,3,2
+2024,Older New Yorkers,Medicare / long-term care / nursing homes,10,6
+2024,Older New Yorkers,dementia / Alzheimer's,2,1
+2024,People with disabilities,disability / disabilities / disabled,30,8
+2024,People with disabilities,developmental disabilities / OPWDD,6,3
+2024,People with disabilities,accessible / accessibility,7,4
+2024,People with disabilities,deaf / blind,0,0
+2024,People with disabilities,special education,1,1
+2024,People with disabilities,independent living / Olmstead,7,2
+2024,People with disabilities,Chief Disability Officer / model employer,4,2
+2024,Veterans and military families,veteran / veterans,31,4
+2024,Veterans and military families,military / service members,4,2
+2024,Veterans and military families,National Guard,0,0
+2024,Veterans and military families,Gold Star / Dwyer,0,0
+2024,"Tenants, public housing and homeless New Yorkers",tenant / renter,7,2
+2024,"Tenants, public housing and homeless New Yorkers",rent / rents,11,4
+2024,"Tenants, public housing and homeless New Yorkers",eviction,1,0
+2024,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,15,3
+2024,"Tenants, public housing and homeless New Yorkers",affordable housing,19,3
+2024,"Tenants, public housing and homeless New Yorkers",homeless / shelter,7,5
+2024,Homeowners and suburbs,homeowner / homeownership,11,4
+2024,Homeowners and suburbs,property taxes / STAR,1,0
+2024,Homeowners and suburbs,suburb / suburban,1,0
+2024,Homeowners and suburbs,local control / zoning,34,23
+2024,Homeowners and suburbs,Long Island,7,4
+2024,Homeowners and suburbs,Westchester / Hudson Valley,7,5
+2024,Upstate regions,Upstate,15,5
+2024,Upstate regions,Buffalo / Western New York,8,3
+2024,Upstate regions,Rochester / Finger Lakes,7,4
+2024,Upstate regions,Syracuse / Central New York,12,3
+2024,Upstate regions,Albany / Capital Region,10,7
+2024,Upstate regions,North Country / Adirondacks,2,1
+2024,Upstate regions,Southern Tier / Mohawk Valley,2,0
+2024,New York City and its boroughs,New York City,51,18
+2024,New York City and its boroughs,the Bronx,6,2
+2024,New York City and its boroughs,Brooklyn,2,2
+2024,New York City and its boroughs,Queens,4,4
+2024,New York City and its boroughs,Manhattan,3,1
+2024,New York City and its boroughs,Staten Island,1,0
+2024,New York City and its boroughs,downstate,4,1
+2024,New York City and its boroughs,subway / MTA riders,28,4
+2024,Farmers and rural New York,farm / farmer,20,5
+2024,Farmers and rural New York,agriculture,32,9
+2024,Farmers and rural New York,rural,8,5
+2024,Farmers and rural New York,dairy,15,2
+2024,Farmers and rural New York,hunters / anglers / sportsmen,0,0
+2024,Farmers and rural New York,broadband,1,1
+2024,Working families and low-income New Yorkers,working families / working people,5,2
+2024,Working families and low-income New Yorkers,middle class,5,0
+2024,Working families and low-income New Yorkers,low-income,21,12
+2024,Working families and low-income New Yorkers,poverty,14,8
+2024,Working families and low-income New Yorkers,affordability / cost of living,56,19
+2024,Working families and low-income New Yorkers,SNAP / public assistance / hunger,25,5
+2024,Working families and low-income New Yorkers,tax credits for families,3,0
+2024,"Parents, children and youth",parents,7,3
+2024,"Parents, children and youth",families,62,29
+2024,"Parents, children and youth",children / kids,97,21
+2024,"Parents, children and youth",child care,23,8
+2024,"Parents, children and youth",youth / young people,81,21
+2024,"Parents, children and youth",foster care,5,4
+2024,"Parents, children and youth",babies / infants,30,7
+2024,"Students, SUNY and CUNY",students,86,17
+2024,"Students, SUNY and CUNY",SUNY,44,14
+2024,"Students, SUNY and CUNY",CUNY,31,8
+2024,"Students, SUNY and CUNY",community college,6,1
+2024,"Students, SUNY and CUNY",tuition / TAP / financial aid,25,2
+2024,"Students, SUNY and CUNY",public schools / school aid,14,4
+2024,"Students, SUNY and CUNY",school meals / cell phones,1,1
+2024,Law enforcement and crime victims,police,16,7
+2024,Law enforcement and crime victims,law enforcement,35,17
+2024,Law enforcement and crime victims,State Police / troopers,10,4
+2024,Law enforcement and crime victims,correction officers,7,3
+2024,Law enforcement and crime victims,prosecutors / district attorneys,10,5
+2024,Law enforcement and crime victims,crime victims,14,4
+2024,Law enforcement and crime victims,retail theft / subway crime / fentanyl,22,7
+2024,Law enforcement and crime victims,bail / discovery,8,1
+2024,Criminal justice reform,incarcerated / formerly incarcerated,9,3
+2024,Criminal justice reform,reentry,4,1
+2024,Criminal justice reform,parole / probation,4,2
+2024,Criminal justice reform,prison / jail,7,3
+2024,Criminal justice reform,alternatives / violence interruption,4,3
+2024,Criminal justice reform,police accountability,0,0
+2024,Gun safety,gun / guns,26,4
+2024,Gun safety,gun violence,20,3
+2024,Gun safety,firearm,8,2
+2024,Gun safety,red flag / background checks,6,1
+2024,Climate and environmental justice advocates,climate,65,24
+2024,Climate and environmental justice advocates,environmental justice,17,9
+2024,Climate and environmental justice advocates,clean energy / renewables,40,8
+2024,Climate and environmental justice advocates,fossil fuels / emissions,38,13
+2024,Climate and environmental justice advocates,nuclear,0,0
+2024,Climate and environmental justice advocates,clean water / air / parks,37,14
+2024,Climate and environmental justice advocates,utility bills / ratepayers,11,4
+2024,Business and employers,small business,20,6
+2024,Business and employers,business / businesses,97,34
+2024,Business and employers,manufacturing / semiconductors,24,5
+2024,Business and employers,tech / AI / startups,56,10
+2024,Business and employers,developers / real estate,23,5
+2024,Business and employers,regulation / red tape,16,10
+2024,Business and employers,unemployment insurance,0,0
+2024,"Patients, mental health and addiction advocates",mental health,166,37
+2024,"Patients, mental health and addiction advocates",addiction / overdose,43,6
+2024,"Patients, mental health and addiction advocates",Medicaid / uninsured,79,21
+2024,"Patients, mental health and addiction advocates",hospitals / safety net,53,14
+2024,"Patients, mental health and addiction advocates",suicide / 988,25,12
+2024,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,0,0
+2024,"Patients, mental health and addiction advocates",prescription drugs / insulin,14,7
+2025,Organized labor,union,2,2
+2025,Organized labor,unionize / unionized,0,0
+2025,Organized labor,organized labor / labor movement,0,0
+2025,Organized labor,collective bargaining,0,0
+2025,Organized labor,prevailing wage,0,0
+2025,Organized labor,project labor agreement,0,0
+2025,Organized labor,building trades,1,1
+2025,Organized labor,apprenticeship,13,2
+2025,Organized labor,labor standards,4,2
+2025,Organized labor,named unions,0,0
+2025,Organized labor,public employees / civil servants,4,1
+2025,Frontline and care workers,nurses,4,2
+2025,Frontline and care workers,home care / direct care workers,5,2
+2025,Frontline and care workers,health care workers,5,1
+2025,Frontline and care workers,teachers / educators,9,6
+2025,Frontline and care workers,child care workers,8,3
+2025,Frontline and care workers,firefighters / EMS,24,6
+2025,Frontline and care workers,farmworkers,4,1
+2025,Frontline and care workers,gig / delivery / retail workers,1,1
+2025,Frontline and care workers,minimum wage / paid leave,6,0
+2025,Black New Yorkers,Black,3,3
+2025,Black New Yorkers,African American,5,2
+2025,Black New Yorkers,Juneteenth / reparations / slavery,1,1
+2025,Black New Yorkers,HBCU / historically Black,0,0
+2025,Black New Yorkers,Caribbean / West Indian / African,0,0
+2025,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,5,2
+2025,"Race, equity and civil rights",race / racial,4,4
+2025,"Race, equity and civil rights",racism / racist,0,0
+2025,"Race, equity and civil rights",disparity / disparities,17,13
+2025,"Race, equity and civil rights",equity / equitable,23,11
+2025,"Race, equity and civil rights",communities / people of color,1,1
+2025,"Race, equity and civil rights",minority / minorities,1,1
+2025,"Race, equity and civil rights",MWBE,9,3
+2025,"Race, equity and civil rights",discrimination,9,3
+2025,"Race, equity and civil rights",civil rights / human rights,2,2
+2025,"Race, equity and civil rights",hate crimes,0,0
+2025,"Race, equity and civil rights",underserved / marginalized,19,14
+2025,"Race, equity and civil rights",diversity / inclusion,13,7
+2025,Latino New Yorkers,Latino / Latina / Latinx,3,1
+2025,Latino New Yorkers,Hispanic,0,0
+2025,Latino New Yorkers,Puerto Rico / Puerto Rican,0,0
+2025,Latino New Yorkers,Dominican / Mexican / other,0,0
+2025,Latino New Yorkers,Spanish,0,0
+2025,Asian American and Pacific Islander New Yorkers,Asian / Asian American,0,0
+2025,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0,0
+2025,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0,0
+2025,Asian American and Pacific Islander New Yorkers,Lunar New Year,0,0
+2025,Indigenous nations,Indigenous,17,2
+2025,Indigenous nations,Native American / Native,2,1
+2025,Indigenous nations,tribe / tribal,0,0
+2025,Indigenous nations,nation / nations (as governments),9,1
+2025,Indigenous nations,named nations,2,0
+2025,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,1,0
+2025,European heritage communities,Irish,0,0
+2025,European heritage communities,Italian,0,0
+2025,European heritage communities,Polish / Greek / Eastern European,0,0
+2025,European heritage communities,Ukraine / Ukrainian,0,0
+2025,Jewish New Yorkers,Jewish / Jews,0,0
+2025,Jewish New Yorkers,antisemitism,0,0
+2025,Jewish New Yorkers,Holocaust,0,0
+2025,Jewish New Yorkers,Israel,0,0
+2025,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0,0
+2025,Muslim New Yorkers,Muslim / Islam,0,0
+2025,Muslim New Yorkers,Islamophobia,0,0
+2025,Muslim New Yorkers,mosque / halal / Eid,0,0
+2025,Catholic New Yorkers,Catholic,0,0
+2025,Catholic New Yorkers,diocese / parish / parochial,0,0
+2025,"Protestant and evangelical Christians, the Black church",Christian,0,0
+2025,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0,0
+2025,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,0,0
+2025,Hindu New Yorkers,Hindu,0,0
+2025,Hindu New Yorkers,Diwali / mandir,0,0
+2025,Sikh New Yorkers,Sikh,0,0
+2025,Sikh New Yorkers,gurdwara / Vaisakhi,0,0
+2025,Buddhist New Yorkers,Buddhist,0,0
+2025,Faith in general (no tradition named),faith / faith-based,0,0
+2025,Faith in general (no tradition named),religious / religion,0,0
+2025,Faith in general (no tradition named),houses of worship,0,0
+2025,Faith in general (no tradition named),clergy,0,0
+2025,Arab and Middle Eastern New Yorkers,Arab / Arab American,0,0
+2025,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0,0
+2025,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0,0
+2025,LGBTQ+ New Yorkers,LGBTQ (all spellings),0,0
+2025,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0,0
+2025,LGBTQ+ New Yorkers,transgender / trans,0,0
+2025,LGBTQ+ New Yorkers,gender identity / sexual orientation,0,0
+2025,LGBTQ+ New Yorkers,Pride / Stonewall,0,0
+2025,LGBTQ+ New Yorkers,HIV / AIDS,1,1
+2025,Women and reproductive rights,women / woman,11,8
+2025,Women and reproductive rights,abortion,21,4
+2025,Women and reproductive rights,reproductive,17,5
+2025,Women and reproductive rights,maternal / pregnancy,22,5
+2025,Women and reproductive rights,gender equity / pay equity,0,0
+2025,Women and reproductive rights,domestic and gender-based violence,77,10
+2025,Women and reproductive rights,menopause / breast cancer / women's health,0,0
+2025,Women and reproductive rights,girls,1,1
+2025,Immigrants,immigrant / immigration,0,0
+2025,Immigrants,migrant / asylum seeker,0,0
+2025,Immigrants,refugee,0,0
+2025,Immigrants,undocumented / deportation,0,0
+2025,Immigrants,ICE / federal enforcement,0,0
+2025,Immigrants,New Americans,0,0
+2025,Immigrants,Dreamers / DACA / citizenship,0,0
+2025,Immigrants,language access / English learners,6,1
+2025,Older New Yorkers,seniors / senior citizens,2,1
+2025,Older New Yorkers,older adults / older New Yorkers,6,3
+2025,Older New Yorkers,aging,4,2
+2025,Older New Yorkers,retirees / pensions / Social Security,1,1
+2025,Older New Yorkers,Medicare / long-term care / nursing homes,6,4
+2025,Older New Yorkers,dementia / Alzheimer's,0,0
+2025,People with disabilities,disability / disabilities / disabled,26,6
+2025,People with disabilities,developmental disabilities / OPWDD,7,2
+2025,People with disabilities,accessible / accessibility,13,6
+2025,People with disabilities,deaf / blind,6,1
+2025,People with disabilities,special education,2,2
+2025,People with disabilities,independent living / Olmstead,1,1
+2025,People with disabilities,Chief Disability Officer / model employer,0,0
+2025,Veterans and military families,veteran / veterans,14,1
+2025,Veterans and military families,military / service members,7,2
+2025,Veterans and military families,National Guard,1,1
+2025,Veterans and military families,Gold Star / Dwyer,4,2
+2025,"Tenants, public housing and homeless New Yorkers",tenant / renter,13,3
+2025,"Tenants, public housing and homeless New Yorkers",rent / rents,14,4
+2025,"Tenants, public housing and homeless New Yorkers",eviction,1,1
+2025,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,8,3
+2025,"Tenants, public housing and homeless New Yorkers",affordable housing,27,7
+2025,"Tenants, public housing and homeless New Yorkers",homeless / shelter,22,7
+2025,Homeowners and suburbs,homeowner / homeownership,27,6
+2025,Homeowners and suburbs,property taxes / STAR,10,3
+2025,Homeowners and suburbs,suburb / suburban,0,0
+2025,Homeowners and suburbs,local control / zoning,23,12
+2025,Homeowners and suburbs,Long Island,1,0
+2025,Homeowners and suburbs,Westchester / Hudson Valley,3,1
+2025,Upstate regions,Upstate,3,2
+2025,Upstate regions,Buffalo / Western New York,10,6
+2025,Upstate regions,Rochester / Finger Lakes,1,1
+2025,Upstate regions,Syracuse / Central New York,7,4
+2025,Upstate regions,Albany / Capital Region,18,3
+2025,Upstate regions,North Country / Adirondacks,2,2
+2025,Upstate regions,Southern Tier / Mohawk Valley,1,1
+2025,New York City and its boroughs,New York City,32,12
+2025,New York City and its boroughs,the Bronx,6,2
+2025,New York City and its boroughs,Brooklyn,1,0
+2025,New York City and its boroughs,Queens,1,0
+2025,New York City and its boroughs,Manhattan,1,1
+2025,New York City and its boroughs,Staten Island,1,1
+2025,New York City and its boroughs,downstate,0,0
+2025,New York City and its boroughs,subway / MTA riders,28,7
+2025,Farmers and rural New York,farm / farmer,21,6
+2025,Farmers and rural New York,agriculture,17,4
+2025,Farmers and rural New York,rural,2,2
+2025,Farmers and rural New York,dairy,5,1
+2025,Farmers and rural New York,hunters / anglers / sportsmen,0,0
+2025,Farmers and rural New York,broadband,6,1
+2025,Working families and low-income New Yorkers,working families / working people,7,5
+2025,Working families and low-income New Yorkers,middle class,8,5
+2025,Working families and low-income New Yorkers,low-income,19,8
+2025,Working families and low-income New Yorkers,poverty,13,4
+2025,Working families and low-income New Yorkers,affordability / cost of living,59,22
+2025,Working families and low-income New Yorkers,SNAP / public assistance / hunger,23,8
+2025,Working families and low-income New Yorkers,tax credits for families,12,3
+2025,"Parents, children and youth",parents,25,9
+2025,"Parents, children and youth",families,117,37
+2025,"Parents, children and youth",children / kids,118,28
+2025,"Parents, children and youth",child care,44,8
+2025,"Parents, children and youth",youth / young people,53,13
+2025,"Parents, children and youth",foster care,9,5
+2025,"Parents, children and youth",babies / infants,24,7
+2025,"Students, SUNY and CUNY",students,45,17
+2025,"Students, SUNY and CUNY",SUNY,27,11
+2025,"Students, SUNY and CUNY",CUNY,19,6
+2025,"Students, SUNY and CUNY",community college,6,2
+2025,"Students, SUNY and CUNY",tuition / TAP / financial aid,16,4
+2025,"Students, SUNY and CUNY",public schools / school aid,4,2
+2025,"Students, SUNY and CUNY",school meals / cell phones,10,3
+2025,Law enforcement and crime victims,police,11,4
+2025,Law enforcement and crime victims,law enforcement,32,12
+2025,Law enforcement and crime victims,State Police / troopers,6,3
+2025,Law enforcement and crime victims,correction officers,1,1
+2025,Law enforcement and crime victims,prosecutors / district attorneys,8,6
+2025,Law enforcement and crime victims,crime victims,18,8
+2025,Law enforcement and crime victims,retail theft / subway crime / fentanyl,4,4
+2025,Law enforcement and crime victims,bail / discovery,11,2
+2025,Criminal justice reform,incarcerated / formerly incarcerated,7,4
+2025,Criminal justice reform,reentry,2,2
+2025,Criminal justice reform,parole / probation,1,1
+2025,Criminal justice reform,prison / jail,2,1
+2025,Criminal justice reform,alternatives / violence interruption,1,1
+2025,Criminal justice reform,police accountability,0,0
+2025,Gun safety,gun / guns,3,1
+2025,Gun safety,gun violence,5,3
+2025,Gun safety,firearm,4,1
+2025,Gun safety,red flag / background checks,1,1
+2025,Climate and environmental justice advocates,climate,17,8
+2025,Climate and environmental justice advocates,environmental justice,4,3
+2025,Climate and environmental justice advocates,clean energy / renewables,34,9
+2025,Climate and environmental justice advocates,fossil fuels / emissions,20,6
+2025,Climate and environmental justice advocates,nuclear,5,1
+2025,Climate and environmental justice advocates,clean water / air / parks,12,7
+2025,Climate and environmental justice advocates,utility bills / ratepayers,6,2
+2025,Business and employers,small business,23,6
+2025,Business and employers,business / businesses,134,43
+2025,Business and employers,manufacturing / semiconductors,35,9
+2025,Business and employers,tech / AI / startups,62,11
+2025,Business and employers,developers / real estate,12,4
+2025,Business and employers,regulation / red tape,23,16
+2025,Business and employers,unemployment insurance,8,1
+2025,"Patients, mental health and addiction advocates",mental health,62,26
+2025,"Patients, mental health and addiction advocates",addiction / overdose,19,8
+2025,"Patients, mental health and addiction advocates",Medicaid / uninsured,51,16
+2025,"Patients, mental health and addiction advocates",hospitals / safety net,28,12
+2025,"Patients, mental health and addiction advocates",suicide / 988,7,2
+2025,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,11,2
+2025,"Patients, mental health and addiction advocates",prescription drugs / insulin,12,3
+2026,Organized labor,union,1,0
+2026,Organized labor,unionize / unionized,0,0
+2026,Organized labor,organized labor / labor movement,1,1
+2026,Organized labor,collective bargaining,0,0
+2026,Organized labor,prevailing wage,0,0
+2026,Organized labor,project labor agreement,0,0
+2026,Organized labor,building trades,1,1
+2026,Organized labor,apprenticeship,0,0
+2026,Organized labor,labor standards,7,1
+2026,Organized labor,named unions,0,0
+2026,Organized labor,public employees / civil servants,1,1
+2026,Frontline and care workers,nurses,9,5
+2026,Frontline and care workers,home care / direct care workers,0,0
+2026,Frontline and care workers,health care workers,7,3
+2026,Frontline and care workers,teachers / educators,47,7
+2026,Frontline and care workers,child care workers,8,4
+2026,Frontline and care workers,firefighters / EMS,12,5
+2026,Frontline and care workers,farmworkers,0,0
+2026,Frontline and care workers,gig / delivery / retail workers,1,1
+2026,Frontline and care workers,minimum wage / paid leave,6,2
+2026,Black New Yorkers,Black,5,3
+2026,Black New Yorkers,African American,0,0
+2026,Black New Yorkers,Juneteenth / reparations / slavery,1,1
+2026,Black New Yorkers,HBCU / historically Black,0,0
+2026,Black New Yorkers,Caribbean / West Indian / African,0,0
+2026,Black New Yorkers,Harlem / Central Brooklyn / East Buffalo,2,2
+2026,"Race, equity and civil rights",race / racial,0,0
+2026,"Race, equity and civil rights",racism / racist,0,0
+2026,"Race, equity and civil rights",disparity / disparities,8,6
+2026,"Race, equity and civil rights",equity / equitable,17,7
+2026,"Race, equity and civil rights",communities / people of color,2,1
+2026,"Race, equity and civil rights",minority / minorities,1,1
+2026,"Race, equity and civil rights",MWBE,0,0
+2026,"Race, equity and civil rights",discrimination,2,2
+2026,"Race, equity and civil rights",civil rights / human rights,2,2
+2026,"Race, equity and civil rights",hate crimes,3,1
+2026,"Race, equity and civil rights",underserved / marginalized,9,7
+2026,"Race, equity and civil rights",diversity / inclusion,16,10
+2026,Latino New Yorkers,Latino / Latina / Latinx,4,2
+2026,Latino New Yorkers,Hispanic,0,0
+2026,Latino New Yorkers,Puerto Rico / Puerto Rican,0,0
+2026,Latino New Yorkers,Dominican / Mexican / other,0,0
+2026,Latino New Yorkers,Spanish,0,0
+2026,Asian American and Pacific Islander New Yorkers,Asian / Asian American,0,0
+2026,Asian American and Pacific Islander New Yorkers,AAPI / AANHPI,0,0
+2026,Asian American and Pacific Islander New Yorkers,Chinese / Korean / South Asian / other,0,0
+2026,Asian American and Pacific Islander New Yorkers,Lunar New Year,0,0
+2026,Indigenous nations,Indigenous,13,2
+2026,Indigenous nations,Native American / Native,0,0
+2026,Indigenous nations,tribe / tribal,5,3
+2026,Indigenous nations,nation / nations (as governments),2,1
+2026,Indigenous nations,named nations,0,0
+2026,Indigenous nations,Indigenous Peoples' Day / mascots / repatriation,0,0
+2026,European heritage communities,Irish,0,0
+2026,European heritage communities,Italian,0,0
+2026,European heritage communities,Polish / Greek / Eastern European,0,0
+2026,European heritage communities,Ukraine / Ukrainian,0,0
+2026,Jewish New Yorkers,Jewish / Jews,0,0
+2026,Jewish New Yorkers,antisemitism,0,0
+2026,Jewish New Yorkers,Holocaust,0,0
+2026,Jewish New Yorkers,Israel,0,0
+2026,Jewish New Yorkers,synagogue / yeshiva / Orthodox,0,0
+2026,Muslim New Yorkers,Muslim / Islam,0,0
+2026,Muslim New Yorkers,Islamophobia,0,0
+2026,Muslim New Yorkers,mosque / halal / Eid,0,0
+2026,Catholic New Yorkers,Catholic,0,0
+2026,Catholic New Yorkers,diocese / parish / parochial,0,0
+2026,"Protestant and evangelical Christians, the Black church",Christian,0,0
+2026,"Protestant and evangelical Christians, the Black church",Protestant / evangelical / denominations,0,0
+2026,"Protestant and evangelical Christians, the Black church",church / pastor / congregation,1,1
+2026,Hindu New Yorkers,Hindu,0,0
+2026,Hindu New Yorkers,Diwali / mandir,0,0
+2026,Sikh New Yorkers,Sikh,0,0
+2026,Sikh New Yorkers,gurdwara / Vaisakhi,0,0
+2026,Buddhist New Yorkers,Buddhist,0,0
+2026,Faith in general (no tradition named),faith / faith-based,5,1
+2026,Faith in general (no tradition named),religious / religion,1,1
+2026,Faith in general (no tradition named),houses of worship,2,2
+2026,Faith in general (no tradition named),clergy,0,0
+2026,Arab and Middle Eastern New Yorkers,Arab / Arab American,0,0
+2026,Arab and Middle Eastern New Yorkers,Middle Eastern / North African,0,0
+2026,Arab and Middle Eastern New Yorkers,Palestinian / Yemeni / other,0,0
+2026,LGBTQ+ New Yorkers,LGBTQ (all spellings),9,2
+2026,LGBTQ+ New Yorkers,gay / lesbian / bisexual / queer,0,0
+2026,LGBTQ+ New Yorkers,transgender / trans,0,0
+2026,LGBTQ+ New Yorkers,gender identity / sexual orientation,0,0
+2026,LGBTQ+ New Yorkers,Pride / Stonewall,1,0
+2026,LGBTQ+ New Yorkers,HIV / AIDS,0,0
+2026,Women and reproductive rights,women / woman,4,2
+2026,Women and reproductive rights,abortion,0,0
+2026,Women and reproductive rights,reproductive,0,0
+2026,Women and reproductive rights,maternal / pregnancy,12,3
+2026,Women and reproductive rights,gender equity / pay equity,0,0
+2026,Women and reproductive rights,domestic and gender-based violence,20,9
+2026,Women and reproductive rights,menopause / breast cancer / women's health,0,0
+2026,Women and reproductive rights,girls,2,1
+2026,Immigrants,immigrant / immigration,3,2
+2026,Immigrants,migrant / asylum seeker,0,0
+2026,Immigrants,refugee,0,0
+2026,Immigrants,undocumented / deportation,3,2
+2026,Immigrants,ICE / federal enforcement,0,0
+2026,Immigrants,New Americans,0,0
+2026,Immigrants,Dreamers / DACA / citizenship,0,0
+2026,Immigrants,language access / English learners,6,2
+2026,Older New Yorkers,seniors / senior citizens,11,4
+2026,Older New Yorkers,older adults / older New Yorkers,24,8
+2026,Older New Yorkers,aging,11,7
+2026,Older New Yorkers,retirees / pensions / Social Security,1,1
+2026,Older New Yorkers,Medicare / long-term care / nursing homes,3,3
+2026,Older New Yorkers,dementia / Alzheimer's,0,0
+2026,People with disabilities,disability / disabilities / disabled,42,11
+2026,People with disabilities,developmental disabilities / OPWDD,0,0
+2026,People with disabilities,accessible / accessibility,5,4
+2026,People with disabilities,deaf / blind,11,2
+2026,People with disabilities,special education,8,4
+2026,People with disabilities,independent living / Olmstead,2,2
+2026,People with disabilities,Chief Disability Officer / model employer,3,1
+2026,Veterans and military families,veteran / veterans,17,4
+2026,Veterans and military families,military / service members,1,1
+2026,Veterans and military families,National Guard,0,0
+2026,Veterans and military families,Gold Star / Dwyer,2,1
+2026,"Tenants, public housing and homeless New Yorkers",tenant / renter,15,5
+2026,"Tenants, public housing and homeless New Yorkers",rent / rents,25,6
+2026,"Tenants, public housing and homeless New Yorkers",eviction,8,3
+2026,"Tenants, public housing and homeless New Yorkers",NYCHA / public housing,10,2
+2026,"Tenants, public housing and homeless New Yorkers",affordable housing,22,8
+2026,"Tenants, public housing and homeless New Yorkers",homeless / shelter,7,4
+2026,Homeowners and suburbs,homeowner / homeownership,12,5
+2026,Homeowners and suburbs,property taxes / STAR,2,1
+2026,Homeowners and suburbs,suburb / suburban,0,0
+2026,Homeowners and suburbs,local control / zoning,22,15
+2026,Homeowners and suburbs,Long Island,8,6
+2026,Homeowners and suburbs,Westchester / Hudson Valley,3,3
+2026,Upstate regions,Upstate,5,3
+2026,Upstate regions,Buffalo / Western New York,10,6
+2026,Upstate regions,Rochester / Finger Lakes,4,2
+2026,Upstate regions,Syracuse / Central New York,3,1
+2026,Upstate regions,Albany / Capital Region,4,1
+2026,Upstate regions,North Country / Adirondacks,6,3
+2026,Upstate regions,Southern Tier / Mohawk Valley,3,1
+2026,New York City and its boroughs,New York City,40,14
+2026,New York City and its boroughs,the Bronx,2,0
+2026,New York City and its boroughs,Brooklyn,2,0
+2026,New York City and its boroughs,Queens,1,1
+2026,New York City and its boroughs,Manhattan,2,2
+2026,New York City and its boroughs,Staten Island,0,0
+2026,New York City and its boroughs,downstate,3,1
+2026,New York City and its boroughs,subway / MTA riders,27,6
+2026,Farmers and rural New York,farm / farmer,40,8
+2026,Farmers and rural New York,agriculture,14,5
+2026,Farmers and rural New York,rural,9,8
+2026,Farmers and rural New York,dairy,14,2
+2026,Farmers and rural New York,hunters / anglers / sportsmen,0,0
+2026,Farmers and rural New York,broadband,0,0
+2026,Working families and low-income New Yorkers,working families / working people,10,3
+2026,Working families and low-income New Yorkers,middle class,1,0
+2026,Working families and low-income New Yorkers,low-income,7,6
+2026,Working families and low-income New Yorkers,poverty,1,0
+2026,Working families and low-income New Yorkers,affordability / cost of living,102,34
+2026,Working families and low-income New Yorkers,SNAP / public assistance / hunger,27,8
+2026,Working families and low-income New Yorkers,tax credits for families,4,1
+2026,"Parents, children and youth",parents,14,4
+2026,"Parents, children and youth",families,120,44
+2026,"Parents, children and youth",children / kids,95,27
+2026,"Parents, children and youth",child care,91,14
+2026,"Parents, children and youth",youth / young people,80,24
+2026,"Parents, children and youth",foster care,12,3
+2026,"Parents, children and youth",babies / infants,7,3
+2026,"Students, SUNY and CUNY",students,113,31
+2026,"Students, SUNY and CUNY",SUNY,39,19
+2026,"Students, SUNY and CUNY",CUNY,24,12
+2026,"Students, SUNY and CUNY",community college,6,3
+2026,"Students, SUNY and CUNY",tuition / TAP / financial aid,27,10
+2026,"Students, SUNY and CUNY",public schools / school aid,18,7
+2026,"Students, SUNY and CUNY",school meals / cell phones,10,5
+2026,Law enforcement and crime victims,police,16,9
+2026,Law enforcement and crime victims,law enforcement,28,17
+2026,Law enforcement and crime victims,State Police / troopers,8,5
+2026,Law enforcement and crime victims,correction officers,0,0
+2026,Law enforcement and crime victims,prosecutors / district attorneys,12,5
+2026,Law enforcement and crime victims,crime victims,20,6
+2026,Law enforcement and crime victims,retail theft / subway crime / fentanyl,9,2
+2026,Law enforcement and crime victims,bail / discovery,6,2
+2026,Criminal justice reform,incarcerated / formerly incarcerated,0,0
+2026,Criminal justice reform,reentry,0,0
+2026,Criminal justice reform,parole / probation,0,0
+2026,Criminal justice reform,prison / jail,3,3
+2026,Criminal justice reform,alternatives / violence interruption,0,0
+2026,Criminal justice reform,police accountability,0,0
+2026,Gun safety,gun / guns,17,3
+2026,Gun safety,gun violence,7,1
+2026,Gun safety,firearm,26,3
+2026,Gun safety,red flag / background checks,3,0
+2026,Climate and environmental justice advocates,climate,13,8
+2026,Climate and environmental justice advocates,environmental justice,8,4
+2026,Climate and environmental justice advocates,clean energy / renewables,43,9
+2026,Climate and environmental justice advocates,fossil fuels / emissions,17,5
+2026,Climate and environmental justice advocates,nuclear,19,3
+2026,Climate and environmental justice advocates,clean water / air / parks,26,6
+2026,Climate and environmental justice advocates,utility bills / ratepayers,37,11
+2026,Business and employers,small business,10,3
+2026,Business and employers,business / businesses,102,39
+2026,Business and employers,manufacturing / semiconductors,61,12
+2026,Business and employers,tech / AI / startups,112,20
+2026,Business and employers,developers / real estate,9,7
+2026,Business and employers,regulation / red tape,60,26
+2026,Business and employers,unemployment insurance,12,2
+2026,"Patients, mental health and addiction advocates",mental health,65,21
+2026,"Patients, mental health and addiction advocates",addiction / overdose,46,12
+2026,"Patients, mental health and addiction advocates",Medicaid / uninsured,20,7
+2026,"Patients, mental health and addiction advocates",hospitals / safety net,11,7
+2026,"Patients, mental health and addiction advocates",suicide / 988,10,4
+2026,"Patients, mental health and addiction advocates",involuntary commitment / Kendra's Law,0,0
+2026,"Patients, mental health and addiction advocates",prescription drugs / insulin,7,2

@@ -6,7 +6,7 @@ const state = {
   modalOpen: false,
   modalType: "commitment",
   modalHistory: [],
-  mentions: { data: null, measure: "count", open: {}, query: "", selected: null, hits: {} },
+  mentions: { data: null, measure: "count", adjust: false, open: {}, query: "", selected: null, hits: {} },
   filters: {
     query: "",
     includeFullText: false,
@@ -899,6 +899,10 @@ function highlightEscapedText(text, highlights) {
 }
 
 // ---------- Mentions: how often each constituency's search words appear in each book ----------
+// Two measures: "count" = every time a word appears in the book; "proposals" = commitments whose title or text
+// holds the word, counted once each. "adjust" divides by the book's size (per 10,000 words, or % of proposals).
+
+const MENTIONS_VERSION = "20261207c";
 
 async function loadMentions() {
   if (state.mentions.data) return state.mentions.data;
@@ -907,39 +911,66 @@ async function loadMentions() {
   return state.mentions.data;
 }
 
-const MENTIONS_VERSION = "20261207b";
+function mentionRaw(row, year) {
+  return (state.mentions.measure === "proposals" ? row.proposals[year] : row.counts[year]) || 0;
+}
 
-function mentionValue(counts, year) {
+function mentionValue(row, year) {
   const data = state.mentions.data;
-  const count = counts[year] || 0;
-  if (state.mentions.measure === "rate") return (count / data.book_words[year]) * 10000;
-  return count;
+  const raw = mentionRaw(row, year);
+  if (!state.mentions.adjust) return raw;
+  if (state.mentions.measure === "proposals") return (raw / data.proposal_totals[year]) * 100;
+  return (raw / data.book_words[year]) * 10000;
 }
 
 function formatMentionValue(value) {
-  if (state.mentions.measure === "rate") return value === 0 ? "0" : value < 10 ? value.toFixed(1) : String(Math.round(value));
-  return String(value);
+  if (!state.mentions.adjust) return String(value);
+  const text = value === 0 ? "0" : value < 10 ? value.toFixed(1) : String(Math.round(value));
+  return state.mentions.measure === "proposals" ? `${text}%` : text;
+}
+
+function mentionNoun(n) {
+  if (state.mentions.measure === "proposals") return n === 1 ? "proposal" : "proposals";
+  return n === 1 ? "mention" : "mentions";
 }
 
 // One rule for shading everywhere on this tab: darker blue = more, within the row. Zero is left blank.
 function mentionCell(row, year, rowMax, attrs) {
-  const counts = row.counts;
-  const value = mentionValue(counts, year);
+  const value = mentionValue(row, year);
+  const raw = mentionRaw(row, year);
   const share = rowMax > 0 ? value / rowMax : 0;
   const alpha = value === 0 ? 0 : 0.08 + 0.62 * share;
   const style = `background: rgba(18, 61, 111, ${alpha.toFixed(3)}); color: ${alpha > 0.42 ? "#fff" : "inherit"};`;
-  if (!(counts[year] > 0)) return `<div class="mention-cell is-zero" title="No mentions in the ${year} book">0</div>`;
-  return `<button class="mention-cell" type="button" style="${style}" aria-label="${counts[year]} mentions in the ${year} book. Click to read them." ${attrs} data-mention-year="${year}">${formatMentionValue(value)}</button>`;
+  if (!(raw > 0)) return `<div class="mention-cell is-zero" title="No ${mentionNoun(2)} in the ${year} book">0</div>`;
+  return `<button class="mention-cell" type="button" style="${style}" aria-label="${raw} ${mentionNoun(raw)} in the ${year} book. Click to read them." ${attrs} data-mention-year="${year}">${formatMentionValue(value)}</button>`;
 }
 
-// Hover box: a taste of the mentions behind a number, each passage trimmed with ellipses.
+// Five columns, one per book, scaled to the row's own peak.
+function mentionSpark(row, rowMax) {
+  const years = state.mentions.data.years;
+  const bars = years.map((year) => {
+    const value = mentionValue(row, year);
+    const height = rowMax > 0 && value > 0 ? Math.max(8, Math.round((value / rowMax) * 100)) : 0;
+    return `<span class="spark-col" title="${year}: ${formatMentionValue(value)}"><span style="height:${height}%"></span></span>`;
+  }).join("");
+  return `<div class="mention-spark" aria-hidden="true">${bars}</div>`;
+}
+
 function showMentionTip(button) {
   const data = state.mentions.data;
   const group = data.groups.find((item) => item.id === button.dataset.mentionGroup);
   const row = button.dataset.mentionTerm ? group.terms.find((term) => term.label === button.dataset.mentionTerm) : group;
   const year = button.dataset.mentionYear;
-  const samples = row.samples?.[year] || [];
-  const total = row.counts[year];
+  const total = mentionRaw(row, year);
+  let lines = [];
+  if (state.mentions.measure === "proposals") {
+    lines = (row.proposal_samples?.[year] || [])
+      .map((id) => state.data.commitments.find((item) => item.id === id))
+      .filter(Boolean)
+      .map((item) => `<p>${escapeHtml(item.title)}</p>`);
+  } else {
+    lines = (row.samples?.[year] || []).map((sample) => `<p>…${escapeHtml(sample[0])}<mark>${escapeHtml(sample[1])}</mark>${escapeHtml(sample[2])}…</p>`);
+  }
   let tip = document.getElementById("mention-tip");
   if (!tip) {
     tip = document.createElement("div");
@@ -947,11 +978,11 @@ function showMentionTip(button) {
     tip.className = "mention-tip";
     document.body.appendChild(tip);
   }
-  const more = total - samples.length;
+  const more = total - lines.length;
   tip.innerHTML = `
-    <div class="mention-tip-head">${escapeHtml(button.dataset.mentionTerm || group.name)} · ${escapeHtml(year)}</div>
-    ${samples.map((sample) => `<p>…${escapeHtml(sample[0])}<mark>${escapeHtml(sample[1])}</mark>${escapeHtml(sample[2])}…</p>`).join("")}
-    <div class="mention-tip-foot">${more > 0 ? `${more} more. ` : ""}Click to read ${total === 1 ? "it" : "all " + total} in full.</div>
+    <div class="mention-tip-head">${escapeHtml(button.dataset.mentionTerm || group.name)} · ${escapeHtml(year)} · ${total} ${mentionNoun(total)}</div>
+    ${lines.join("")}
+    <div class="mention-tip-foot">${more > 0 ? `${more} more. ` : ""}Click to read ${total === 1 ? "it" : "all " + total}.</div>
   `;
   tip.style.display = "block";
   const rect = button.getBoundingClientRect();
@@ -968,17 +999,6 @@ function hideMentionTip() {
   if (tip) tip.style.display = "none";
 }
 
-function mentionTrend(counts) {
-  const years = state.mentions.data.years;
-  const first = mentionValue(counts, years[0]);
-  const last = mentionValue(counts, years[years.length - 1]);
-  if (first === 0 && last === 0) return `<div class="mention-trend is-flat">–</div>`;
-  if (first === 0) return `<div class="mention-trend">new</div>`;
-  const change = Math.round(((last - first) / first) * 100);
-  const label = change > 0 ? `+${change}%` : change < 0 ? `−${Math.abs(change)}%` : "0%";
-  return `<div class="mention-trend ${change < 0 ? "is-down" : ""}">${label}</div>`;
-}
-
 function renderMentionsSidebar() {
   const m = state.mentions;
   sidebarEl.innerHTML = `
@@ -987,11 +1007,15 @@ function renderMentionsSidebar() {
       <input id="mention-query" type="search" value="${escapeAttr(m.query)}" placeholder="">
     </div>
     <div class="filter-group">
-      <label>Show</label>
+      <label>Count</label>
       <div class="segmented">
-        <button type="button" class="segment ${m.measure === "count" ? "is-active" : ""}" data-mention-measure="count">Mentions</button>
-        <button type="button" class="segment ${m.measure === "rate" ? "is-active" : ""}" data-mention-measure="rate">Per 10,000 words</button>
+        <button type="button" class="segment ${m.measure === "count" ? "is-active" : ""}" data-mention-measure="count" title="Every time a word appears in the book">Mentions</button>
+        <button type="button" class="segment ${m.measure === "proposals" ? "is-active" : ""}" data-mention-measure="proposals" title="Proposals that contain a word, counted once each">Proposals</button>
       </div>
+      <label class="inline-check mention-adjust" title="${m.measure === "proposals" ? "Show as a share of that year's proposals" : "Show per 10,000 words in the book"}">
+        <input id="mention-adjust" type="checkbox" ${m.adjust ? "checked" : ""}>
+        <span>${m.measure === "proposals" ? "As % of the year's proposals" : "Per 10,000 words"}</span>
+      </label>
     </div>
     <div class="filter-group">
       <button class="utility-button" type="button" id="mention-expand">${Object.values(m.open).some(Boolean) ? "Collapse all" : "Expand all"}</button>
@@ -1007,6 +1031,10 @@ function renderMentionsSidebar() {
       renderMentionsSidebar();
       renderMentionsView();
     });
+  });
+  sidebarEl.querySelector("#mention-adjust").addEventListener("change", (event) => {
+    m.adjust = event.target.checked;
+    renderMentionsView();
   });
   sidebarEl.querySelector("#mention-expand").addEventListener("click", () => {
     const anyOpen = Object.values(m.open).some(Boolean);
@@ -1028,52 +1056,59 @@ function renderMentionsView() {
   }
   const data = m.data;
   const years = data.years;
+  const latest = years[years.length - 1];
+  // highest first in the most recent book; ties fall back to the five-year total
+  const rank = (a, b) => mentionValue(b, latest) - mentionValue(a, latest)
+    || years.reduce((sum, year) => sum + mentionValue(b, year) - mentionValue(a, year), 0);
   const query = m.query.trim().toLowerCase();
   const rows = [];
-  data.groups.forEach((group) => {
+  [...data.groups].sort(rank).forEach((group) => {
     const groupHit = !query || group.name.toLowerCase().includes(query);
-    const terms = group.terms.filter((term) => groupHit || term.label.toLowerCase().includes(query));
+    const terms = group.terms.filter((term) => groupHit || term.label.toLowerCase().includes(query)).sort(rank);
     if (!groupHit && !terms.length) return;
     const open = Boolean(m.open[group.id]) || (query && !group.name.toLowerCase().includes(query));
-    const groupMax = Math.max(...years.map((year) => mentionValue(group.counts, year)));
+    const groupMax = Math.max(...years.map((year) => mentionValue(group, year)));
     rows.push(`
       <div class="mention-row is-group">
         <button class="mention-name" type="button" data-mention-toggle="${escapeAttr(group.id)}" aria-expanded="${open}">
           <span class="mention-caret">${open ? "▾" : "▸"}</span>${escapeHtml(group.name)}
         </button>
         ${years.map((year) => mentionCell(group, year, groupMax, `data-mention-group="${escapeAttr(group.id)}"`)).join("")}
-        ${mentionTrend(group.counts)}
+        ${mentionSpark(group, groupMax)}
       </div>`);
     if (open) {
       terms.forEach((term) => {
-        const termMax = Math.max(...years.map((year) => mentionValue(term.counts, year)));
+        const termMax = Math.max(...years.map((year) => mentionValue(term, year)));
         rows.push(`
           <div class="mention-row is-term">
             <div class="mention-name">${escapeHtml(term.label)}</div>
             ${years.map((year) => mentionCell(term, year, termMax, `data-mention-group="${escapeAttr(group.id)}" data-mention-term="${escapeAttr(term.label)}"`)).join("")}
-            ${mentionTrend(term.counts)}
+            ${mentionSpark(term, termMax)}
           </div>`);
       });
     }
   });
 
+  const proposalsMode = m.measure === "proposals";
   contentEl.innerHTML = `
     <div class="view-header">
       <div>
         <h2>Mentions <span class="view-count">${data.groups.length} groups</span></h2>
-        <p class="view-note">How often the words each group would search for appear in each book. Hover over a number for a taste; click it to read every mention.</p>
+        <p class="view-note">${proposalsMode
+          ? "Proposals in each book that contain the words each group would search for, counted once each. Hover over a number for a taste; click it to see them all."
+          : "How often the words each group would search for appear in each book. Hover over a number for a taste; click it to read every mention."}</p>
       </div>
     </div>
     <div class="dense-table mention-table">
       <div class="mention-row mention-head">
         <div>Group</div>
-        ${years.map((year) => `<div class="mention-year" title="${Number(data.book_words[year]).toLocaleString()} words searched in the ${year} book (contents and end notes left out)">’${year.slice(2)}</div>`).join("")}
-        <div class="mention-year" title="Change from ${years[0]} to ${years[years.length - 1]}">’${years[0].slice(2)}–’${years[years.length - 1].slice(2)}</div>
+        ${years.map((year) => `<div class="mention-year ${year === latest ? "is-sorted" : ""}" title="${Number(data.book_words[year]).toLocaleString()} words searched in the ${year} book (contents and end notes left out); ${data.proposal_totals[year]} proposals">’${year.slice(2)}${year === latest ? " ↓" : ""}</div>`).join("")}
+        <div class="mention-year">Trend</div>
       </div>
       ${rows.join("") || `<div class="empty-state">No group or word matches.</div>`}
       <div class="mention-row mention-foot">
-        <div>Words in the book</div>
-        ${years.map((year) => `<div class="mention-year">${Math.round(data.book_words[year] / 1000)}k</div>`).join("")}
+        <div>${proposalsMode ? "Proposals in the book" : "Words in the book"}</div>
+        ${years.map((year) => `<div class="mention-year">${proposalsMode ? data.proposal_totals[year] : Math.round(data.book_words[year] / 1000) + "k"}</div>`).join("")}
         <div></div>
       </div>
     </div>
@@ -1097,7 +1132,7 @@ function renderMentionsView() {
 
 async function openMentions(groupId, termLabel, year) {
   const m = state.mentions;
-  m.selected = { groupId, termLabel, year };
+  m.selected = { groupId, termLabel, year, measure: m.measure };
   state.modalHistory = [];
   state.modalType = "mentions";
   state.modalOpen = true;
@@ -1118,34 +1153,64 @@ function renderMentionsDetail() {
     detailEl.innerHTML = `<div class="detail-empty"><p>Select a number to read its mentions.</p></div>`;
     return;
   }
+  const proposalsMode = selected.measure === "proposals";
   const terms = group.terms.filter((term) => !selected.termLabel || term.label === selected.termLabel);
+  const row = selected.termLabel ? terms[0] : group;
   const hits = m.hits[selected.year];
-  const total = selected.termLabel ? terms[0].counts[selected.year] : group.counts[selected.year];
+  const total = proposalsMode ? row.proposals[selected.year] : row.counts[selected.year];
   const byId = hits ? new Map(state.data.commitments.map((item) => [item.id, item])) : null;
-  const blocks = !hits ? `<p class="view-note">Loading…</p>` : terms.map((term) => {
-    const list = hits[`${group.id}|${term.label}`] || [];
-    if (!list.length) return "";
-    return `
+  let blocks = `<p class="view-note">Loading…</p>`;
+  if (hits && proposalsMode) {
+    // one line per proposal: its title, how many times the words appear in it, and the first passage
+    const merged = new Map();
+    terms.forEach((term) => {
+      (hits.__proposals?.[`${group.id}|${term.label}`] || []).forEach(([id, n, left, match, right]) => {
+        const entry = merged.get(id) || { id, n: 0, left, match, right };
+        entry.n += n;
+        merged.set(id, entry);
+      });
+    });
+    const list = [...merged.values()].sort((a, b) => b.n - a.n);
+    blocks = `
       <div class="detail-block">
-        <h3>${escapeHtml(term.label)} <span class="view-count">${list.length}</span></h3>
         <ul class="mention-hits">
-          ${list.map((hit) => {
-            const item = hit.id ? byId.get(hit.id) : null;
+          ${list.map((entry) => {
+            const item = byId.get(entry.id);
             return `<li>
-              <span class="mention-page">p. ${hit.p}</span>
-              <span class="mention-snippet">${escapeHtml(hit.l)}<mark>${escapeHtml(hit.m)}</mark>${escapeHtml(hit.r)}</span>
-              ${item ? `<button class="inline-link mention-source" type="button" data-jump-commitment="${escapeAttr(item.id)}">${escapeHtml(item.title)}</button>` : ""}
+              <span class="mention-page">${entry.n}×</span>
+              <button class="inline-link mention-proposal" type="button" data-jump-commitment="${escapeAttr(entry.id)}">${escapeHtml(item?.title || entry.id)}</button>
+              <span class="mention-snippet is-sub">…${escapeHtml(entry.left)}<mark>${escapeHtml(entry.match)}</mark>${escapeHtml(entry.right)}…</span>
             </li>`;
           }).join("")}
         </ul>
       </div>`;
-  }).join("");
+  } else if (hits) {
+    blocks = terms.map((term) => {
+      const list = hits[`${group.id}|${term.label}`] || [];
+      if (!list.length) return "";
+      return `
+        <div class="detail-block">
+          <h3>${escapeHtml(term.label)} <span class="view-count">${list.length}</span></h3>
+          <ul class="mention-hits">
+            ${list.map((hit) => {
+              const item = hit.id ? byId.get(hit.id) : null;
+              return `<li>
+                <span class="mention-page">p. ${hit.p}</span>
+                <span class="mention-snippet">${escapeHtml(hit.l)}<mark>${escapeHtml(hit.m)}</mark>${escapeHtml(hit.r)}</span>
+                ${item ? `<button class="inline-link mention-source" type="button" data-jump-commitment="${escapeAttr(item.id)}">${escapeHtml(item.title)}</button>` : ""}
+              </li>`;
+            }).join("")}
+          </ul>
+        </div>`;
+    }).join("");
+  }
 
+  const noun = proposalsMode ? (total === 1 ? "proposal" : "proposals") : (total === 1 ? "mention" : "mentions");
   detailEl.innerHTML = `
     ${renderModalToolbar()}
     <div class="meta-line">
       <span class="meta-pill blue">${escapeHtml(selected.year)}</span>
-      <span class="meta-pill">${total} mention${total === 1 ? "" : "s"}</span>
+      <span class="meta-pill">${total} ${noun}</span>
     </div>
     <h2 class="detail-title" id="detail-modal-title">${escapeHtml(selected.termLabel ? `${group.name}: ${selected.termLabel}` : group.name)}</h2>
     ${blocks}

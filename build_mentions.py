@@ -143,16 +143,24 @@ def main():
     summary = {"years": YEARS, "book_words": {}, "book_pages": {}, "groups": []}
     counts = {}  # (group id, term label or None) -> {year: n}
     samples = {}  # (group id, term label or None) -> {year: [[before, match, after], ...]}, a taste for the hover box
+    proposal_counts, proposal_samples = {}, {}
+    all_items = json.loads((OUT / "site-data.json").read_text())["commitments"]
+    summary["proposal_totals"] = {}
     flat = []
     for year in YEARS:
         pages, contents_start, notes_start = book_pages(year)
         summary["book_words"][year] = sum(len(text.split()) for _, text in pages)
         summary["book_pages"][year] = len(pages)
         by_page = item_lookup(year)
+        items = [item for item in all_items if str(item["year"]) == year]
+        item_text = {item["id"]: re.sub(r"\s+", " ", item["title"] + ". " + (item.get("commitment_text") or "")) for item in items}
+        summary["proposal_totals"][year] = len(items)
         hits = {}
+        in_proposals = {}
         for group, terms in groups:
             spans_seen = []
             group_hits = []
+            group_found = []
             for label, pattern in terms:
                 term_hits = []
                 for page, text in pages:
@@ -176,7 +184,21 @@ def main():
                 samples.setdefault((group["id"], label), {})[year] = taste(term_hits, 3)
                 group_hits.append(term_hits)
                 hits[group["id"] + "|" + label] = term_hits
-                flat.append({"year": year, "group": group["name"], "term": label, "mentions": len(term_hits)})
+                # proposals: each commitment whose title or text holds the word, counted once however often it appears
+                found = []
+                for item in items:
+                    text = item_text[item["id"]]
+                    matches = [m for m in pattern.finditer(text) if m.end() > m.start()]
+                    if not matches:
+                        continue
+                    first = matches[0]
+                    found.append([item["id"], len(matches), text[max(0, first.start() - SNIPPET):first.start()], first.group(0), text[first.end():first.end() + SNIPPET]])
+                found.sort(key=lambda row: -row[1])
+                in_proposals[group["id"] + "|" + label] = found
+                proposal_counts.setdefault((group["id"], label), {})[year] = len(found)
+                proposal_samples.setdefault((group["id"], label), {})[year] = [row[0] for row in found[:3]]
+                group_found.append(found)
+                flat.append({"year": year, "group": group["name"], "term": label, "mentions": len(term_hits), "proposals": len(found)})
             # group total counts each stretch of text once, even if two terms overlap on it
             spans_seen.sort()
             total, last = 0, (None, -1)
@@ -191,6 +213,13 @@ def main():
             ordered = sorted((h for h in group_hits if h), key=len, reverse=True)
             mixed = [h[i] for i in range(3) for h in ordered if i < len(h)]
             samples.setdefault((group["id"], None), {})[year] = taste(mixed, 3, spread=False)
+            merged = {}
+            for found in group_found:
+                for row in found:
+                    merged[row[0]] = merged.get(row[0], 0) + row[1]
+            proposal_counts.setdefault((group["id"], None), {})[year] = len(merged)
+            proposal_samples.setdefault((group["id"], None), {})[year] = sorted(merged, key=lambda key: -merged[key])[:3]
+        hits["__proposals"] = in_proposals
         (OUT / f"mentions-hits-{year}.json").write_text(json.dumps(hits, ensure_ascii=False, separators=(",", ":")))
         print(f"{year}: pages searched {len(pages)} (contents p.{contents_start[0]}-{contents_start[1]} and end notes from p.{notes_start} left out), words {summary['book_words'][year]:,}")
 
@@ -200,11 +229,19 @@ def main():
             "name": group["name"],
             "counts": counts[(group["id"], None)],
             "samples": samples[(group["id"], None)],
-            "terms": [{"label": label, "counts": counts[(group["id"], label)], "samples": samples[(group["id"], label)]} for label, _ in terms],
+            "proposals": proposal_counts[(group["id"], None)],
+            "proposal_samples": proposal_samples[(group["id"], None)],
+            "terms": [{
+                "label": label,
+                "counts": counts[(group["id"], label)],
+                "samples": samples[(group["id"], label)],
+                "proposals": proposal_counts[(group["id"], label)],
+                "proposal_samples": proposal_samples[(group["id"], label)],
+            } for label, _ in terms],
         })
     (OUT / "mentions.json").write_text(json.dumps(summary, ensure_ascii=False, separators=(",", ":")))
     with open(ROOT / "mentions-by-term.csv", "w", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=["year", "group", "term", "mentions"])
+        writer = csv.DictWriter(handle, fieldnames=["year", "group", "term", "mentions", "proposals"])
         writer.writeheader()
         writer.writerows(flat)
     print("Wrote site/data/mentions.json, mentions-hits-YEAR.json and mentions-by-term.csv")

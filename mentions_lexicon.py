@@ -111,7 +111,7 @@ GROUPS = [
             ("Native American / Native", w(r"Native Americans?|Native (?:nations?|peoples?|communit(?:y|ies)|students?|lands?|New Yorkers)|American Indians?|Indian (?:Nations?|Country|Law|Child Welfare)"), "cs"),
             ("tribe / tribal", w(r"tribes?|tribal"), ""),
             ("nation / nations (as governments)", w(r"(?:Indian|Native|Tribal|Indigenous|Sovereign) Nations?|Nations? (?:of New York|territor\w+)|nation-to-nation|sovereign\w*"), ""),
-            ("named nations", w(r"Seneca Nation|Senecas?(?! Falls)(?! Lake)(?! County)(?! Park)(?! River)|Haudenosaunee|Iroquois|Onondaga Nation|Mohawks?(?! Valley)(?! River)(?! Harbor)|Oneida (?:Indian )?Nation|Cayuga Nation|Tuscarora|Tonawanda (?:Band|Seneca)|Shinnecock|Unkechaug|Akwesasne|St\. Regis"), "cs"),
+            ("named nations", w(r"Seneca Nation|Seneca (?:people|territor\w+)|Haudenosaunee|Iroquois|Onondaga Nation|Mohawk (?:Nation|people|Tribe|territor\w+|communit\w+)|Oneida (?:Indian )?Nation|Cayuga Nation|Tuscarora|Tonawanda (?:Band|Seneca)|Shinnecock|Unkechaug|Akwesasne|St\. Regis"), "cs"),
             ("Indigenous Peoples' Day / mascots / repatriation", w(r"Indigenous Peoples[’']? Day|mascots?|repatriat\w+|ancestral"), ""),
         ],
     },
