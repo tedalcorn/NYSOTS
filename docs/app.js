@@ -6,6 +6,7 @@ const state = {
   modalOpen: false,
   modalType: "commitment",
   modalHistory: [],
+  mentions: { data: null, measure: "count", open: {}, query: "", selected: null, hits: {} },
   filters: {
     query: "",
     includeFullText: false,
@@ -148,6 +149,10 @@ function render() {
 }
 
 function renderSidebar() {
+  if (state.view === "mentions") {
+    renderMentionsSidebar();
+    return;
+  }
   const years = [...new Set(state.data.commitments.map((item) => item.year))].sort();
   const agencies = state.data.agencies.map((item) => item.name);
   const themes = state.data.themes.map((item) => item.label);
@@ -235,6 +240,9 @@ function renderContent() {
       break;
     case "themes":
       renderThemesView();
+      break;
+    case "mentions":
+      renderMentionsView();
       break;
     default:
       renderCommitmentsView();
@@ -418,6 +426,10 @@ function renderBarRow(label, value, max) {
 }
 
 function renderDetail() {
+  if (state.modalType === "mentions") {
+    renderMentionsDetail();
+    return;
+  }
   if (state.modalType === "agency") {
     renderAgencyDetail();
     return;
@@ -535,7 +547,7 @@ function renderAgencyDetail() {
 function renderModalState() {
   modalShellEl.classList.toggle("is-open", state.modalOpen);
   modalShellEl.setAttribute("aria-hidden", state.modalOpen ? "false" : "true");
-  modalShellEl.querySelector(".detail-modal").classList.toggle("is-wide", state.modalType === "agency");
+  modalShellEl.querySelector(".detail-modal").classList.toggle("is-wide", state.modalType === "agency" || state.modalType === "mentions");
   document.body.style.overflow = state.modalOpen ? "hidden" : "";
 }
 
@@ -884,6 +896,264 @@ function highlightEscapedText(text, highlights) {
     escaped = escaped.replace(new RegExp(escapeRegExp(escapedPhrase), "g"), `<mark>${escapedPhrase}</mark>`);
   }
   return escaped;
+}
+
+// ---------- Mentions: how often each constituency's search words appear in each book ----------
+
+async function loadMentions() {
+  if (state.mentions.data) return state.mentions.data;
+  const response = await fetch(`./data/mentions.json?v=${MENTIONS_VERSION}`);
+  state.mentions.data = await response.json();
+  return state.mentions.data;
+}
+
+const MENTIONS_VERSION = "20261207b";
+
+function mentionValue(counts, year) {
+  const data = state.mentions.data;
+  const count = counts[year] || 0;
+  if (state.mentions.measure === "rate") return (count / data.book_words[year]) * 10000;
+  return count;
+}
+
+function formatMentionValue(value) {
+  if (state.mentions.measure === "rate") return value === 0 ? "0" : value < 10 ? value.toFixed(1) : String(Math.round(value));
+  return String(value);
+}
+
+// One rule for shading everywhere on this tab: darker blue = more, within the row. Zero is left blank.
+function mentionCell(row, year, rowMax, attrs) {
+  const counts = row.counts;
+  const value = mentionValue(counts, year);
+  const share = rowMax > 0 ? value / rowMax : 0;
+  const alpha = value === 0 ? 0 : 0.08 + 0.62 * share;
+  const style = `background: rgba(18, 61, 111, ${alpha.toFixed(3)}); color: ${alpha > 0.42 ? "#fff" : "inherit"};`;
+  if (!(counts[year] > 0)) return `<div class="mention-cell is-zero" title="No mentions in the ${year} book">0</div>`;
+  return `<button class="mention-cell" type="button" style="${style}" aria-label="${counts[year]} mentions in the ${year} book. Click to read them." ${attrs} data-mention-year="${year}">${formatMentionValue(value)}</button>`;
+}
+
+// Hover box: a taste of the mentions behind a number, each passage trimmed with ellipses.
+function showMentionTip(button) {
+  const data = state.mentions.data;
+  const group = data.groups.find((item) => item.id === button.dataset.mentionGroup);
+  const row = button.dataset.mentionTerm ? group.terms.find((term) => term.label === button.dataset.mentionTerm) : group;
+  const year = button.dataset.mentionYear;
+  const samples = row.samples?.[year] || [];
+  const total = row.counts[year];
+  let tip = document.getElementById("mention-tip");
+  if (!tip) {
+    tip = document.createElement("div");
+    tip.id = "mention-tip";
+    tip.className = "mention-tip";
+    document.body.appendChild(tip);
+  }
+  const more = total - samples.length;
+  tip.innerHTML = `
+    <div class="mention-tip-head">${escapeHtml(button.dataset.mentionTerm || group.name)} · ${escapeHtml(year)}</div>
+    ${samples.map((sample) => `<p>…${escapeHtml(sample[0])}<mark>${escapeHtml(sample[1])}</mark>${escapeHtml(sample[2])}…</p>`).join("")}
+    <div class="mention-tip-foot">${more > 0 ? `${more} more. ` : ""}Click to read ${total === 1 ? "it" : "all " + total} in full.</div>
+  `;
+  tip.style.display = "block";
+  const rect = button.getBoundingClientRect();
+  const width = Math.min(360, window.innerWidth - 16);
+  tip.style.width = `${width}px`;
+  const left = Math.min(Math.max(8, rect.left + rect.width / 2 - width / 2), window.innerWidth - width - 8);
+  tip.style.left = `${left + window.scrollX}px`;
+  const below = rect.bottom + 8 + tip.offsetHeight < window.innerHeight;
+  tip.style.top = `${(below ? rect.bottom + 8 : Math.max(8, rect.top - tip.offsetHeight - 8)) + window.scrollY}px`;
+}
+
+function hideMentionTip() {
+  const tip = document.getElementById("mention-tip");
+  if (tip) tip.style.display = "none";
+}
+
+function mentionTrend(counts) {
+  const years = state.mentions.data.years;
+  const first = mentionValue(counts, years[0]);
+  const last = mentionValue(counts, years[years.length - 1]);
+  if (first === 0 && last === 0) return `<div class="mention-trend is-flat">–</div>`;
+  if (first === 0) return `<div class="mention-trend">new</div>`;
+  const change = Math.round(((last - first) / first) * 100);
+  const label = change > 0 ? `+${change}%` : change < 0 ? `−${Math.abs(change)}%` : "0%";
+  return `<div class="mention-trend ${change < 0 ? "is-down" : ""}">${label}</div>`;
+}
+
+function renderMentionsSidebar() {
+  const m = state.mentions;
+  sidebarEl.innerHTML = `
+    <div class="filter-group">
+      <label for="mention-query">Find a word or group</label>
+      <input id="mention-query" type="search" value="${escapeAttr(m.query)}" placeholder="">
+    </div>
+    <div class="filter-group">
+      <label>Show</label>
+      <div class="segmented">
+        <button type="button" class="segment ${m.measure === "count" ? "is-active" : ""}" data-mention-measure="count">Mentions</button>
+        <button type="button" class="segment ${m.measure === "rate" ? "is-active" : ""}" data-mention-measure="rate">Per 10,000 words</button>
+      </div>
+    </div>
+    <div class="filter-group">
+      <button class="utility-button" type="button" id="mention-expand">${Object.values(m.open).some(Boolean) ? "Collapse all" : "Expand all"}</button>
+    </div>
+  `;
+  sidebarEl.querySelector("#mention-query").addEventListener("input", (event) => {
+    m.query = event.target.value;
+    renderMentionsView();
+  });
+  sidebarEl.querySelectorAll("[data-mention-measure]").forEach((button) => {
+    button.addEventListener("click", () => {
+      m.measure = button.dataset.mentionMeasure;
+      renderMentionsSidebar();
+      renderMentionsView();
+    });
+  });
+  sidebarEl.querySelector("#mention-expand").addEventListener("click", () => {
+    const anyOpen = Object.values(m.open).some(Boolean);
+    m.open = {};
+    if (!anyOpen && m.data) m.data.groups.forEach((group) => { m.open[group.id] = true; });
+    renderMentionsSidebar();
+    renderMentionsView();
+  });
+}
+
+function renderMentionsView() {
+  hideMentionTip();
+  const m = state.mentions;
+  if (!m.data) {
+    contentEl.innerHTML = `<div class="empty-state">Loading mentions…</div>`;
+    loadMentions().then(() => { if (state.view === "mentions") { renderMentionsSidebar(); renderMentionsView(); } })
+      .catch((error) => { contentEl.innerHTML = `<div class="empty-state">Could not load mentions. ${escapeHtml(error.message)}</div>`; });
+    return;
+  }
+  const data = m.data;
+  const years = data.years;
+  const query = m.query.trim().toLowerCase();
+  const rows = [];
+  data.groups.forEach((group) => {
+    const groupHit = !query || group.name.toLowerCase().includes(query);
+    const terms = group.terms.filter((term) => groupHit || term.label.toLowerCase().includes(query));
+    if (!groupHit && !terms.length) return;
+    const open = Boolean(m.open[group.id]) || (query && !group.name.toLowerCase().includes(query));
+    const groupMax = Math.max(...years.map((year) => mentionValue(group.counts, year)));
+    rows.push(`
+      <div class="mention-row is-group">
+        <button class="mention-name" type="button" data-mention-toggle="${escapeAttr(group.id)}" aria-expanded="${open}">
+          <span class="mention-caret">${open ? "▾" : "▸"}</span>${escapeHtml(group.name)}
+        </button>
+        ${years.map((year) => mentionCell(group, year, groupMax, `data-mention-group="${escapeAttr(group.id)}"`)).join("")}
+        ${mentionTrend(group.counts)}
+      </div>`);
+    if (open) {
+      terms.forEach((term) => {
+        const termMax = Math.max(...years.map((year) => mentionValue(term.counts, year)));
+        rows.push(`
+          <div class="mention-row is-term">
+            <div class="mention-name">${escapeHtml(term.label)}</div>
+            ${years.map((year) => mentionCell(term, year, termMax, `data-mention-group="${escapeAttr(group.id)}" data-mention-term="${escapeAttr(term.label)}"`)).join("")}
+            ${mentionTrend(term.counts)}
+          </div>`);
+      });
+    }
+  });
+
+  contentEl.innerHTML = `
+    <div class="view-header">
+      <div>
+        <h2>Mentions <span class="view-count">${data.groups.length} groups</span></h2>
+        <p class="view-note">How often the words each group would search for appear in each book. Hover over a number for a taste; click it to read every mention.</p>
+      </div>
+    </div>
+    <div class="dense-table mention-table">
+      <div class="mention-row mention-head">
+        <div>Group</div>
+        ${years.map((year) => `<div class="mention-year" title="${Number(data.book_words[year]).toLocaleString()} words searched in the ${year} book (contents and end notes left out)">’${year.slice(2)}</div>`).join("")}
+        <div class="mention-year" title="Change from ${years[0]} to ${years[years.length - 1]}">’${years[0].slice(2)}–’${years[years.length - 1].slice(2)}</div>
+      </div>
+      ${rows.join("") || `<div class="empty-state">No group or word matches.</div>`}
+      <div class="mention-row mention-foot">
+        <div>Words in the book</div>
+        ${years.map((year) => `<div class="mention-year">${Math.round(data.book_words[year] / 1000)}k</div>`).join("")}
+        <div></div>
+      </div>
+    </div>
+  `;
+
+  contentEl.querySelectorAll("[data-mention-toggle]").forEach((button) => {
+    button.addEventListener("click", () => {
+      m.open[button.dataset.mentionToggle] = !m.open[button.dataset.mentionToggle];
+      renderMentionsSidebar();
+      renderMentionsView();
+    });
+  });
+  contentEl.querySelectorAll("[data-mention-year]").forEach((button) => {
+    button.addEventListener("click", () => { hideMentionTip(); openMentions(button.dataset.mentionGroup, button.dataset.mentionTerm || null, button.dataset.mentionYear); });
+    button.addEventListener("mouseenter", () => showMentionTip(button));
+    button.addEventListener("focus", () => showMentionTip(button));
+    button.addEventListener("mouseleave", hideMentionTip);
+    button.addEventListener("blur", hideMentionTip);
+  });
+}
+
+async function openMentions(groupId, termLabel, year) {
+  const m = state.mentions;
+  m.selected = { groupId, termLabel, year };
+  state.modalHistory = [];
+  state.modalType = "mentions";
+  state.modalOpen = true;
+  renderDetail();
+  renderModalState();
+  if (!m.hits[year]) {
+    const response = await fetch(`./data/mentions-hits-${year}.json?v=${MENTIONS_VERSION}`);
+    m.hits[year] = await response.json();
+    if (state.modalType === "mentions" && m.selected?.year === year) renderDetail();
+  }
+}
+
+function renderMentionsDetail() {
+  const m = state.mentions;
+  const selected = m.selected;
+  const group = m.data?.groups.find((item) => item.id === selected?.groupId);
+  if (!selected || !group) {
+    detailEl.innerHTML = `<div class="detail-empty"><p>Select a number to read its mentions.</p></div>`;
+    return;
+  }
+  const terms = group.terms.filter((term) => !selected.termLabel || term.label === selected.termLabel);
+  const hits = m.hits[selected.year];
+  const total = selected.termLabel ? terms[0].counts[selected.year] : group.counts[selected.year];
+  const byId = hits ? new Map(state.data.commitments.map((item) => [item.id, item])) : null;
+  const blocks = !hits ? `<p class="view-note">Loading…</p>` : terms.map((term) => {
+    const list = hits[`${group.id}|${term.label}`] || [];
+    if (!list.length) return "";
+    return `
+      <div class="detail-block">
+        <h3>${escapeHtml(term.label)} <span class="view-count">${list.length}</span></h3>
+        <ul class="mention-hits">
+          ${list.map((hit) => {
+            const item = hit.id ? byId.get(hit.id) : null;
+            return `<li>
+              <span class="mention-page">p. ${hit.p}</span>
+              <span class="mention-snippet">${escapeHtml(hit.l)}<mark>${escapeHtml(hit.m)}</mark>${escapeHtml(hit.r)}</span>
+              ${item ? `<button class="inline-link mention-source" type="button" data-jump-commitment="${escapeAttr(item.id)}">${escapeHtml(item.title)}</button>` : ""}
+            </li>`;
+          }).join("")}
+        </ul>
+      </div>`;
+  }).join("");
+
+  detailEl.innerHTML = `
+    ${renderModalToolbar()}
+    <div class="meta-line">
+      <span class="meta-pill blue">${escapeHtml(selected.year)}</span>
+      <span class="meta-pill">${total} mention${total === 1 ? "" : "s"}</span>
+    </div>
+    <h2 class="detail-title" id="detail-modal-title">${escapeHtml(selected.termLabel ? `${group.name}: ${selected.termLabel}` : group.name)}</h2>
+    ${blocks}
+  `;
+  detailEl.querySelectorAll("[data-jump-commitment]").forEach((button) => {
+    button.addEventListener("click", () => openCommitment(button.dataset.jumpCommitment, { preserve: true }));
+  });
+  bindDetailEvents();
 }
 
 init().catch((error) => {

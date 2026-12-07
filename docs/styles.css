@@ -890,3 +890,199 @@ h1 {
   font-size: 0.8rem;
   color: var(--muted);
 }
+
+/* Mentions tab. One shading rule: darker blue = more mentions, relative to the row's own peak. */
+.mention-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) repeat(5, 3.6rem) 4.4rem;
+  gap: 0.3rem;
+  align-items: center;
+  padding: 0.22rem 0.9rem;
+  border-bottom: 1px solid rgba(18, 61, 111, 0.07);
+}
+
+.mention-head,
+.mention-foot {
+  padding: 0.72rem 0.9rem;
+  background: #eef4fa;
+  color: var(--muted);
+  font-size: 0.73rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.mention-foot {
+  border-bottom: 0;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 0.8rem;
+}
+
+.mention-year,
+.mention-trend {
+  text-align: center;
+}
+
+.mention-row.is-group .mention-name {
+  font-weight: 600;
+  color: var(--ink);
+  background: none;
+  border: 0;
+  padding: 0.3rem 0;
+  text-align: left;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mention-caret {
+  display: inline-block;
+  width: 1.1rem;
+  color: var(--muted);
+}
+
+.mention-row.is-term {
+  background: #fbfcfe;
+  font-size: 0.9rem;
+}
+
+.mention-row.is-term .mention-name {
+  padding-left: 1.6rem;
+  color: var(--muted);
+}
+
+.mention-cell {
+  display: block;
+  width: 100%;
+  padding: 0.34rem 0;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  cursor: pointer;
+}
+
+.mention-cell:hover {
+  outline: 2px solid var(--ny-gold);
+}
+
+.mention-cell.is-zero {
+  color: #b3bcc7;
+  cursor: default;
+}
+
+.mention-trend {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.85rem;
+  color: var(--ny-blue);
+}
+
+.mention-trend.is-down {
+  color: #b4530a;
+}
+
+.mention-trend.is-flat {
+  color: #b3bcc7;
+}
+
+.segmented {
+  display: flex;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.segment {
+  flex: 1;
+  padding: 0.5rem 0.4rem;
+  border: 0;
+  background: var(--white);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.segment.is-active {
+  background: var(--ny-blue);
+  color: #fff;
+}
+
+.mention-hits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.mention-hits li {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(0, 1fr);
+  gap: 0.15rem 0.6rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid rgba(18, 61, 111, 0.08);
+}
+
+.mention-page {
+  color: var(--muted);
+  font-size: 0.8rem;
+  padding-top: 0.15rem;
+}
+
+.mention-snippet mark {
+  background: #f6e7c1;
+  padding: 0 0.1rem;
+}
+
+.mention-source {
+  grid-column: 2;
+  justify-self: start;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+@media (max-width: 720px) {
+  .mention-row {
+    grid-template-columns: minmax(0, 1fr) repeat(5, 2.3rem) 3rem;
+    gap: 0.15rem;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.82rem;
+  }
+
+  .mention-head {
+    letter-spacing: 0;
+    font-size: 0.7rem;
+  }
+
+  .mention-row.is-term .mention-name {
+    padding-left: 1.1rem;
+  }
+}
+
+.mention-tip {
+  position: absolute;
+  z-index: 40;
+  display: none;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid rgba(18, 61, 111, 0.18);
+  border-radius: 12px;
+  background: var(--white);
+  box-shadow: 0 14px 34px rgba(10, 28, 54, 0.2);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  pointer-events: none;
+}
+
+.mention-tip p {
+  margin: 0.35rem 0;
+}
+
+.mention-tip mark {
+  background: #f6e7c1;
+  padding: 0 0.1rem;
+}
+
+.mention-tip-head,
+.mention-tip-foot {
+  color: var(--muted);
+  font-size: 0.75rem;
+}

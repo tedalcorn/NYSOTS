@@ -43,6 +43,10 @@ Completeness check:
 - Lead agencies are marked `named` (the proposal names the agency) or `inferred` (a guess from the proposal's subject
   or chapter). Inferred leads appear in italics on the site.
 
+Mentions tab:
+- `python3 build_mentions.py` counts constituency search words (defined in `mentions_lexicon.py`) in each book and
+  writes `site/data/mentions.json` and `site/data/mentions-hits-YEAR.json`.
+
 Preview workflow:
 - Rebuild analysis data: `python3 build_analysis_outputs.py`
 - Rebuild site data: `python3 build_site_data.py`

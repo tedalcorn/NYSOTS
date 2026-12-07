@@ -71,3 +71,21 @@ Completeness fixes and agency provenance, 2026-12-02 (commit c6fee31 plus a foll
   (bump `?v=` in index.html when app.js or styles.css change; now 20261202).
 - Adding a new year: no page range to maintain for the check. Add the book to `toc_structure.BOOKS` (and to
   `NESTED_CONTENTS` if its contents nest proposals under group headings) and to the generator and extract configs.
+
+Mentions tab, 2026-12-07:
+- Purpose: people search the SOTS book for their constituency's words (LGBTQ, Indigenous, union, Black). The tab
+  counts those words in each book, by group and by word, 2022-2026, and lets a reader open every mention in context.
+- `mentions_lexicon.py` holds the groups and words (37 groups, about 215 word patterns; each faith tradition is its own group, alongside a "faith in general" group). To add a group or word, edit
+  it and run `python3 build_mentions.py`, then copy `site/data/mentions*.json` to `docs/data/`. Exclusions for
+  other meanings ("credit union", "Cooper Union", "state in the union", "digital citizenship") sit beside each word.
+- `build_mentions.py` reads the book PDFs (`pdftotext -layout`), not the inventory, so forewords, chapter
+  introductions and sidebars count. Left out: contents pages (found by their look) and end notes (citations).
+  A word hyphenated across a line break is rejoined; a real compound keeps its hyphen, decided by the book's own
+  vocabulary. Run it after `build_site_data.py`: it uses site-data.json to link a mention to its commitment.
+- Outputs: `site/data/mentions.json` (counts, words per book), `site/data/mentions-hits-YEAR.json` (every mention with
+  page and snippet, fetched when a cell is clicked), `mentions-by-term.csv`.
+- A group total counts a stretch of text once even if two of its words overlap there.
+- The books differ in length (2022 about 56,000 words searched, 2025 about 32,000), so raw counts fall for almost
+  every group after 2022. The tab's "Per 10,000 words" switch corrects for that.
+- Not hand-audited: the word patterns were spot-checked in context, not read hit by hit. Broad words (families,
+  business, students, equity, diverse) include general uses.
