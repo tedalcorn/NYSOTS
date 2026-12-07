@@ -6,7 +6,7 @@ const state = {
   modalOpen: false,
   modalType: "commitment",
   modalHistory: [],
-  mentions: { data: null, measure: "count", adjust: false, open: {}, query: "", selected: null, hits: {} },
+  mentions: { data: null, measure: "proposals", adjust: false, open: {}, query: "", selected: null, hits: {} },
   filters: {
     query: "",
     includeFullText: false,
@@ -902,7 +902,7 @@ function highlightEscapedText(text, highlights) {
 // Two measures: "count" = every time a word appears in the book; "proposals" = commitments whose title or text
 // holds the word, counted once each. "adjust" divides by the book's size (per 10,000 words, or % of proposals).
 
-const MENTIONS_VERSION = "20261207c";
+const MENTIONS_VERSION = "20261207d";
 
 async function loadMentions() {
   if (state.mentions.data) return state.mentions.data;
